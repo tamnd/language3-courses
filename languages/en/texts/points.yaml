@@ -118,3 +118,18 @@ notes:
   for-friends: "This is correct between friends. In a shop, use the polite form."
   describing-word-ending: The ending of the describing word must agree with the thing.
   how-much-needs-price-ending: "For a price, the word for `how much` needs another ending."
+terms:
+  thing: thing
+  person: person
+  verb: verb
+  number: number
+  no-ending: no ending
+  short: short
+  long: long
+  one-beat: one beat
+  two-beats: two beats
+  high-first: high first
+  low-first: low first
+  last-syllable-but-one: the last syllable but one
+  long-syllable-before-last: long syllable before the last
+  short-syllable-before-last: short syllable before the last
