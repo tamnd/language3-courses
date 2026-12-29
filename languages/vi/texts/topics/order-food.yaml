@@ -97,6 +97,13 @@ ideas:
   honey: mật ong
   as-coin: đồng xu (đồng `as` của La Mã)
   hey: này (để gọi ai đó)
+  two-of: hai (trước từ chỉ loại)
+  cup-count: cốc (từ chỉ loại)
+  bowl-count: bát (từ chỉ loại)
+  beef: thịt bò
+  yuan: tệ
+  shop-owner: chủ quán
+  pay-the-bill: thanh toán
 messages:
   hello-what-to-drink: "Xin chào. Bạn uống gì?"
   what-to-eat: "Bạn ăn gì?"
@@ -170,6 +177,18 @@ messages:
   livia-is-drinking-the-wine: "Nước à? Livia đang uống rượu vang đó!"
   hot-wine-with-honey-question: "Bạn uống rượu vang nóng với mật ong không?"
   yes-please-how-much: "Có. Bao nhiêu tiền?"
+  beef-noodles-please: Cho tôi một bát mì bò.
+  two-iced-teas-please: Cho tôi hai cốc trà đá.
+  two-noodles-and-hot-tea-please: Cho tôi hai bát mì và một cốc trà nóng.
+  eat-here-how-much: "Tôi ăn ở đây. Bao nhiêu tiền?"
+  price-25-yuan: Hai mươi lăm tệ.
+  one-bowl-or-two: "Một bát hay hai bát?"
+  one-bowl-and-water-please: Một bát thôi. Cho tôi thêm một cốc nước.
+  here-are-two-noodles-and-water: Hai bát mì và một cốc nước đây.
+  sorry-one-bowl-not-two: "Xin lỗi, tôi muốn một bát, không phải hai bát."
+  one-for-you-one-for-me: "Một bát cho bạn, một bát cho tôi!"
+  good-tea-or-water: "Tốt quá! Bạn uống trà hay nước?"
+  iced-tea-and-i-pay: Tôi uống trà đá. Và tôi trả tiền!
 situations:
   coffee-from-older-seller: Bạn 29 tuổi. Người bán là một người đàn ông 40 tuổi. Bạn gọi một cà phê sữa đá.
   roll-from-younger-seller: Bạn là một phụ nữ 29 tuổi. Người bán là một cô gái 16 tuổi. Bạn gọi một ổ bánh mì.
@@ -181,6 +200,8 @@ situations:
   order-two-hot-coffees-and-sandwich: Bạn đi cùng một người bạn. Bạn gọi hai cà phê nóng và một bánh mì kẹp.
   order-cold-water: Bạn gọi nước lạnh.
   order-bread-with-cheese: Bạn gọi bánh mì với phô mai.
+  order-beef-noodles: Bạn gọi một bát mì bò.
+  order-two-iced-teas: Bạn đi cùng một người bạn. Bạn gọi hai cốc trà đá.
 task:
   card: "Bạn đi cùng một người bạn. Bạn gọi cho mỗi người một đồ uống và gọi một món ăn. Bạn hỏi giá, trả tiền và cảm ơn."
   goals:

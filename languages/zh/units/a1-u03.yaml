@@ -1,0 +1,256 @@
+schema: 1
+unit: a1-u03
+topic: order-food
+state: checked
+words:
+  - {id: zh.w.ni-hao, text: 你好, kind: interjection, means: [hello], unit: a1-u01, readings: {pinyin: nǐ hǎo}}
+  - {id: zh.w.ni, text: 你, kind: pronoun, means: [you], unit: a1-u01, readings: {pinyin: nǐ}}
+  - {id: zh.w.wo, text: 我, kind: pronoun, means: [i], unit: a1-u01, readings: {pinyin: wǒ}}
+  - {id: zh.w.bu, text: 不, kind: adverb, means: [no], unit: a1-u02, readings: {pinyin: bù}}
+  - {id: zh.w.shi-be, text: 是, kind: verb, means: [be], unit: a1-u02, readings: {pinyin: shì}}
+  - {id: zh.w.he-drink, text: 喝, kind: verb, means: [drink], readings: {pinyin: hē}}
+  - {id: zh.w.chi, text: 吃, kind: verb, means: [eat], readings: {pinyin: chī}}
+  - {id: zh.w.shenme, text: 什么, kind: question, means: [what], traditional: 什麼, readings: {pinyin: shénme}}
+  - {id: zh.w.yao, text: 要, kind: verb, means: [want], readings: {pinyin: yào}}
+  - {id: zh.w.gei, text: 给, kind: verb, means: [give], traditional: 給, readings: {pinyin: gěi}}
+  - {id: zh.w.qing, text: 请, kind: verb, means: [please], traditional: 請, readings: {pinyin: qǐng}}
+  - {id: zh.w.yi, text: 一, kind: number, means: [one], readings: {pinyin: yī}}
+  - {id: zh.w.liang, text: 两, kind: number, means: [two-of], traditional: 兩, readings: {pinyin: liǎng}}
+  - {id: zh.w.er, text: 二, kind: number, means: [two], readings: {pinyin: èr}}
+  - {id: zh.w.wu, text: 五, kind: number, means: [five], readings: {pinyin: wǔ}}
+  - {id: zh.w.shi-ten, text: 十, kind: number, means: [ten], readings: {pinyin: shí}}
+  - {id: zh.w.bei, text: 杯, kind: classifier, means: [cup-count], readings: {pinyin: bēi}}
+  - {id: zh.w.wan, text: 碗, kind: classifier, means: [bowl-count], readings: {pinyin: wǎn}}
+  - {id: zh.w.cha, text: 茶, kind: noun, means: [tea], classifier: 杯, readings: {pinyin: chá}}
+  - {id: zh.w.bing, text: 冰, kind: noun, means: [ice], readings: {pinyin: bīng}}
+  - {id: zh.w.re, text: 热, kind: adjective, means: [hot], traditional: 熱, readings: {pinyin: rè}}
+  - {id: zh.w.tang-sugar, text: 糖, kind: noun, means: [sugar], readings: {pinyin: táng}}
+  - {id: zh.w.niurou, text: 牛肉, kind: noun, means: [beef], readings: {pinyin: niúròu}}
+  - {id: zh.w.mian, text: 面, kind: noun, means: [noodles], classifier: 碗, traditional: 麵, readings: {pinyin: miàn}}
+  - {id: zh.w.he-and, text: 和, kind: conjunction, means: [and], readings: {pinyin: hé}}
+  - {id: zh.w.zai-zheli, text: 在这里, kind: phrase, means: [here], traditional: 在這裡, readings: {pinyin: zài zhèlǐ}}
+  - {id: zh.w.haishi, text: 还是, kind: conjunction, means: [or-question], traditional: 還是, readings: {pinyin: háishi}}
+  - {id: zh.w.daizou, text: 带走, kind: verb, means: [take-away], traditional: 帶走, varieties: {taiwan: 外带}, readings: {pinyin: dàizǒu}}
+  - {id: zh.w.duoshao, text: 多少, kind: question, means: [how-much], readings: {pinyin: duōshao}}
+  - {id: zh.w.qian, text: 钱, kind: noun, means: [money], traditional: 錢, readings: {pinyin: qián}}
+  - {id: zh.w.kuai, text: 块, kind: classifier, means: [yuan], traditional: 塊, readings: {pinyin: kuài}}
+  - {id: zh.w.xiexie, text: 谢谢, kind: verb, means: [thank], traditional: 謝謝, readings: {pinyin: xièxie}}
+  - {id: zh.w.laoban, text: 老板, kind: noun, means: [shop-owner], traditional: 老闆, readings: {pinyin: lǎobǎn}}
+  - {id: zh.w.maidan, text: 买单, kind: verb, means: [pay-the-bill], traditional: 買單, readings: {pinyin: mǎidān}}
+  - {id: zh.w.shui, text: 水, kind: noun, means: [water], classifier: 杯, readings: {pinyin: shuǐ}}
+  - {id: zh.w.duibuqi, text: 对不起, kind: verb, means: [sorry], traditional: 對不起, readings: {pinyin: duìbuqǐ}}
+  - {id: zh.w.hao, text: 好, kind: adjective, means: [good], readings: {pinyin: hǎo}}
+patterns:
+  - id: zh.p.yao-request
+    form: "我要 + [thing]"
+    point: asking-for-things
+    examples: [zh-a1-u03-s02, zh-a1-u03-s04, zh-a1-u03-s11, zh-a1-u03-s13]
+  - id: zh.p.number-measure
+    form: "[number] + [counting-word] + [thing]"
+    point: counting-things
+    examples: [zh-a1-u03-s02, zh-a1-u03-s04, zh-a1-u03-s12, zh-a1-u03-s13]
+  - id: zh.p.question-word
+    form: "[verb] + 什么？ 多少钱？"
+    point: what-question
+    examples: [zh-a1-u03-s01, zh-a1-u03-s03, zh-a1-u03-s06, zh-a1-u03-s14]
+  - id: zh.p.haishi-or
+    form: "[A] 还是 [B]？"
+    point: choice-question
+    examples: [zh-a1-u03-s05, zh-a1-u03-s10]
+sentences:
+  - id: zh-a1-u03-s01
+    who: xiaolan
+    text: 你好。你喝什么？
+    says: hello-what-to-drink
+    words: [你好, 你, 喝, 什么]
+    readings:
+      pinyin: [nǐ hǎo, nǐ, hē, shénme]
+  - id: zh-a1-u03-s02
+    who: tom
+    text: 我要一杯冰茶。
+    says: iced-tea-please
+    words: [我, 要, 一, 杯, 冰, 茶]
+    readings:
+      pinyin: [wǒ, yào, yī, bēi, bīng, chá]
+  - id: zh-a1-u03-s03
+    who: xiaolan
+    text: 你吃什么？
+    says: what-to-eat
+    words: [你, 吃, 什么]
+    readings:
+      pinyin: [nǐ, chī, shénme]
+  - id: zh-a1-u03-s04
+    who: tom
+    text: 我要一碗牛肉面。
+    says: beef-noodles-please
+    words: [我, 要, 一, 碗, 牛肉, 面]
+    readings:
+      pinyin: [wǒ, yào, yī, wǎn, niúròu, miàn]
+  - id: zh-a1-u03-s05
+    who: xiaolan
+    text: 在这里吃还是带走？
+    says: here-or-take-away
+    words: [在这里, 吃, 还是, 带走]
+    readings:
+      pinyin: [zài zhèlǐ, chī, háishi, dàizǒu]
+  - id: zh-a1-u03-s06
+    who: tom
+    text: 在这里吃。多少钱？
+    says: eat-here-how-much
+    words: [在这里, 吃, 多少, 钱]
+    readings:
+      pinyin: [zài zhèlǐ, chī, duōshao, qián]
+  - id: zh-a1-u03-s07
+    who: xiaolan
+    text: 二十五块。
+    says: price-25-yuan
+    words: [二, 十, 五, 块]
+    readings:
+      pinyin: [èr, shí, wǔ, kuài]
+  - id: zh-a1-u03-s08
+    who: tom
+    text: 给你。
+    says: here-you-are
+    words: [给, 你]
+    readings:
+      pinyin: [gěi, nǐ]
+  - id: zh-a1-u03-s09
+    who: xiaolan
+    text: 谢谢！
+    says: thank-you
+    words: [谢谢]
+    readings:
+      pinyin: [xièxie]
+  - id: zh-a1-u03-s10
+    who: xiaolan
+    text: 你要热茶还是冰茶？
+    says: hot-tea-or-iced-tea
+    words: [你, 要, 热, 茶, 还是, 冰, 茶]
+    readings:
+      pinyin: [nǐ, yào, rè, chá, háishi, bīng, chá]
+  - id: zh-a1-u03-s11
+    who: tom
+    text: 我要冰茶，不要糖。
+    says: iced-tea-no-sugar
+    words: [我, 要, 冰, 茶, 不, 要, 糖]
+    readings:
+      pinyin: [wǒ, yào, bīng, chá, bù, yào, táng]
+  - id: zh-a1-u03-s12
+    who: tom
+    text: 请给我两杯冰茶。
+    says: two-iced-teas-please
+    words: [请, 给, 我, 两, 杯, 冰, 茶]
+    readings:
+      pinyin: [qǐng, gěi, wǒ, liǎng, bēi, bīng, chá]
+  - id: zh-a1-u03-s13
+    who: tom
+    text: 我要两碗面和一杯热茶。
+    says: two-noodles-and-hot-tea-please
+    words: [我, 要, 两, 碗, 面, 和, 一, 杯, 热, 茶]
+    readings:
+      pinyin: [wǒ, yào, liǎng, wǎn, miàn, hé, yī, bēi, rè, chá]
+  - id: zh-a1-u03-s14
+    who: tom
+    text: 老板，多少钱？
+    says: how-much-is-it
+    words: [老板, 多少, 钱]
+    readings:
+      pinyin: [lǎobǎn, duōshao, qián]
+  - id: zh-a1-u03-x01
+    who: tom
+    text: 老板，我要一碗牛肉面。
+    says: beef-noodles-please
+    words: [老板, 我, 要, 一, 碗, 牛肉, 面]
+    readings:
+      pinyin: [lǎobǎn, wǒ, yào, yī, wǎn, niúròu, miàn]
+  - id: zh-a1-u03-x02
+    who: xiaomei
+    text: 一碗还是两碗？
+    says: one-bowl-or-two
+    words: [一, 碗, 还是, 两, 碗]
+    readings:
+      pinyin: [yī, wǎn, háishi, liǎng, wǎn]
+  - id: zh-a1-u03-x03
+    who: tom
+    text: 一碗。请给我一杯水。
+    says: one-bowl-and-water-please
+    words: [一, 碗, 请, 给, 我, 一, 杯, 水]
+    readings:
+      pinyin: [yī, wǎn, qǐng, gěi, wǒ, yī, bēi, shuǐ]
+  - id: zh-a1-u03-x04
+    who: xiaomei
+    text: 两碗面，一杯水，给你。
+    says: here-are-two-noodles-and-water
+    words: [两, 碗, 面, 一, 杯, 水, 给, 你]
+    readings:
+      pinyin: [liǎng, wǎn, miàn, yī, bēi, shuǐ, gěi, nǐ]
+  - id: zh-a1-u03-x05
+    who: tom
+    text: 对不起，我要一碗，不是两碗。
+    says: sorry-one-bowl-not-two
+    words: [对不起, 我, 要, 一, 碗, 不, 是, 两, 碗]
+    readings:
+      pinyin: [duìbuqǐ, wǒ, yào, yī, wǎn, bù, shì, liǎng, wǎn]
+  - id: zh-a1-u03-x06
+    who: xiaomei
+    text: 一碗给你，一碗给我！
+    says: one-for-you-one-for-me
+    words: [一, 碗, 给, 你, 一, 碗, 给, 我]
+    readings:
+      pinyin: [yī, wǎn, gěi, nǐ, yī, wǎn, gěi, wǒ]
+  - id: zh-a1-u03-x07
+    who: tom
+    text: 好！你要茶还是水？
+    says: good-tea-or-water
+    words: [好, 你, 要, 茶, 还是, 水]
+    readings:
+      pinyin: [hǎo, nǐ, yào, chá, háishi, shuǐ]
+  - id: zh-a1-u03-x08
+    who: xiaomei
+    text: 我要冰茶。我买单！
+    says: iced-tea-and-i-pay
+    words: [我, 要, 冰, 茶, 我, 买单]
+    readings:
+      pinyin: [wǒ, yào, bīng, chá, wǒ, mǎidān]
+questions:
+  - id: zh-a1-u03-q01
+    asks: order-beef-noodles
+    of: zh-a1-u03-s04
+    answers:
+      - "[你好 | 老板 | 你好老板] (我要 | 我想要 | 我要吃 | 我想吃 | 我要点 | 我想点 | 麻烦给我 | 请给我 | 给我 | 来 | 请来 | 给我来 | 请给我来 | 麻烦来) (一碗 | 一份 | 一个 | 碗) 牛肉面 [谢谢]"
+      - "[你好 | 老板 | 你好老板] (我要 | 我想要 | 我要吃 | 我想吃 | 我吃 | 请给我) 牛肉面 [谢谢]"
+      - "[你好 | 老板] [我要 | 请给我] 牛肉面一碗 [谢谢]"
+      - "[你好 | 老板] 一碗牛肉面 [谢谢]"
+      - "! [你好 | 老板] [我要 | 我想要 | 请给我 | 给我 | 来] 一牛肉面 [谢谢] :: counting-word-missing"
+    right: [我要一碗牛肉面, 请给我一碗牛肉面, 老板，来一碗牛肉面]
+    wrong: [我要一牛肉面, 我要一杯牛肉面, 我要一碗冰茶]
+  - id: zh-a1-u03-q02
+    asks: order-two-iced-teas
+    of: zh-a1-u03-s12
+    answers:
+      - "[你好 | 老板 | 你好老板] (我要 | 我们要 | 我想要 | 我们想要 | 我想点 | 我们想点 | 我想喝 | 我们想喝 | 我们喝 | 请给我 | 请给我们 | 麻烦给我 | 麻烦给我们 | 给我 | 给我们 | 来 | 请来 | 给我来 | 给我们来 | 请给我来 | 请给我们来 | 麻烦来) (两杯 | 两个) 冰茶 [谢谢]"
+      - "[你好 | 老板] [我要 | 我们要] 冰茶两杯 [谢谢]"
+      - "[你好 | 老板] 两杯冰茶 [谢谢]"
+      - "! [你好 | 老板] [我要 | 我们要 | 我想要 | 请给我 | 请给我们 | 给我 | 来] 二杯冰茶 [谢谢] :: other-word-for-two"
+      - "! [你好 | 老板] [我要 | 我们要 | 我想要 | 请给我 | 请给我们 | 给我 | 来] 两冰茶 [谢谢] :: counting-word-missing"
+    right: [请给我两杯冰茶, 我们要两杯冰茶, 老板，来两杯冰茶]
+    wrong: [请给我二杯冰茶, 我要两冰茶, 我要两杯热茶]
+  - id: zh-a1-u03-q03
+    asks: ask-the-price
+    of: zh-a1-u03-s14
+    answers:
+      - "[老板 | 你好] [请问] [一共 | 这个 | 一碗 | 一杯] (多少 | 几块 | 要多少 | 是多少) 钱 [啊 | 呢 | 呀]"
+      - "[老板 | 你好] [请问] 一共多少"
+      - "! (多少是 | 多少钱是) [钱 | 这个] :: no-word-for-is"
+    right: [多少钱, 老板，多少钱, 请问一共多少钱]
+    wrong: [什么钱, 钱多少是, 多少钱是]
+scene:
+  place: a noodle shop in Nanning
+  lines: [zh-a1-u03-s01, zh-a1-u03-s02, zh-a1-u03-s03, zh-a1-u03-s04, zh-a1-u03-s05, zh-a1-u03-s06, zh-a1-u03-s07, zh-a1-u03-s08, zh-a1-u03-s09]
+story:
+  title: 两碗面
+  lines: [zh-a1-u03-x01, zh-a1-u03-x02, zh-a1-u03-x03, zh-a1-u03-x04, zh-a1-u03-x05, zh-a1-u03-x06, zh-a1-u03-x07, zh-a1-u03-x08]
+sound: zh.s.b-p
+task:
+  model:
+    - [zh-a1-u03-s01, zh-a1-u03-s12, zh-a1-u03-s03, zh-a1-u03-s04, zh-a1-u03-s05, zh-a1-u03-s06, zh-a1-u03-s07, zh-a1-u03-s08, zh-a1-u03-s09]

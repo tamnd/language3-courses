@@ -97,6 +97,13 @@ ideas:
   honey: honey
   as-coin: coin (the Roman coin `as`)
   hey: hey (to call somebody)
+  two-of: two (before a counting word)
+  cup-count: cup (counting word)
+  bowl-count: bowl (counting word)
+  beef: beef
+  yuan: yuan
+  shop-owner: owner of the shop
+  pay-the-bill: to pay the bill
 messages:
   hello-what-to-drink: "Hello. What would you like to drink?"
   what-to-eat: "What would you like to eat?"
@@ -170,6 +177,18 @@ messages:
   livia-is-drinking-the-wine: "Water? Livia is drinking the wine!"
   hot-wine-with-honey-question: "Would you like hot wine with honey?"
   yes-please-how-much: "Yes, please. How much is it?"
+  beef-noodles-please: "Beef noodles, please."
+  two-iced-teas-please: "Two iced teas, please."
+  two-noodles-and-hot-tea-please: "Two bowls of noodles and a hot tea, please."
+  eat-here-how-much: "For here, please. How much is it?"
+  price-25-yuan: Twenty five yuan.
+  one-bowl-or-two: "One bowl or two?"
+  one-bowl-and-water-please: "One bowl. And a glass of water, please."
+  here-are-two-noodles-and-water: Here are two bowls of noodles and a glass of water.
+  sorry-one-bowl-not-two: "Sorry, I would like one bowl, not two."
+  one-for-you-one-for-me: One bowl for you and one bowl for me!
+  good-tea-or-water: "Good! Would you like tea or water?"
+  iced-tea-and-i-pay: I would like iced tea. And I will pay!
 situations:
   coffee-from-older-seller: You are 29. The seller is a man of 40. Order an iced coffee with milk.
   roll-from-younger-seller: You are a woman of 29. The seller is a girl of 16. Order a filled roll.
@@ -181,6 +200,8 @@ situations:
   order-two-hot-coffees-and-sandwich: You are with a friend. Order two hot coffees and one sandwich.
   order-cold-water: Order cold water.
   order-bread-with-cheese: Order bread with cheese.
+  order-beef-noodles: Order one bowl of beef noodles.
+  order-two-iced-teas: You are with a friend. Order two iced teas.
 task:
   card: "You are with a friend. Order one drink for each of you and one thing to eat. Ask the price, pay and say thank you."
   goals:

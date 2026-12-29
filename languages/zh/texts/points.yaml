@@ -118,6 +118,8 @@ notes:
   for-friends: 对朋友可以这样说。在店里请用礼貌的说法。
   describing-word-ending: 形容的词的词尾要跟着东西变。
   how-much-needs-price-ending: 问价钱的时候，表示“多少”的词要用另外一个词尾。
+  counting-word-missing: 数字和东西中间要有量词。
+  other-word-for-two: 在量词前面，表示二的词不一样。
 terms:
   thing: 东西
   person: 人
@@ -133,3 +135,4 @@ terms:
   last-syllable-but-one: 倒数第二个音节
   long-syllable-before-last: 倒数第二个音节长
   short-syllable-before-last: 倒数第二个音节短
+  counting-word: 量词

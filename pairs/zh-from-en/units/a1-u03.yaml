@@ -1,0 +1,31 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  zh.p.yao-request:
+    title: Order with `我要`
+    text: "Say `我要`, then the thing. `要` means `want`, and this is normal in a shop. `请给我` means `please give me`, and it is a little more polite."
+  zh.p.number-measure:
+    title: Count cups and bowls
+    text: "Put a counting word between the number and the thing. Use `杯` for a cup and `碗` for a bowl. Before a counting word, `two` is `两`. In a longer number it is `二`, as in `二十五`."
+    watch_out: "The word `茶` never changes. It has no ending for more than one."
+  zh.p.question-word:
+    title: Ask `what` and `how much`
+    text: "Put `什么` where the answer will stand. The order of the words does not change: `我喝茶。` and `你喝什么？` To ask a price, say `多少钱？`"
+  zh.p.haishi-or:
+    title: Ask `this or that`
+    text: "Put `还是` between the two things. Use it only in a question."
+contrast:
+  - id: counting-word
+    learner_says: 我要一茶。
+    because: English can say `a tea`, with nothing between the number and the thing.
+    say: 我要一杯茶。
+  - id: two
+    learner_says: 我要二杯茶。
+    because: English has one word for `two`. Chinese has another word before a counting word.
+    say: 我要两杯茶。
+  - id: is
+    learner_says: 多少是？
+    because: English speakers translate `How much is it?`
+    say: 多少钱？
+culture: "In many shops people pay with their phone, and they scan a code on the table or on the wall. `老板` means `boss`, and guests often call the owner with it. Nanning is known for its rice noodles. Prices change, so the price in this unit is only an example."
