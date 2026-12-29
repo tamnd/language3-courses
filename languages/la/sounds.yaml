@@ -4,22 +4,27 @@ state: draft
 contrasts:
   - id: la.s.long-a
     kind: length
+    point: long-vowels
     items: ["a", "ā"]
     examples: [[malum, mālum], [latus, lātus]]
   - id: la.s.long-i
     kind: length
+    point: long-vowels
     items: ["i", "ī"]
     examples: [[liber, līber]]
   - id: la.s.long-e
     kind: length
+    point: long-vowels
     items: ["e", "ē"]
     examples: [[venit, vēnit], [legit, lēgit]]
   - id: la.s.long-o
     kind: length
+    point: long-vowels
     items: ["o", "ō"]
     examples: [[os, ōs], [populus, pōpulus]]
   - id: la.s.double-consonant
     kind: length
+    point: double-consonants
     items: ["n", "nn"]
     examples: [[ager, agger]]
   - id: la.s.ae-e
@@ -38,9 +43,11 @@ contrasts:
     note: "`v` has the sound of `w` in English."
   - id: la.s.final-m
     kind: final
+    point: m-at-end
     items: ["-um", "-ō"]
     examples: [[vīnum, vīnō], [oleum, oleō]]
   - id: la.s.stress
     kind: stress
+    point: stress-of-word
     items: ["long or short syllable before the last"]
     examples: [[amīcus, medicus], [habēre, legere]]

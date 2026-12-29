@@ -16,6 +16,7 @@ units:
     sound: en.s.final-s
   - id: a1-u03
     can_do: order food and drink
+    topic: order-food
     patterns: ["I would like ...", "Can I have ...?", "For here or to go?"]
     sound: en.s.final-k
   - id: a1-u04

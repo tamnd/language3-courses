@@ -16,6 +16,7 @@ units:
     sound: zh.s.three-before-three
   - id: a1-u03
     can_do: order food and drink
+    topic: order-food
     patterns: ["我要 + [thing]", "[number] + [measure word] + [thing]", "多少钱？"]
     sound: zh.s.b-p
   - id: a1-u04

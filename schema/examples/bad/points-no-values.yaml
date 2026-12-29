@@ -1,0 +1,5 @@
+# expect: 'values' is a required property
+schema: 1
+grammar: {describing-words: {about: Where a describing word stands.}}
+sounds: {}
+notes: {}

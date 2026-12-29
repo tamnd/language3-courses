@@ -1,6 +1,6 @@
 schema: 1
 code: vi
-name: {own: Tiếng Việt, en: Vietnamese, vi: tiếng Việt, zh: 越南语}
+name: {own: Tiếng Việt, en: Vietnamese}
 iso639_3: vie
 glottocode: viet1252
 script: Latn
@@ -24,5 +24,20 @@ case: ignore
 typo_from: 0
 varieties: {south: Ho Chi Minh City, north: Hanoi}
 common: [là, và, của, không, có, một, cho, bạn, người, này, khi, được, trong, với, nói, từ, câu, như]
-course: {title: "{language} cho người Việt", about: "Bạn học để nghe, nói và đọc {language} trong những việc của mỗi ngày."}
+# The value of each point in core/points.yaml. A program compares two languages with them.
+grammar:
+  asking-for-things: give-me
+  what-question: in-place
+  choice-question: special-or
+  politeness: small-words
+  counting-things: counting-word
+  who-does-what: order
+  describing-words: after
+  yes-no-question: word-at-end
+  articles: none
+  verb-forms: none
+  word-for-you: age
+# The sounds from core/points.yaml that people already know when they speak this language.
+has_sounds: [tones, tone-with-break, tone-that-stops, short-a, three-kinds-of-o, flat-u, stops-without-air,
+  ng-at-start, k-at-end, m-at-end, n-at-end, n-and-ng, l-and-r, v-and-w]
 state: draft

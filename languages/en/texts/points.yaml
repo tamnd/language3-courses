@@ -1,0 +1,98 @@
+schema: 1
+state: checked
+titles:
+  asking-for-things: Ask for a thing
+  what-question: Ask `what`
+  choice-question: Ask `this or that`
+  politeness: Speak politely
+  counting-things: Count things
+  who-does-what: See who does what
+  describing-words: Describe a thing
+  yes-no-question: Ask a question with yes or no
+  articles: Words like `a` and `the`
+  verb-forms: Change the verb
+  word-for-you: Say `you`
+grammar:
+  asking-for-things.give-me: "Say the word for `give`, then the word for you, then the thing. This is not rude."
+  asking-for-things.i-want: Say `I want` and then the thing. This is normal in a shop.
+  asking-for-things.i-would-like: Say `I would like` and then the thing. The plain form `I want` sounds hard.
+  asking-for-things.thing-please: "Say the thing first, and then a word that means `please give me`."
+  what-question.in-place: The word for `what` stands where the answer will stand. The order of the words does not change.
+  what-question.first: The word for `what` stands at the start of the question.
+  choice-question.special-or: A question has its own word for `or`. A normal sentence uses another word.
+  choice-question.same-or: The word for `or` is the same in a question and in a normal sentence.
+  choice-question.two-questions: "You ask two short questions, one after the other."
+  politeness.small-words: Small words at the start or at the end of the sentence show respect. They have no other meaning.
+  politeness.verb-form: The end of the verb or of the sentence shows respect.
+  politeness.please-words: "Polite words, as `please`, show respect. The verb can also have a soft form."
+  counting-things.counting-word: A counting word stands with the number. Each kind of thing has its own counting word.
+  counting-things.plural-ending: The number stands before the thing. The word for the thing changes when there is more than one.
+  who-does-what.order: "The order of the words shows it. The person stands before the verb, and the thing stands after it."
+  who-does-what.ending: The ending of the word shows it. So the order of the words can change.
+  who-does-what.particle: A small word after each part shows it. The verb stands at the end.
+  describing-words.after: The describing word stands after the thing.
+  describing-words.before: The describing word stands before the thing.
+  describing-words.both: The describing word can stand before or after the thing. Its ending agrees with the thing.
+  yes-no-question.word-at-end: A small word at the end makes the question. The rest does not change.
+  yes-no-question.word-at-start: A small word at the start makes the question. The rest does not change.
+  yes-no-question.ending: An ending on the first word makes the question.
+  yes-no-question.verb-first: A helping verb goes to the start of the question.
+  articles.a-and-the: "There is a word for one thing that is new, and another word for a thing that both people know."
+  articles.the-only: There is a word for a thing that both people know. A new thing has no such word.
+  articles.none: There are no such words. The situation shows which thing you mean.
+  verb-forms.none: The verb never changes. Other words show the time.
+  verb-forms.time: The verb changes with the time. It does not change with the person.
+  verb-forms.person-and-time: The verb changes with the person and with the time.
+  word-for-you.age: The word for `you` and the word for `I` depend on age and family. Ask yourself who is older.
+  word-for-you.one-word: One word for `you` works for all people whom you meet each day.
+  word-for-you.polite-word: There is one normal word for `you` and one polite word.
+  word-for-you.name: People often say the name or the job of the person and not a word for `you`.
+sounds:
+  tones: The tune belongs to each syllable and changes the word. Listen to the tune first and to the letters second.
+  tone-with-break: The voice breaks for a moment in the middle of the vowel. Not all regions do this.
+  tone-that-stops: "This tone is low and short, and the voice stops at once."
+  low-and-rising-tone: One tone goes up at once. The other stays low.
+  tone-change: A tone can change when another tone follows. The spelling does not show it.
+  short-a: There is a long `a` and a short `a`. They make different words.
+  three-kinds-of-o: "Three vowels are close to `o`. Watch the lips: open, round and flat."
+  flat-u: Say `u` and pull your lips flat.
+  stops-without-air: Close the mouth for the last sound and let no air out.
+  ng-at-start: This is the sound at the end of `sing`. Here it starts a word.
+  s-at-end: The `s` at the end carries meaning. Say it each time.
+  groups-at-end: "Two or more consonants stand at the end. Say all of them, with no vowel between them."
+  voice-at-end: The last sound can have voice or no voice. The vowel before a sound with voice is longer.
+  k-at-end: "Say the `k` at the end, so that people hear it."
+  m-at-end: Close your lips for the `m` at the end.
+  n-at-end: Touch the teeth with the tongue for the `n` at the end. It can change the meaning.
+  n-and-ng: For `n` the tip of the tongue goes up. For `ng` the back of the tongue goes up.
+  long-and-short-i: The two sounds differ in the shape of the mouth and not only in length.
+  long-and-short-u: The lips are round and tight for the first sound. They are loose for the second.
+  th: Put the tip of the tongue between the teeth and let the air out.
+  s-and-sh: For `s` the tongue is behind the teeth. For `sh` it goes back and the lips are round.
+  v-and-w: For `v` the teeth touch the lip. For `w` the lips are round and nothing touches.
+  l-and-r: "For `l` the tongue touches behind the teeth. For `r` the sound is different, so listen first."
+  air-after-p-t: The two sounds differ in the air. Hold your hand before your mouth to feel it.
+  tongue-back: The tip of the tongue goes up and back for one sound. It stays behind the teeth for the other.
+  tongue-front: Hold the tip of the tongue behind the lower teeth. The middle of the tongue goes up.
+  round-i: Say `ee` and make your lips round.
+  long-vowels: A long vowel takes twice the time and can make another word.
+  double-consonants: Hold the consonant for a moment before you go on. It can make another word.
+  ts-at-start: This is the sound at the end of `cats`. Here it can start a word.
+  z-and-j: "Both sounds have voice. For the second, the tongue touches the top of the mouth first."
+  tapped-r: "Touch the top of the mouth one time with the tip of the tongue, very fast."
+  short-y: The consonant and the short `y` make one beat. A full vowel makes two beats.
+  n-with-own-beat: This `n` has its own beat. Do not join it to the next vowel.
+  pitch-of-word: "One part of the word is higher, and not louder."
+  j-in-job: Start with a short `d` and go on with voice.
+  zh-in-measure: This is `sh` with voice.
+  rough-h: "Make a rough `h` at the back of the mouth, as in the Scottish word `loch`."
+  s-and-z: Put your hand on your throat. It moves for `z` and not for `s`.
+  stress-of-word: One syllable of the word is stronger. Learn which one.
+notes:
+  word-for-older: "People will understand. To an older person, use the word that shows that you are younger."
+  other-way-more-common: This is correct. People say it in another way more often here.
+  you-are-older: This word makes you the older person.
+  you-are-younger: This word makes you the younger person.
+  you-give: This says that you give the thing to somebody.
+  describing-word-order: The describing word stands in another place.
+  no-word-for-is: This question has no word for `is`.

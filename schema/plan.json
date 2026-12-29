@@ -114,6 +114,12 @@
           "review": {
             "type": "boolean",
             "description": "True for a unit that only repeats."
+          },
+          "topic": {
+            "description": "The topic from `core/topics/`. Two languages can have the same topic in different units.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
           }
         }
       },

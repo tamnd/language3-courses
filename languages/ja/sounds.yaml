@@ -4,35 +4,43 @@ state: draft
 contrasts:
   - id: ja.s.long-vowel
     kind: length
+    point: long-vowels
     items: ["short", "long"]
     examples: [[おばさん, おばあさん], [ビル, ビール], [ゆき, ゆうき]]
   - id: ja.s.double-consonant
     kind: length
+    point: double-consonants
     items: ["one beat", "two beats"]
     examples: [[きて, きって], [かた, かった], [さか, さっか]]
   - id: ja.s.tsu-su
     kind: consonant
+    point: ts-at-start
     items: ["つ", "す"]
     examples: [[つき, すき], [いつ, いす]]
   - id: ja.s.za-ja
     kind: consonant
+    point: z-and-j
     items: ["ぞ", "じょ"]
     examples: [[ぞう, じょう]]
   - id: ja.s.ra-da
     kind: consonant
+    point: tapped-r
     items: ["ら", "だ"]
     examples: [[らく, だく], [ろく, どく]]
   - id: ja.s.small-yo
     kind: length
+    point: short-y
     items: ["びよ", "びょ"]
     examples: [[びよういん, びょういん], [じゆう, じゅう]]
   - id: ja.s.n-before-vowel
     kind: length
+    point: n-with-own-beat
     items: ["ん", "な"]
     examples: [[きんえん, きねん]]
     note: "`ん` has its own beat."
   - id: ja.s.pitch-high-first
     kind: pitch
+    point: pitch-of-word
     items: ["high first", "low first"]
     examples: [[雨, 飴], [箸, 橋]]
     note: "Only for listening. The app does not judge the voice of the learner."

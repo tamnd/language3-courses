@@ -2,17 +2,13 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/tamnd/language3-courses/main/schema/pair-unit.json",
   "title": "pair-unit",
-  "description": "One unit on the side of the learner: meanings, answers and notes in the source language.",
+  "description": "Extra texts for one unit of one pair. The file is optional. A text here stands in the place of the text that all learners of the source language get.",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "schema",
     "unit",
-    "state",
-    "can_do",
-    "words",
-    "patterns",
-    "sentences"
+    "state"
   ],
   "properties": {
     "schema": {
@@ -44,12 +40,8 @@
         "minLength": 1
       }
     },
-    "can_do": {
-      "type": "string",
-      "description": "What a learner can do after the unit."
-    },
     "words": {
-      "description": "The meaning of each word.",
+      "description": "A better meaning of a word for these learners.",
       "type": "object",
       "patternProperties": {
         "^[a-z]{2,3}(-[a-z0-9]+)*\\.w\\.[a-z0-9]+(-[a-z0-9]+)*$": {
@@ -59,7 +51,7 @@
       "additionalProperties": false
     },
     "patterns": {
-      "description": "The explanation of each pattern.",
+      "description": "A better explanation of a pattern for these learners.",
       "type": "object",
       "patternProperties": {
         "^[a-z]{2,3}(-[a-z0-9]+)*\\.p\\.[a-z0-9]+(-[a-z0-9]+)*$": {
@@ -86,7 +78,7 @@
       "additionalProperties": false
     },
     "sentences": {
-      "description": "The meaning of each sentence.",
+      "description": "A better meaning of a sentence for these learners.",
       "type": "object",
       "patternProperties": {
         "^[a-z]{2,3}(-[a-z0-9]+)*-[a-c][12]-u[0-9]{2}-(s|x)[0-9]{2}$": {
@@ -111,83 +103,6 @@
         }
       },
       "additionalProperties": false
-    },
-    "say_in": {
-      "description": "Situations in which the learner writes or says a sentence.",
-      "type": "array",
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "id",
-          "situation",
-          "answers",
-          "right",
-          "wrong"
-        ],
-        "properties": {
-          "id": {
-            "description": "The id, as `vi-from-en-a1-u03-q01`.",
-            "type": "string",
-            "minLength": 1,
-            "pattern": "^[a-z0-9-]+-from-[a-z0-9-]+-u[0-9]{2}-q[0-9]{2}$"
-          },
-          "of": {
-            "description": "The sentence that is a model answer.",
-            "type": "string",
-            "minLength": 1,
-            "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*-[a-c][12]-u[0-9]{2}-(s|x)[0-9]{2}$"
-          },
-          "situation": {
-            "description": "The situation, in the source language.",
-            "type": "string",
-            "minLength": 1
-          },
-          "hint": {
-            "description": "A hint after the first mistake. It does not give the answer.",
-            "type": "string",
-            "minLength": 1
-          },
-          "answers": {
-            "type": "array",
-            "items": {
-              "description": "An answer grammar. `~` at the start means accepted with a note, `!` means a known mistake, and `::` stands before the id of the note.",
-              "type": "string",
-              "minLength": 1
-            },
-            "minItems": 1
-          },
-          "notes": {
-            "description": "The notes, by id.",
-            "type": "object",
-            "patternProperties": {
-              "^[a-z0-9-]+$": {
-                "type": "string",
-                "minLength": 1
-              }
-            },
-            "additionalProperties": false
-          },
-          "right": {
-            "description": "Answers that must be accepted. They test the grammar.",
-            "type": "array",
-            "items": {
-              "type": "string",
-              "minLength": 1
-            },
-            "minItems": 3
-          },
-          "wrong": {
-            "description": "Answers that must be refused.",
-            "type": "array",
-            "items": {
-              "type": "string",
-              "minLength": 1
-            },
-            "minItems": 3
-          }
-        }
-      }
     },
     "contrast": {
       "description": "Mistakes that speakers of the source language often make, with the reason.",
@@ -228,36 +143,40 @@
         }
       }
     },
-    "task": {
-      "description": "The task in the source language.",
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "card",
-        "goals"
-      ],
-      "properties": {
-        "card": {
-          "type": "string",
-          "minLength": 1
-        },
-        "goals": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "minLength": 1
-          },
-          "minItems": 2
-        },
-        "partner": {
-          "type": "string",
-          "minLength": 1
-        }
-      }
-    },
     "culture": {
       "type": "string",
       "minLength": 1
+    },
+    "mistakes": {
+      "description": "Mistakes in an answer that only these learners make, by the id of the question.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9-]+-u[0-9]{2}-q[0-9]{2}$": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "answer",
+              "text"
+            ],
+            "properties": {
+              "answer": {
+                "description": "An answer grammar with no mark at the start.",
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "description": "The reason, in the source language.",
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      },
+      "additionalProperties": false
     }
   }
 }

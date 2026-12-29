@@ -1,0 +1,98 @@
+schema: 1
+state: checked
+titles:
+  asking-for-things: Xin hoặc gọi một món
+  what-question: Hỏi “gì”
+  choice-question: Hỏi “cái này hay cái kia”
+  politeness: Nói lịch sự
+  counting-things: Đếm đồ vật
+  who-does-what: Biết ai làm gì
+  describing-words: Tả một đồ vật
+  yes-no-question: Hỏi câu có hoặc không
+  articles: Những từ như “a” và “the” trong tiếng Anh
+  verb-forms: Đổi dạng động từ
+  word-for-you: Gọi người đối diện
+grammar:
+  asking-for-things.give-me: "Bạn nói từ có nghĩa là “cho”, rồi từ chỉ mình, rồi món đồ. Nói như vậy không thô."
+  asking-for-things.i-want: "Bạn nói “tôi muốn” rồi nói món đồ. Trong quán, nói như vậy là bình thường."
+  asking-for-things.i-would-like: "Bạn dùng dạng lịch sự có nghĩa là “tôi muốn được”, rồi nói món đồ. Dạng “tôi muốn” nghe hơi cứng."
+  asking-for-things.thing-please: "Bạn nói món đồ trước, rồi nói từ có nghĩa là “cho tôi xin”."
+  what-question.in-place: Từ để hỏi đứng ở chỗ của câu trả lời. Thứ tự các từ không đổi.
+  what-question.first: Từ để hỏi đứng ở đầu câu hỏi.
+  choice-question.special-or: Câu hỏi có một từ riêng cho “hay”. Câu thường dùng từ khác.
+  choice-question.same-or: Từ “hoặc” giống nhau trong câu hỏi và trong câu thường.
+  choice-question.two-questions: "Bạn hỏi hai câu ngắn, câu này sau câu kia."
+  politeness.small-words: Những từ nhỏ ở đầu câu hoặc cuối câu tỏ ý kính trọng. Chúng không có nghĩa khác.
+  politeness.verb-form: Đuôi của động từ hoặc cuối câu tỏ ý kính trọng.
+  politeness.please-words: Những từ lịch sự như “xin” hoặc “làm ơn” tỏ ý kính trọng. Động từ cũng có thể có dạng mềm hơn.
+  counting-things.counting-word: Một từ chỉ loại đi cùng với số. Mỗi loại đồ vật có từ riêng.
+  counting-things.plural-ending: Số đứng trước đồ vật. Từ chỉ đồ vật đổi dạng khi có nhiều hơn một.
+  who-does-what.order: "Thứ tự các từ cho biết điều đó. Người đứng trước động từ, đồ vật đứng sau."
+  who-does-what.ending: Đuôi của từ cho biết điều đó. Vì vậy thứ tự các từ có thể thay đổi.
+  who-does-what.particle: Một từ nhỏ đứng sau mỗi phần cho biết điều đó. Động từ đứng ở cuối.
+  describing-words.after: Từ miêu tả đứng sau đồ vật.
+  describing-words.before: Từ miêu tả đứng trước đồ vật.
+  describing-words.both: Từ miêu tả có thể đứng trước hoặc sau đồ vật. Đuôi của nó đổi theo đồ vật.
+  yes-no-question.word-at-end: Một từ nhỏ ở cuối câu làm thành câu hỏi. Phần còn lại không đổi.
+  yes-no-question.word-at-start: Một từ nhỏ ở đầu câu làm thành câu hỏi. Phần còn lại không đổi.
+  yes-no-question.ending: Một đuôi gắn vào từ đầu tiên làm thành câu hỏi.
+  yes-no-question.verb-first: Một trợ động từ lên đứng ở đầu câu hỏi.
+  articles.a-and-the: "Có một từ cho thứ mới nói lần đầu, và một từ khác cho thứ mà cả hai người đều biết."
+  articles.the-only: Có một từ cho thứ mà cả hai người đều biết. Thứ mới nói lần đầu thì không cần từ nào.
+  articles.none: Không có những từ như vậy. Tình huống cho biết bạn nói đến thứ nào.
+  verb-forms.none: Động từ không bao giờ đổi. Các từ khác cho biết thời gian.
+  verb-forms.time: Động từ đổi theo thời gian. Nó không đổi theo người.
+  verb-forms.person-and-time: Động từ đổi theo người và theo thời gian.
+  word-for-you.age: Từ để gọi người khác và từ chỉ mình tùy theo tuổi tác và quan hệ. Bạn hãy nghĩ xem ai lớn tuổi hơn.
+  word-for-you.one-word: Một từ dùng được cho tất cả những người bạn gặp hằng ngày.
+  word-for-you.polite-word: Có một từ bình thường và một từ lịch sự.
+  word-for-you.name: "Người ta thường gọi tên hoặc nghề của người đó, không dùng từ có nghĩa là “bạn”."
+sounds:
+  tones: "Mỗi âm tiết có một thanh riêng, và thanh làm đổi nghĩa của từ."
+  tone-with-break: Giọng ngắt một chút ở giữa nguyên âm. Không phải vùng nào cũng đọc như vậy.
+  tone-that-stops: "Thanh này thấp, ngắn và dừng lại ngay."
+  low-and-rising-tone: Một thanh đi lên ngay. Thanh kia ở thấp.
+  tone-change: Một thanh có thể đổi khi đứng trước một thanh khác. Chữ viết không cho thấy điều này.
+  short-a: Có âm `a` dài và âm `a` ngắn. Hai âm làm thành hai từ khác nhau.
+  three-kinds-of-o: "Có ba nguyên âm gần với `o`. Bạn để ý môi: mở, tròn và dẹt."
+  flat-u: Bạn đọc `u` rồi kéo môi dẹt ra.
+  stops-without-air: Bạn khép miệng ở âm cuối và không bật hơi.
+  ng-at-start: Đây là âm `ng` như trong từ `nga`. Âm này đứng ở đầu từ.
+  s-at-end: Âm `s` ở cuối từ có nghĩa riêng. Lần nào bạn cũng phải đọc.
+  groups-at-end: "Có hai phụ âm trở lên ở cuối từ. Bạn đọc hết, không thêm nguyên âm ở giữa."
+  voice-at-end: Âm cuối có thể có tiếng hoặc không có tiếng. Nguyên âm trước âm có tiếng thì dài hơn.
+  k-at-end: Bạn đọc rõ âm `k` ở cuối để người nghe nhận ra.
+  m-at-end: Bạn khép môi khi đọc âm `m` ở cuối.
+  n-at-end: Đầu lưỡi chạm sau răng khi bạn đọc `n` ở cuối. Âm này có thể đổi nghĩa của từ.
+  n-and-ng: "Khi đọc `n`, đầu lưỡi nâng lên. Khi đọc `ng`, phần sau của lưỡi nâng lên."
+  long-and-short-i: "Hai âm khác nhau ở hình miệng, không chỉ ở độ dài."
+  long-and-short-u: Âm thứ nhất môi tròn và căng. Âm thứ hai môi thả lỏng.
+  th: Bạn đặt đầu lưỡi giữa hai hàm răng và cho hơi đi ra.
+  s-and-sh: "Khi đọc `s`, lưỡi ở sau răng. Khi đọc `sh`, lưỡi lùi lại và môi tròn."
+  v-and-w: "Khi đọc `v`, răng chạm môi. Khi đọc `w`, môi tròn và răng không chạm."
+  l-and-r: "Khi đọc `l`, lưỡi chạm sau răng. Âm `r` thì khác, nên bạn hãy nghe trước."
+  air-after-p-t: Hai âm khác nhau ở luồng hơi. Bạn đặt tay trước miệng để cảm thấy hơi.
+  tongue-back: "Với một âm, đầu lưỡi cong lên và lùi lại. Với âm kia, đầu lưỡi ở sau răng."
+  tongue-front: Bạn giữ đầu lưỡi sau răng dưới. Phần giữa của lưỡi nâng lên.
+  round-i: Bạn đọc `i` rồi tròn môi lại.
+  long-vowels: Nguyên âm dài kéo gấp đôi thời gian và có thể thành một từ khác.
+  double-consonants: Bạn giữ phụ âm một chút rồi mới đọc tiếp. Điều này có thể đổi nghĩa của từ.
+  ts-at-start: Âm này gồm `t` và `s` đọc liền nhau. Nó có thể đứng ở đầu từ.
+  z-and-j: "Cả hai âm đều có tiếng. Với âm thứ hai, lưỡi chạm vòm miệng trước."
+  tapped-r: "Đầu lưỡi chạm vòm miệng một lần, rất nhanh."
+  short-y: Phụ âm và âm `y` ngắn đọc chung một nhịp. Nguyên âm đầy đủ thì có hai nhịp.
+  n-with-own-beat: Âm `n` này có nhịp riêng. Bạn đừng nối nó với nguyên âm sau.
+  pitch-of-word: "Một phần của từ cao hơn, không phải to hơn."
+  j-in-job: Bạn bắt đầu bằng `d` rất ngắn rồi đọc tiếp và giữ giọng rung.
+  zh-in-measure: Đây là âm `sh` có rung giọng.
+  rough-h: Âm này gần như `kh` trong từ `không`.
+  s-and-z: Bạn đặt tay lên cổ. Cổ rung khi đọc `z` và không rung khi đọc `s`.
+  stress-of-word: Một âm tiết của từ được đọc mạnh hơn. Bạn cần nhớ đó là âm tiết nào.
+notes:
+  word-for-older: "Người nghe vẫn hiểu. Với người lớn tuổi hơn, bạn dùng từ cho thấy mình nhỏ tuổi hơn."
+  other-way-more-common: Câu này đúng. Ở đây người ta thường nói cách khác hơn.
+  you-are-older: Từ này cho thấy bạn là người lớn tuổi hơn.
+  you-are-younger: Từ này cho thấy bạn là người nhỏ tuổi hơn.
+  you-give: Câu này có nghĩa là bạn đưa món đồ cho người khác.
+  describing-word-order: Từ miêu tả phải đứng ở chỗ khác.
+  no-word-for-is: Câu hỏi này không có từ có nghĩa là “là”.

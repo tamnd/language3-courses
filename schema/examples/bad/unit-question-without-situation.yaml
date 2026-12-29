@@ -1,0 +1,10 @@
+# expect: 'asks' is a required property
+schema: 1
+unit: a1-u03
+state: draft
+words: []
+patterns: []
+sentences: []
+scene: {lines: []}
+questions:
+  - {id: vi-a1-u03-q01, answers: [Cho em trà], right: [Cho em trà, cho em trà, Cho em trà!], wrong: [Trà, Em, Cho]}

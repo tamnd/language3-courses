@@ -1,0 +1,119 @@
+# The points in which languages differ. A language says in language.yaml which value it has. The texts here are for writers.
+schema: 1
+grammar:
+  asking-for-things:
+    about: How a person asks for a thing in a shop.
+    values:
+      give-me: "Say the word for `give`, then the word for you, then the thing. This is not rude."
+      i-want: Say `I want` and then the thing. This is normal in a shop.
+      i-would-like: Say `I would like` and then the thing. The plain form `I want` sounds hard.
+      thing-please: "Say the thing first, and then a word that means `please give me`."
+  what-question:
+    about: Where the word for `what` stands in a question.
+    values:
+      in-place: The word for `what` stands where the answer will stand. The order of the words does not change.
+      first: The word for `what` stands at the start of the question.
+  choice-question:
+    about: How a question offers two things.
+    values:
+      special-or: A question has its own word for `or`. A normal sentence uses another word.
+      same-or: The word for `or` is the same in a question and in a normal sentence.
+      two-questions: "You ask two short questions, one after the other."
+  politeness:
+    about: How a person shows respect in a sentence.
+    values:
+      small-words: Small words at the start or at the end of the sentence show respect. They have no other meaning.
+      verb-form: The end of the verb or of the sentence shows respect.
+      please-words: "Polite words, as `please`, show respect. The verb can also have a soft form."
+  counting-things:
+    about: What stands between a number and a thing.
+    values:
+      counting-word: A counting word stands with the number. Each kind of thing has its own counting word.
+      plural-ending: The number stands before the thing. The word for the thing changes when there is more than one.
+  who-does-what:
+    about: How you know who does something and who or what gets it.
+    values:
+      order: "The order of the words shows it. The person stands before the verb, and the thing stands after it."
+      ending: The ending of the word shows it. So the order of the words can change.
+      particle: A small word after each part shows it. The verb stands at the end.
+  describing-words:
+    about: Where a describing word stands.
+    values:
+      after: The describing word stands after the thing.
+      before: The describing word stands before the thing.
+      both: The describing word can stand before or after the thing. Its ending agrees with the thing.
+  yes-no-question:
+    about: How a sentence becomes a question with the answer yes or no.
+    values:
+      word-at-end: A small word at the end makes the question. The rest does not change.
+      word-at-start: A small word at the start makes the question. The rest does not change.
+      ending: An ending on the first word makes the question.
+      verb-first: A helping verb goes to the start of the question.
+  articles:
+    about: The words for `a` and `the`.
+    values:
+      a-and-the: "There is a word for one thing that is new, and another word for a thing that both people know."
+      the-only: There is a word for a thing that both people know. A new thing has no such word.
+      none: There are no such words. The situation shows which thing you mean.
+  verb-forms:
+    about: What changes in a verb.
+    values:
+      none: The verb never changes. Other words show the time.
+      time: The verb changes with the time. It does not change with the person.
+      person-and-time: The verb changes with the person and with the time.
+  word-for-you:
+    about: How you say `you` to a person.
+    values:
+      age: The word for `you` and the word for `I` depend on age and family. Ask yourself who is older.
+      one-word: One word for `you` works for all people whom you meet each day.
+      polite-word: There is one normal word for `you` and one polite word.
+      name: People often say the name or the job of the person and not a word for `you`.
+sounds:
+  tones: The tune of a syllable changes the word.
+  tone-with-break: A tone with a short break in the middle of the vowel.
+  tone-that-stops: A low tone that is short and stops at once.
+  low-and-rising-tone: A tone that rises and a tone that stays low.
+  tone-change: A tone changes before another tone.
+  short-a: Two or more kinds of `a` that differ in length.
+  three-kinds-of-o: Three vowels that are close to `o`.
+  flat-u: A sound like `u` with flat lips.
+  stops-without-air: "`p`, `t` and `k` at the end with no air."
+  ng-at-start: The sound `ng` at the start of a word.
+  s-at-end: The sound `s` or `z` at the end of a word.
+  groups-at-end: Two or more consonants at the end of a word.
+  voice-at-end: "`t` and `d`, or `s` and `z`, at the end of a word."
+  k-at-end: The sound `k` at the end of a word.
+  m-at-end: The sound `m` at the end of a word.
+  n-at-end: The sound `n` at the end of a word.
+  n-and-ng: "`n` and `ng` at the end of a word."
+  long-and-short-i: The vowels of `sheep` and `ship`.
+  long-and-short-u: The vowels of `fool` and `full`.
+  th: The sounds of `th` in `three` and `this`.
+  s-and-sh: "`s` and `sh`."
+  v-and-w: "`v` and `w`."
+  l-and-r: "`l` and `r`."
+  air-after-p-t: "`p` and `t` with much air, `b` and `d` with none."
+  tongue-back: Sounds with the tongue curled back.
+  tongue-front: Sounds with the flat front part of the tongue.
+  round-i: The vowel `i` with round lips.
+  long-vowels: A long vowel and a short vowel make different words.
+  double-consonants: A consonant that you hold for a moment.
+  ts-at-start: The sound `ts` at the start of a word.
+  z-and-j: "`z` and the first sound of `job`."
+  tapped-r: An `r` that is one short tap of the tongue.
+  short-y: A short `y` in one beat with the consonant before it.
+  n-with-own-beat: An `n` that has its own beat.
+  pitch-of-word: One part of a word is higher.
+  j-in-job: The first sound of `job`.
+  zh-in-measure: The sound in the middle of `measure`.
+  rough-h: A rough `h` at the back of the mouth.
+  s-and-z: "`s` with no voice and `z` with voice."
+  stress-of-word: One syllable of a word is stronger.
+notes:
+  word-for-older: "The word is right between equals, and the seller is older."
+  other-way-more-common: "The sentence is correct, and people use another sentence here."
+  you-are-older: The word makes the learner the older person.
+  you-are-younger: The word makes the learner the younger person.
+  you-give: The sentence says that the learner gives the thing.
+  describing-word-order: The describing word is in the wrong place.
+  no-word-for-is: The question has no word for `is`.

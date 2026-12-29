@@ -1,0 +1,16 @@
+# `{language}` stands for the name of the language that the learner chooses.
+schema: 1
+state: checked
+title: "{language} for English speakers"
+about: "You learn to hear, say and read {language} in the things that you do each day."
+names:
+  vi: Vietnamese
+  en: English
+  zh: Chinese
+  ja: Japanese
+  eo: Esperanto
+  la: Latin
+readings:
+  pinyin: pinyin
+  kana: kana
+  romaji: Latin letters

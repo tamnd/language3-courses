@@ -15,6 +15,7 @@ units:
     patterns: ["... から来ました", "... は ... です"]
   - id: a1-u03
     can_do: order food and drink
+    topic: order-food
     patterns: ["[thing] をください", "[thing] はありますか", "[thing] と [thing]"]
     sound: ja.s.double-consonant
   - id: a1-u04

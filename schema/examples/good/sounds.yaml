@@ -3,5 +3,6 @@ state: draft
 contrasts:
   - id: vi.s.a-aa
     kind: vowel
+    point: short-a
     items: [a, â]
     examples: [[cam, câm]]

@@ -4,34 +4,42 @@ state: draft
 contrasts:
   - id: eo.s.c-ch
     kind: consonant
+    point: ts-at-start
     items: ["c", "ĉ"]
     examples: [[celo, ĉelo]]
   - id: eo.s.s-sh
     kind: consonant
+    point: s-and-sh
     items: ["s", "ŝ"]
     examples: [[sako, ŝako]]
   - id: eo.s.g-dj
     kind: consonant
+    point: j-in-job
     items: ["g", "ĝ"]
     examples: [[ago, aĝo]]
   - id: eo.s.j-zh
     kind: consonant
+    point: zh-in-measure
     items: ["j", "ĵ"]
     examples: [[juro, ĵuro]]
   - id: eo.s.h-kh
     kind: consonant
+    point: rough-h
     items: ["h", "ĥ"]
     examples: [[horo, ĥoro]]
   - id: eo.s.s-z
     kind: consonant
+    point: s-and-z
     items: ["s", "z"]
     examples: [[roso, rozo]]
   - id: eo.s.l-r
     kind: consonant
+    point: l-and-r
     items: ["l", "r"]
     examples: [[lando, rando]]
   - id: eo.s.final-n
     kind: final
+    point: n-at-end
     items: ["-n", "no ending"]
     examples: [[domo, domon], [kafo, kafon]]
     note: "The ending `-n` shows the thing that somebody wants, sees or has."
@@ -41,5 +49,6 @@ contrasts:
     examples: [[floro, floroj], [domo, domoj]]
   - id: eo.s.stress
     kind: stress
+    point: stress-of-word
     items: ["the last syllable but one"]
     examples: [[kafo, kafejo], [telefono, telefoni]]

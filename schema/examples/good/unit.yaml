@@ -1,22 +1,35 @@
 schema: 1
 unit: a1-u03
+topic: order-food
 state: draft
 words:
-  - {id: vi.w.tra, text: trà, kind: noun}
-  - {id: vi.w.cho, text: cho, kind: verb}
-  - {id: vi.w.em, text: em, kind: pronoun, unit: a1-u01}
+  - {id: vi.w.tra, text: trà, kind: noun, means: [tea]}
+  - {id: vi.w.cho, text: cho, kind: verb, means: [give]}
+  - {id: vi.w.em, text: em, kind: pronoun, means: [younger-person, i, you], unit: a1-u01}
 patterns:
   - id: vi.p.cho-request
     form: cho + [person] + [thing]
+    point: asking-for-things
     examples: [vi-a1-u03-s01]
 sentences:
   - id: vi-a1-u03-s01
     who: anna
     text: Cho em trà.
+    says: tea-please
     words: [cho, em, trà]
   - id: vi-a1-u03-s02
     text: Trà, em.
     words: [trà, em]
+questions:
+  - id: vi-a1-u03-q01
+    asks: tea-from-older-seller
+    of: vi-a1-u03-s01
+    answers:
+      - "Cho em [một] trà [ạ]"
+      - "~ Cho tôi [một] trà :: word-for-older"
+      - "! Em cho trà :: you-give"
+    right: [Cho em trà, Cho em một trà, Cho em trà ạ]
+    wrong: [Em cho trà, Trà, Cho trà em]
 scene:
   place: a tea shop
   lines: [vi-a1-u03-s01, vi-a1-u03-s02]

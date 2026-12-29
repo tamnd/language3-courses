@@ -1,0 +1,98 @@
+schema: 1
+state: checked
+titles:
+  asking-for-things: 点东西、要东西
+  what-question: 问“什么”
+  choice-question: 问“这个还是那个”
+  politeness: 说得有礼貌
+  counting-things: 数东西
+  who-does-what: 看出谁做什么
+  describing-words: 说东西怎么样
+  yes-no-question: 问“是不是”
+  articles: 像英语 `a` 和 `the` 的词
+  verb-forms: 动词的变化
+  word-for-you: 称呼对方
+grammar:
+  asking-for-things.give-me: 先说“给”，再说“我”，最后说东西。这样说很自然，不会没礼貌。
+  asking-for-things.i-want: 先说“我要”，再说东西。在店里这样说很自然。
+  asking-for-things.i-would-like: 用客气的“我想要”，再说东西。直接说“我要”听起来有点硬。
+  asking-for-things.thing-please: 先说东西，再说表示“请给我”的词。
+  what-question.in-place: “什么”放在回答的位置上，词的顺序不变。
+  what-question.first: “什么”放在问句的开头。
+  choice-question.special-or: 问句里的“还是”是专门的词。一般的句子用另外一个词。
+  choice-question.same-or: 问句和一般的句子用同一个“或者”。
+  choice-question.two-questions: 连着问两个短问句。
+  politeness.small-words: 句子开头或者末尾的小词表示尊敬，没有别的意思。
+  politeness.verb-form: 动词或者句子的结尾表示尊敬。
+  politeness.please-words: 用“请”这样的词表示礼貌。动词也可以用比较客气的说法。
+  counting-things.counting-word: 数字后面要有量词。不同的东西用不同的量词。
+  counting-things.plural-ending: 数字直接放在东西前面。不止一个的时候，名词要变。
+  who-does-what.order: 看词的顺序。人在动词前面，东西在动词后面。
+  who-does-what.ending: 看词尾。所以词的顺序可以变。
+  who-does-what.particle: 每个部分后面有一个小词表示它的作用。动词放在最后。
+  describing-words.after: 形容的词放在东西后面。
+  describing-words.before: 形容的词放在东西前面。
+  describing-words.both: 形容的词可以在前面，也可以在后面。它的词尾跟着东西变。
+  yes-no-question.word-at-end: 句子末尾加一个小词就是问句，别的都不变。
+  yes-no-question.word-at-start: 句子开头加一个小词就是问句，别的都不变。
+  yes-no-question.ending: 第一个词加上词尾就是问句。
+  yes-no-question.verb-first: 助动词放到问句的开头。
+  articles.a-and-the: 第一次说到的东西用一个词，两个人都知道的东西用另外一个词。
+  articles.the-only: 两个人都知道的东西前面有一个词。第一次说到的东西不用加词。
+  articles.none: 没有这样的词。看情况就知道说的是哪一个。
+  verb-forms.none: 动词不变，用别的词表示时间。
+  verb-forms.time: 动词按时间变，不按人变。
+  verb-forms.person-and-time: 动词按人变，也按时间变。
+  word-for-you.age: “你”和“我”按年纪和关系来选。先想一想谁的年纪大。
+  word-for-you.one-word: 平时对谁都可以用同一个“你”。
+  word-for-you.polite-word: 有一般的“你”，也有客气的“您”。
+  word-for-you.name: 人们常常叫对方的名字或者职业，不说“你”。
+sounds:
+  tones: 每个音节有自己的声调。声调变了，词的意思也变。
+  tone-with-break: 声音在元音中间断一下。不是每个地方都这样说。
+  tone-that-stops: 这个声调又低又短，声音马上停住。
+  low-and-rising-tone: 一个声调马上往上走，另一个停在低处。
+  tone-change: 一个声调在另一个声调前面会变，写法不变。
+  short-a: "`a` 有长有短，长短不同就是不同的词。"
+  three-kinds-of-o: 有三个跟 `o` 很近的元音。看嘴唇：张开、圆、扁。
+  flat-u: 说 `u` 的时候，把嘴唇拉平。
+  stops-without-air: 最后的音要闭住，不出气。
+  ng-at-start: 这是“唱”末尾的 `ng`。这里它放在词的开头。
+  s-at-end: 词尾的 `s` 有意思，每次都要说出来。
+  groups-at-end: 词尾有两个或更多的辅音。都要说出来，中间不加元音。
+  voice-at-end: 最后的音有的振动声带，有的不振动。振动的音前面，元音比较长。
+  k-at-end: 词尾的 `k` 要让人听见。
+  m-at-end: 说词尾的 `m` 时，嘴唇要合上。
+  n-at-end: 说词尾的 `n` 时，舌尖碰到牙齿后面。这个音可以改变意思。
+  n-and-ng: 说 `n` 时舌尖往上，说 `ng` 时舌头后面往上。
+  long-and-short-i: 这两个音不只是长短不同，嘴的形状也不同。
+  long-and-short-u: 第一个音嘴唇又圆又紧，第二个音嘴唇放松。
+  th: 把舌尖放在上下牙齿中间，让气出来。
+  s-and-sh: 说 `s` 时舌头在牙齿后面。说 `sh` 时舌头往后，嘴唇变圆。
+  v-and-w: 说 `v` 时上牙碰下嘴唇。说 `w` 时嘴唇圆，牙齿不碰嘴唇。
+  l-and-r: 说 `l` 时舌尖碰牙齿后面。`r` 不一样，先多听。
+  air-after-p-t: 这两个音的区别是气流。把手放在嘴前面就能感觉到。
+  tongue-back: 一个音舌尖往上往后，另一个音舌尖在牙齿后面。
+  tongue-front: 舌尖放在下牙后面，舌头中间往上。
+  round-i: 说 `i` 的时候，把嘴唇变圆。
+  long-vowels: 长元音的时间是短元音的两倍，可以变成另外一个词。
+  double-consonants: 辅音要停一下再往下说。这可以改变词的意思。
+  ts-at-start: 这个音像拼音的 `c`，可以放在词的开头。
+  z-and-j: 两个音都要振动声带。说第二个音时，舌头先碰一下上面。
+  tapped-r: 舌尖很快地碰一下上面。
+  short-y: 辅音和短的 `y` 一起是一拍。完整的元音是两拍。
+  n-with-own-beat: 这个 `n` 自己有一拍，不要和后面的元音连在一起。
+  pitch-of-word: 词的一部分比较高，不是比较大声。
+  j-in-job: 先发很短的 `d`，再振动声带。
+  zh-in-measure: 这是振动声带的 `sh`。
+  rough-h: 这个音像拼音的 `h`，但是更重。
+  s-and-z: 把手放在喉咙上。说 `z` 时会振动，说 `s` 时不会。
+  stress-of-word: 词里有一个音节比较重。要记住是哪一个。
+notes:
+  word-for-older: 别人听得懂。对年纪大的人，请用表示自己年纪小的词。
+  other-way-more-common: 这句话没有错。在这里人们更常用另外一种说法。
+  you-are-older: 这个词说明你的年纪大。
+  you-are-younger: 这个词说明你的年纪小。
+  you-give: 这句话的意思是你把东西给别人。
+  describing-word-order: 形容的词不放在这里。
+  no-word-for-is: 这个问句不用“是”。

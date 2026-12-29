@@ -1,0 +1,210 @@
+schema: 1
+unit: a1-u03
+topic: order-food
+state: checked
+words:
+  - {id: vi.w.chao, text: chào, kind: interjection, means: [hello], unit: a1-u01}
+  - {id: vi.w.em, text: em, kind: pronoun, means: [younger-person, i, you], unit: a1-u01}
+  - {id: vi.w.anh, text: anh, kind: pronoun, means: [older-man, i, you], unit: a1-u01}
+  - {id: vi.w.chi, text: chị, kind: pronoun, means: [older-woman, i, you], unit: a1-u01}
+  - {id: vi.w.khong, text: không, kind: adverb, means: [no], unit: a1-u02}
+  - {id: vi.w.va, text: và, kind: conjunction, means: [and], unit: a1-u02}
+  - {id: vi.w.uong, text: uống, kind: verb, means: [drink]}
+  - {id: vi.w.an, text: ăn, kind: verb, means: [eat]}
+  - {id: vi.w.gi, text: gì, kind: question, means: [what]}
+  - {id: vi.w.cho, text: cho, kind: verb, means: [give]}
+  - {id: vi.w.mot, text: một, kind: number, means: [one]}
+  - {id: vi.w.hai, text: hai, kind: number, means: [two]}
+  - {id: vi.w.muoi, text: mươi, kind: number, means: [tens]}
+  - {id: vi.w.lam, text: lăm, kind: number, means: [five-after-ten]}
+  - {id: vi.w.nghin, text: nghìn, kind: number, means: [thousand], varieties: {south: ngàn}}
+  - {id: vi.w.ca-phe, text: cà phê, kind: noun, means: [coffee], origin: café}
+  - {id: vi.w.tra, text: trà, kind: noun, means: [tea], han: 茶}
+  - {id: vi.w.sua, text: sữa, kind: noun, means: [milk]}
+  - {id: vi.w.da, text: đá, kind: noun, means: [ice]}
+  - {id: vi.w.duong, text: đường, kind: noun, means: [sugar], han: 糖}
+  - {id: vi.w.nong, text: nóng, kind: adjective, means: [hot]}
+  - {id: vi.w.banh-mi, text: bánh mì, kind: noun, means: [filled-roll, bread], classifier: ổ}
+  - {id: vi.w.o, text: ổ, kind: classifier, means: [loaf], varieties: {north: cái}}
+  - {id: vi.w.o-day, text: ở đây, kind: adverb, means: [here]}
+  - {id: vi.w.hay, text: hay, kind: conjunction, means: [or-question]}
+  - {id: vi.w.mang-ve, text: mang về, kind: verb, means: [take-away]}
+  - {id: vi.w.bao-nhieu, text: bao nhiêu, kind: question, means: [how-much]}
+  - {id: vi.w.tien, text: tiền, kind: noun, means: [money], han: 錢}
+  - {id: vi.w.gui, text: gửi, kind: verb, means: [hand-over]}
+  - {id: vi.w.cam-on, text: cảm ơn, kind: verb, means: [thank], han: 感恩}
+  - {id: vi.w.da-yes, text: dạ, kind: particle, means: [polite-start]}
+  - {id: vi.w.a, text: ạ, kind: particle, means: [polite-end]}
+  - {id: vi.w.oi, text: ơi, kind: particle, means: [calling-word]}
+  - {id: vi.w.oi-oh, text: ôi, kind: interjection, means: [oh]}
+  - {id: vi.w.xin-loi, text: xin lỗi, kind: verb, means: [sorry]}
+  - {id: vi.w.lay, text: lấy, kind: verb, means: [take]}
+patterns:
+  - id: vi.p.cho-request
+    form: "cho + [person] + [thing]"
+    point: asking-for-things
+    examples: [vi-a1-u03-s02, vi-a1-u03-s08, vi-a1-u03-s10, vi-a1-u03-s12, vi-a1-u03-s14]
+  - id: vi.p.gi-question
+    form: "[person] + [verb] + gì?"
+    point: what-question
+    examples: [vi-a1-u03-s01, vi-a1-u03-s09]
+  - id: vi.p.hay-or
+    form: "[A] hay [B]?"
+    point: choice-question
+    examples: [vi-a1-u03-s03, vi-a1-u03-s11]
+  - id: vi.p.da-a
+    form: "dạ, ... ạ"
+    point: politeness
+    examples: [vi-a1-u03-s04, vi-a1-u03-s13]
+sentences:
+  - id: vi-a1-u03-s01
+    who: minh
+    text: "Chào em. Em uống gì?"
+    says: hello-what-to-drink
+    words: [chào, em, em, uống, gì]
+  - id: vi-a1-u03-s02
+    who: anna
+    text: Cho em một cà phê sữa đá.
+    says: iced-milk-coffee-please
+    words: [cho, em, một, cà phê, sữa, đá]
+    varieties: {north: Cho em một nâu đá.}
+  - id: vi-a1-u03-s03
+    who: minh
+    text: "Em uống ở đây hay mang về?"
+    says: here-or-take-away
+    words: [em, uống, ở đây, hay, mang về]
+  - id: vi-a1-u03-s04
+    who: anna
+    text: "Dạ, em uống ở đây. Bao nhiêu tiền ạ?"
+    says: here-how-much
+    words: [dạ, em, uống, ở đây, bao nhiêu, tiền, ạ]
+  - id: vi-a1-u03-s05
+    who: minh
+    text: Hai mươi lăm nghìn.
+    says: price-25-thousand
+    words: [hai, mươi, lăm, nghìn]
+    varieties: {south: Hai mươi lăm ngàn.}
+  - id: vi-a1-u03-s06
+    who: anna
+    text: Em gửi anh.
+    says: here-you-are
+    words: [em, gửi, anh]
+  - id: vi-a1-u03-s07
+    who: minh
+    text: Cảm ơn em.
+    says: thank-you
+    words: [cảm ơn, em]
+  - id: vi-a1-u03-s08
+    who: anna
+    text: Cho em một trà đá.
+    says: iced-tea-please
+    words: [cho, em, một, trà, đá]
+  - id: vi-a1-u03-s09
+    who: lan
+    text: "Chị ăn gì ạ?"
+    says: what-to-eat
+    words: [chị, ăn, gì, ạ]
+  - id: vi-a1-u03-s10
+    who: anna
+    text: Cho chị một ổ bánh mì.
+    says: filled-roll-please
+    words: [cho, chị, một, ổ, bánh mì]
+  - id: vi-a1-u03-s11
+    who: lan
+    text: "Trà nóng hay trà đá ạ?"
+    says: hot-tea-or-iced-tea
+    words: [trà, nóng, hay, trà, đá, ạ]
+  - id: vi-a1-u03-s12
+    who: anna
+    text: "Cho chị trà đá, không đường."
+    says: iced-tea-no-sugar
+    words: [cho, chị, trà, đá, không, đường]
+  - id: vi-a1-u03-s13
+    who: anna
+    text: "Dạ, em cảm ơn anh ạ."
+    says: thank-you-very-much
+    words: [dạ, em, cảm ơn, anh, ạ]
+  - id: vi-a1-u03-s14
+    who: anna
+    text: Cho em một trà nóng và một cà phê sữa đá.
+    says: hot-tea-and-iced-milk-coffee
+    words: [cho, em, một, trà, nóng, và, một, cà phê, sữa, đá]
+  - id: vi-a1-u03-x01
+    who: lan
+    text: "Dạ, em gửi chị cà phê."
+    says: here-is-your-coffee
+    words: [dạ, em, gửi, chị, cà phê]
+  - id: vi-a1-u03-x02
+    who: anna
+    text: "Em ơi, cà phê nóng! Chị uống cà phê đá."
+    says: this-coffee-is-hot
+    words: [em, ơi, cà phê, nóng, chị, uống, cà phê, đá]
+  - id: vi-a1-u03-x03
+    who: lan
+    text: "Ôi, em xin lỗi chị!"
+    says: oh-i-am-sorry
+    words: [ôi, em, xin lỗi, chị]
+  - id: vi-a1-u03-x04
+    who: lan
+    text: "Cà phê sữa đá hay cà phê đá ạ?"
+    says: iced-coffee-with-or-without-milk
+    words: [cà phê, sữa, đá, hay, cà phê, đá, ạ]
+  - id: vi-a1-u03-x05
+    who: anna
+    text: Cho chị cà phê sữa đá.
+    says: iced-milk-coffee-please
+    words: [cho, chị, cà phê, sữa, đá]
+  - id: vi-a1-u03-x06
+    who: anna
+    text: "Bao nhiêu tiền em?"
+    says: how-much-is-it
+    words: [bao nhiêu, tiền, em]
+  - id: vi-a1-u03-x07
+    who: lan
+    text: "Dạ, em không lấy tiền ạ."
+    says: i-take-no-money
+    words: [dạ, em, không, lấy, tiền, ạ]
+  - id: vi-a1-u03-x08
+    who: anna
+    text: "Ôi, chị cảm ơn em!"
+    says: oh-thank-you
+    words: [ôi, chị, cảm ơn, em]
+questions:
+  - id: vi-a1-u03-q01
+    asks: coffee-from-older-seller
+    of: vi-a1-u03-s02
+    answers:
+      - "Cho em [một] [ly | cốc] (cà phê sữa đá | nâu đá) [ạ | nhé]"
+      - "~ Cho (tôi | mình) [một] [ly | cốc] (cà phê sữa đá | nâu đá) [ạ] :: word-for-older"
+      - "~ Em muốn [một] [ly | cốc] cà phê sữa đá [ạ] :: other-way-more-common"
+      - "! Cho (anh | chị) [một] [ly | cốc] cà phê sữa đá :: you-are-older"
+      - "! Em cho [một] [ly | cốc] cà phê sữa đá :: you-give"
+    right: [Cho em một cà phê sữa đá, Cho em nâu đá ạ, Cho tôi một ly cà phê sữa đá]
+    wrong: [Em cho một cà phê sữa đá, Cho em một trà đá, Cà phê]
+  - id: vi-a1-u03-q02
+    asks: roll-from-younger-seller
+    of: vi-a1-u03-s10
+    answers:
+      - "Cho chị [một] [ổ | cái | chiếc] bánh mì [nhé | em | nha]"
+      - "[Em ơi] cho chị [một] [ổ | cái | chiếc] bánh mì [nhé | nha]"
+      - "! Cho em [một] [ổ | cái | chiếc] bánh mì [ạ] :: you-are-younger"
+    right: [Cho chị một ổ bánh mì, Cho chị bánh mì nhé, Em ơi cho chị một cái bánh mì]
+    wrong: [Cho em một ổ bánh mì, Chị cho một ổ bánh mì, Bánh mì]
+  - id: vi-a1-u03-q03
+    asks: ask-the-price
+    answers:
+      - "[Dạ] bao nhiêu tiền [ạ | anh | vậy anh | thế anh]"
+      - "[Dạ] [của em] hết bao nhiêu [tiền] [ạ | anh]"
+      - "! Bao nhiêu là tiền [ạ] :: no-word-for-is"
+    right: [Bao nhiêu tiền ạ, Dạ bao nhiêu tiền, Hết bao nhiêu ạ]
+    wrong: [Bao nhiêu là tiền, Tiền gì, Bao nhiêu em]
+scene:
+  place: a coffee cart in District 3 of Ho Chi Minh City
+  lines: [vi-a1-u03-s01, vi-a1-u03-s02, vi-a1-u03-s03, vi-a1-u03-s04, vi-a1-u03-s05, vi-a1-u03-s06, vi-a1-u03-s07]
+story:
+  title: Ly cà phê nóng
+  lines: [vi-a1-u03-x01, vi-a1-u03-x02, vi-a1-u03-x03, vi-a1-u03-x04, vi-a1-u03-x05, vi-a1-u03-x06, vi-a1-u03-x07, vi-a1-u03-x08]
+sound: vi.s.a-aa
+task:
+  model:
+    - [vi-a1-u03-s01, vi-a1-u03-s14, vi-a1-u03-s03, vi-a1-u03-s04, vi-a1-u03-s05, vi-a1-u03-s06, vi-a1-u03-s07]

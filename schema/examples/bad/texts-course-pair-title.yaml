@@ -1,0 +1,7 @@
+# expect: 'pair' was unexpected
+schema: 1
+state: draft
+pair: vi-from-en
+title: "{language} for English speakers"
+about: You learn to speak with people.
+names: {}

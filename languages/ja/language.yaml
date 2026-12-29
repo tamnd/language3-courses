@@ -1,6 +1,6 @@
 schema: 1
 code: ja
-name: {own: 日本語, en: Japanese, vi: tiếng Nhật, zh: 日语}
+name: {own: 日本語, en: Japanese}
 iso639_3: jpn
 glottocode: nucl1643
 script: Jpan
@@ -13,11 +13,25 @@ case: ignore
 typo_from: 0
 readings:
   kana:
-    name: {en: kana, vi: kana, zh: 假名}
     accept_until: a1-u20
   romaji:
-    name: {en: Latin letters, vi: chữ La-tinh, zh: 罗马字}
     show_until: a1-u04
     accept_until: a1-u04
 varieties: {tokyo: Standard Japanese, osaka: Speech of Osaka}
+# The value of each point in core/points.yaml. A program compares two languages with them.
+grammar:
+  asking-for-things: thing-please
+  what-question: in-place
+  choice-question: two-questions
+  politeness: verb-form
+  counting-things: counting-word
+  who-does-what: particle
+  describing-words: before
+  yes-no-question: word-at-end
+  articles: none
+  verb-forms: time
+  word-for-you: name
+# The sounds from core/points.yaml that people already know when they speak this language.
+has_sounds: [long-vowels, double-consonants, ts-at-start, tapped-r, short-y, n-with-own-beat, pitch-of-word,
+  s-and-sh, s-and-z, z-and-j, j-in-job]
 state: draft

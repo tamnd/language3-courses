@@ -1,0 +1,7 @@
+# expect: does not match any of the regexes
+schema: 1
+state: draft
+titles: {}
+grammar: {give-me: Say the word for `give`.}
+sounds: {}
+notes: {}

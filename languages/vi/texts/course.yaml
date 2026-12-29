@@ -1,0 +1,16 @@
+# `{language}` stands for the name of the language that the learner chooses.
+schema: 1
+state: checked
+title: "{language} cho người Việt"
+about: "Bạn học để nghe, nói và đọc {language} trong những việc của mỗi ngày."
+names:
+  vi: Tiếng Việt
+  en: Tiếng Anh
+  zh: Tiếng Trung
+  ja: Tiếng Nhật
+  eo: Quốc tế ngữ
+  la: Tiếng La-tinh
+readings:
+  pinyin: bính âm
+  kana: kana
+  romaji: chữ La-tinh

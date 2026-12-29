@@ -1,0 +1,4 @@
+# expect: does not match any of the regexes
+schema: 1
+topic: order-food
+messages: {Tea please: "Tea, please."}

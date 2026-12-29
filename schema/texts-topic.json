@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/tamnd/language3-courses/main/schema/texts-topic.json",
+  "title": "texts-topic",
+  "description": "The texts of one topic. The language in which the learner reads. One file works for all languages that a person can learn.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "topic",
+    "state"
+  ],
+  "properties": {
+    "schema": {
+      "description": "The number of the format. It is 1 in all files.",
+      "const": 1
+    },
+    "topic": {
+      "description": "The id of the topic. It is the name of the file.",
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "state": {
+      "description": "The state of the text. A person moves it past `checked`.",
+      "enum": [
+        "draft",
+        "checked",
+        "read",
+        "heard",
+        "tried"
+      ]
+    },
+    "readers": {
+      "description": "The people who read the file. A state from `read` on needs one or more.",
+      "type": "array",
+      "items": {
+        "description": "Name or role of a person who read the file, with the date, as `Reader A 2027-02-01`.",
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "can_do": {
+      "type": "string"
+    },
+    "ideas": {
+      "description": "The word for each idea.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "messages": {
+      "description": "The meaning of each message.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "situations": {
+      "description": "The text of each situation.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "task": {
+      "description": "The task.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "card",
+        "goals"
+      ],
+      "properties": {
+        "card": {
+          "type": "string"
+        },
+        "goals": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "partner": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

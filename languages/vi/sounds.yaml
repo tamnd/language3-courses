@@ -4,40 +4,49 @@ state: draft
 contrasts:
   - id: vi.s.tone-level-falling
     kind: tone
+    point: tones
     items: ["ngang", "huyền"]
     examples: [[ba, bà], [ma, mà], [đa, đà]]
   - id: vi.s.tone-rising-level
     kind: tone
+    point: tones
     items: ["sắc", "ngang"]
     examples: [[ba, bá], [đa, đá], [ca, cá]]
   - id: vi.s.tone-hoi-nga
     kind: tone
+    point: tone-with-break
     items: ["hỏi", "ngã"]
     examples: [[mả, mã], [bảo, bão], [nghỉ, nghĩ]]
     note: "In the south the two tones sound the same. Test them only with the northern voice."
   - id: vi.s.tone-nang
     kind: tone
+    point: tone-that-stops
     items: ["nặng", "huyền"]
     examples: [[bà, bạ], [mà, mạ], [là, lạ]]
   - id: vi.s.a-aa
     kind: vowel
+    point: short-a
     items: ["a", "ă", "â"]
     examples: [[cam, câm], [tám, tắm, tấm], [lan, lăn, lân]]
   - id: vi.s.o-oo
     kind: vowel
+    point: three-kinds-of-o
     items: ["o", "ô", "ơ"]
     examples: [[co, cô, cơ], [to, tô, tơ]]
   - id: vi.s.u-uw
     kind: vowel
+    point: flat-u
     items: ["u", "ư"]
     examples: [[tu, tư], [thu, thư], [cú, cứ]]
   - id: vi.s.final-stop
     kind: final
+    point: stops-without-air
     items: ["-p", "-t", "-c"]
     examples: [[cáp, cát, các], [lạp, lạt, lạc]]
     note: "The mouth closes and no air comes out."
   - id: vi.s.ng-start
     kind: consonant
+    point: ng-at-start
     items: ["ng", "n"]
     examples: [[nga, na], [ngon, non], [ngày, này]]
   - id: vi.s.d-dd

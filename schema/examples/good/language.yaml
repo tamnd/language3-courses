@@ -1,6 +1,6 @@
 schema: 1
 code: vi
-name: {own: Tiếng Việt, en: Vietnamese, vi: tiếng Việt}
+name: {own: Tiếng Việt, en: Vietnamese}
 iso639_3: vie
 script: Latn
 direction: ltr
@@ -17,5 +17,6 @@ fold: NFC
 case: ignore
 typo_from: 0
 varieties: {south: Ho Chi Minh City, north: Hanoi}
-course: {title: "{language} cho người Việt", about: "Bạn học để nói chuyện với người khác."}
+grammar: {asking-for-things: give-me, describing-words: after}
+has_sounds: [tones, flat-u]
 state: draft

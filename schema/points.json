@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/tamnd/language3-courses/main/schema/points.json",
+  "title": "points",
+  "description": "The points in which languages differ. A language says which value it has, so a program can compare two languages.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "grammar",
+    "sounds",
+    "notes"
+  ],
+  "properties": {
+    "schema": {
+      "description": "The number of the format. It is 1 in all files.",
+      "const": 1
+    },
+    "grammar": {
+      "description": "Points of grammar.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "about",
+            "values"
+          ],
+          "properties": {
+            "about": {
+              "description": "What the point is about.",
+              "type": "string",
+              "minLength": 1
+            },
+            "values": {
+              "description": "The ways in which languages do it. A new language can add a value.",
+              "type": "object",
+              "patternProperties": {
+                "^[a-z0-9]+(-[a-z0-9]+)*$": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "sounds": {
+      "description": "Kinds of sounds that some languages have and others do not have.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "notes": {
+      "description": "Mistakes and notes that an answer can point to.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

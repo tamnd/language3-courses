@@ -1,0 +1,27 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  vi.p.cho-request:
+    title: Ask for a thing
+    text: "Say `cho`, then the word for you, then the thing. `Cho` means `give`, and it is not rude here. You show respect with the word for you: to an older seller you say `em`, and to a younger seller you say `chị` or `anh`."
+    watch_out: "`Tôi muốn một cà phê` is correct, but it sounds hard in a shop. Keep `muốn` for wishes."
+  vi.p.gi-question:
+    title: Ask `what`
+    text: "Put `gì` where the answer will stand, at the end. The order of the words does not change: `Em uống trà.` and `Em uống gì?`"
+  vi.p.hay-or:
+    title: Ask `this or that`
+    text: "Put `hay` between the two things. Use it in a question."
+  vi.p.da-a:
+    title: Speak politely to an older person
+    text: "Start the answer with `dạ`, and put `ạ` at the end. These two words have no meaning of their own. They show respect."
+contrast:
+  - id: want
+    learner_says: Tôi muốn một cà phê.
+    because: English speakers translate `I would like`.
+    say: Cho em một cà phê.
+  - id: order
+    learner_says: Cho em một đá trà.
+    because: English puts the describing word first. Vietnamese puts it after the thing.
+    say: Cho em một trà đá.
+culture: "People often sit at a coffee cart for a long time, and iced tea can be free. `Em gửi anh` means `I send you`, and people say it when they hand over the money. In fast speech the word `nghìn` goes away, so `hai lăm` is 25,000. Prices change, so the price in this unit is only an example."

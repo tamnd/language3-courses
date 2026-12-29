@@ -1,0 +1,10 @@
+schema: 1
+topic: order-food
+state: draft
+can_do: Tôi có thể gọi đồ uống và trả tiền.
+ideas: {tea: trà, give: cho, "no": không}
+messages: {tea-please: Cho tôi một trà.}
+situations: {tea-from-older-seller: ""}
+task:
+  card: Bạn gọi hai đồ uống và trả tiền.
+  goals: [Tôi đã gọi hai đồ uống., Tôi đã trả tiền.]

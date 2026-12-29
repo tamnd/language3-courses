@@ -16,6 +16,7 @@ units:
     sound: vi.s.tone-hoi-nga
   - id: a1-u03
     can_do: order food and drink and pay
+    topic: order-food
     patterns: ["cho + [person] + [thing]", "... gì?", "... hay ...?", "dạ ... ạ"]
     sound: vi.s.a-aa
   - id: a1-u04

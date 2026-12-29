@@ -1,0 +1,6 @@
+schema: 1
+state: draft
+titles: {asking-for-things: Xin hoặc gọi một món}
+grammar: {asking-for-things.thing-please: Bạn nói món đồ trước.}
+sounds: {flat-u: Bạn đọc `u` rồi kéo môi dẹt ra.}
+notes: {you-give: ""}
