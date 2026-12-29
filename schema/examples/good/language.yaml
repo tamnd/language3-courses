@@ -17,4 +17,5 @@ fold: NFC
 case: ignore
 typo_from: 0
 varieties: {south: Ho Chi Minh City, north: Hanoi}
+course: {title: "{language} cho người Việt", about: "Bạn học để nói chuyện với người khác."}
 state: draft
