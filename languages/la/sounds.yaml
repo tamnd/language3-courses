@@ -49,5 +49,5 @@ contrasts:
   - id: la.s.stress
     kind: stress
     point: stress-of-word
-    items: ["long or short syllable before the last"]
+    items: ["[long-syllable-before-last]", "[short-syllable-before-last]"]
     examples: [[amīcus, medicus], [habēre, legere]]

@@ -84,7 +84,7 @@ If your language needs a rule that no field can express, open an issue and give 
 
 ## Names in brackets
 
-A pattern has places, as `cho + [person] + [thing]`. A contrast of sounds can need a name too, as `[short]` and `[long]`. The name between `[` and `]` is an id from the group `terms` of `core/points.yaml`. Each group of learners has its own words for these ids, so a Vietnamese reader does not see an English word there. Use an id again when you can. A new id needs one short text in each folder of texts.
+A pattern has places, as `cho + [person] + [thing]`. A contrast of sounds can need a name too, as `[short]` and `[long]`. The name between `[` and `]` is an id from the group `terms` of `core/points.yaml`. Each group of learners has its own words for these ids, so a Vietnamese reader does not see an English word there. Use an id again when you can. A new id needs one short text in each folder of texts. A single letter, as `[A]`, is not an id and stays as it is.
 
 ## Ids
 

@@ -141,3 +141,19 @@ notes:
   for-friends: "The sentence is right between friends, and it is too short for a shop."
   describing-word-ending: The describing word has an ending that does not agree with the thing.
   how-much-needs-price-ending: The word for `how much` has the ending for an amount and not the ending for a price.
+# Names for the places in a pattern and in a contrast of sounds, as `[thing]`.
+terms:
+  thing: A thing that a person wants or talks about.
+  person: A person or the word for a person.
+  verb: The word for what somebody does.
+  number: A number of things.
+  no-ending: The word has no ending.
+  short: A short sound.
+  long: A long sound.
+  one-beat: The sound takes one beat.
+  two-beats: The sound takes two beats.
+  high-first: The word starts high and then goes down.
+  low-first: The word starts low and then goes up.
+  last-syllable-but-one: The syllable before the last one.
+  long-syllable-before-last: The syllable before the last one is long.
+  short-syllable-before-last: The syllable before the last one is short.

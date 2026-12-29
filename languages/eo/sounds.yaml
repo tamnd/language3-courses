@@ -40,7 +40,7 @@ contrasts:
   - id: eo.s.final-n
     kind: final
     point: n-at-end
-    items: ["-n", "no ending"]
+    items: ["-n", "[no-ending]"]
     examples: [[domo, domon], [kafo, kafon]]
     note: "The ending `-n` shows the thing that somebody wants, sees or has."
   - id: eo.s.final-j
@@ -50,5 +50,5 @@ contrasts:
   - id: eo.s.stress
     kind: stress
     point: stress-of-word
-    items: ["the last syllable but one"]
+    items: ["[last-syllable-but-one]"]
     examples: [[kafo, kafejo], [telefono, telefoni]]

@@ -5,12 +5,12 @@ contrasts:
   - id: ja.s.long-vowel
     kind: length
     point: long-vowels
-    items: ["short", "long"]
+    items: ["[short]", "[long]"]
     examples: [[おばさん, おばあさん], [ビル, ビール], [ゆき, ゆうき]]
   - id: ja.s.double-consonant
     kind: length
     point: double-consonants
-    items: ["one beat", "two beats"]
+    items: ["[one-beat]", "[two-beats]"]
     examples: [[きて, きって], [かた, かった], [さか, さっか]]
   - id: ja.s.tsu-su
     kind: consonant
@@ -41,6 +41,6 @@ contrasts:
   - id: ja.s.pitch-high-first
     kind: pitch
     point: pitch-of-word
-    items: ["high first", "low first"]
+    items: ["[high-first]", "[low-first]"]
     examples: [[雨, 飴], [箸, 橋]]
     note: "Only for listening. The app does not judge the voice of the learner."

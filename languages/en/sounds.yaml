@@ -5,22 +5,22 @@ contrasts:
   - id: en.s.final-s
     kind: final
     point: s-at-end
-    items: ["-s", "no ending"]
+    items: ["-s", "[no-ending]"]
     examples: [[book, books], [cat, cats], [drink, drinks]]
   - id: en.s.final-ed
     kind: final
     point: groups-at-end
-    items: ["-ed", "no ending"]
+    items: ["-ed", "[no-ending]"]
     examples: [[miss, missed], [call, called], [walk, walked]]
   - id: en.s.final-voice
     kind: final
     point: voice-at-end
-    items: ["-t and -d", "-s and -z"]
+    items: ["-t, -d", "-s, -z"]
     examples: [[bat, bad], [rice, rise], [price, prize], [cart, card]]
   - id: en.s.final-k
     kind: final
     point: k-at-end
-    items: ["-k", "no ending"]
+    items: ["-k", "[no-ending]"]
     examples: [[see, seek]]
     note: "Speakers of Vietnamese and Chinese often do not let the air out after `-k`."
   - id: en.s.final-m-n
