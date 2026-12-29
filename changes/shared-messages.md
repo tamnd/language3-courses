@@ -1,2 +1,0 @@
-- Changed: The messages `here-how-much` and `eat-here-how-much` are now one message, `here-how-much`. Its Vietnamese and Chinese texts are good for food and for drinks.
-- Added: [docs/shared-messages.md](docs/shared-messages.md) shows how many messages the languages share, and why four languages share less than half.
