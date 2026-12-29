@@ -1,0 +1,13 @@
+schema: 1
+pair: eo-from-zh
+title: "世界语：给说中文的人"
+about: "你会学习一种规则整齐的语言。人们创造它，是为了让各国的人能互相交谈。"
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  eo.s.final-n: "中文的名词没有词尾。世界语用 `-n` 表示动作的对象。"
+  eo.s.final-j: "`-j` 表示不止一个。中文没有这样的词尾，所以很容易漏掉。"
+  eo.s.s-z: "`z` 的声带要振动。它不是拼音的 `z`。"
+  eo.s.j-zh: "`ĵ` 的声带要振动，舌尖不碰上面。"
+  eo.s.l-r: "`r` 是舌尖弹动的音。它不是拼音的 `r`。"
+  eo.s.stress: "重音总是在倒数第二个音节。音节没有声调。"

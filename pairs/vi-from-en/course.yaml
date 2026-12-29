@@ -1,0 +1,14 @@
+schema: 1
+pair: vi-from-en
+title: "Vietnamese for English speakers"
+about: "You learn to order, ask, shop and visit people in Vietnamese. You hear the speech of the south first."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  vi.s.tone-level-falling: "English uses the tune of a whole sentence. In Vietnamese the tune belongs to each syllable and changes the word."
+  vi.s.tone-hoi-nga: "English has no break in the middle of a vowel. The north has one in this tone, and the south does not."
+  vi.s.tone-nang: "This tone is low, short and stops at once. English speakers often make it too long."
+  vi.s.a-aa: "English has no short pair of `a` and `ă`, so the two words sound the same at first."
+  vi.s.u-uw: "English has no `ư`. Say `u` and pull your lips flat."
+  vi.s.final-stop: "English lets some air out after `p`, `t` and `k`. Vietnamese does not."
+  vi.s.ng-start: "English has this sound only at the end, as in `sing`. In Vietnamese it can start a word."

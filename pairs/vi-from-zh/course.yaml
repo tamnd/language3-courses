@@ -1,0 +1,13 @@
+schema: 1
+pair: vi-from-zh
+title: "越南语：给说中文的人"
+about: "你会学习用越南语点菜、问路、买东西和拜访朋友。课程先教南方的发音。"
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  vi.s.tone-hoi-nga: "中文没有这两个声调的区别。在南方它们听起来一样，在北方不一样。"
+  vi.s.tone-nang: "这个声调又低又短，马上停住。它不是中文的第四声。"
+  vi.s.tone-level-falling: "“玄声”低而平稳地下降，比中文的第四声慢。"
+  vi.s.final-stop: "普通话没有 `-p`、`-t`、`-c` 这样的音节结尾。嘴要合上，但是不出气。"
+  vi.s.a-aa: "普通话没有 `a` 和 `ă` 的长短区别。"
+  vi.s.d-dd: "`đ` 的声带要振动。它不是拼音的 `d`。"

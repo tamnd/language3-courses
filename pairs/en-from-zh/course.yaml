@@ -1,0 +1,14 @@
+schema: 1
+pair: en-from-zh
+title: "英语：给说中文的人"
+about: "你会学习用英语打招呼、点菜、工作和聊天，都是每天用得到的话。"
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  en.s.final-s: "中文的词没有这样的结尾，所以很容易漏掉 `-s`。在英语里它会改变意思。"
+  en.s.final-ed: "中文用“了”，英语用词尾 `-ed`。这个音很短，但是不能漏掉。"
+  en.s.final-voice: "普通话的音节不用 `t` 或 `d` 结尾。英语里 `d` 前面的元音比较长。"
+  en.s.final-m-n: "普通话没有 `-m` 结尾。说 `-m` 的时候，嘴唇要合上。"
+  en.s.th-t: "中文没有 `th`。把舌尖放在上下牙齿中间。"
+  en.s.v-w: "中文没有 `v`。说 `v` 的时候，上牙碰下嘴唇。"
+  en.s.ee-i: "这两个音不只是长短不同，嘴的形状也不同。"

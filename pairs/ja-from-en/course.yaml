@@ -1,0 +1,12 @@
+schema: 1
+pair: ja-from-en
+title: "Japanese for English speakers"
+about: "You learn to greet, order, work and talk with friends in Japanese. You read kana from the first unit."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  ja.s.long-vowel: "A long vowel has two beats and makes another word. English speakers often make it too short."
+  ja.s.double-consonant: "The small `っ` is one silent beat. English has no such stop inside a word."
+  ja.s.ra-da: "The Japanese `r` is one short tap of the tongue. It is not the English `r` or `l`."
+  ja.s.tsu-su: "English has `ts` only at the end, as in `cats`. In Japanese it can start a word."
+  ja.s.pitch-high-first: "Japanese makes a part of a word higher, and not louder."

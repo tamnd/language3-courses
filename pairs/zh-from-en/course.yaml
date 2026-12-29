@@ -1,0 +1,12 @@
+schema: 1
+pair: zh-from-en
+title: "Chinese for English speakers"
+about: "You learn to order, shop, travel and talk with people in Chinese. You read pinyin first and characters from the start."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  zh.s.four-tones: "English uses the tune of a whole sentence. In Chinese the tune belongs to each syllable and changes the word."
+  zh.s.tone-two-three: "The second tone goes up at once. The third tone stays low first. English speakers often mix them."
+  zh.s.j-q-x: "English has no `j`, `q` and `x` of this kind. Hold the tip of the tongue behind the lower teeth."
+  zh.s.zh-z: "For `zh` the tongue goes back. For `z` it stays behind the teeth, as in the end of `beds`."
+  zh.s.u-umlaut: "English has no `ü`. Say `ee` and make your lips round."

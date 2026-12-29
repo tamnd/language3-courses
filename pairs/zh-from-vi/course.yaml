@@ -1,0 +1,13 @@
+schema: 1
+pair: zh-from-vi
+title: "Tiếng Trung cho người Việt"
+about: "Bạn học để gọi món, mua đồ, đi lại và nói chuyện bằng tiếng Trung. Nhiều từ Hán Việt sẽ giúp bạn nhớ nhanh."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  zh.s.four-tones: "Tiếng Trung có bốn thanh. Thanh 4 đi xuống nhanh và mạnh, không giống dấu huyền."
+  zh.s.tone-two-three: "Thanh 2 đi lên như dấu sắc. Thanh 3 ở thấp, gần với dấu hỏi."
+  zh.s.b-p: "Chữ `p` của bính âm bật hơi mạnh. Chữ `b` không bật hơi và đọc gần như `p` của tiếng Việt."
+  zh.s.zh-z: "Khi đọc `zh`, bạn cong lưỡi lên. Khi đọc `z`, đầu lưỡi ở sau răng."
+  zh.s.j-q-x: "Chữ `q` bật hơi, chữ `j` không bật hơi. Tiếng Việt không có cặp âm này."
+  zh.s.u-umlaut: "Âm `ü` gần giống `uy` trong tiếng Việt, nhưng môi giữ tròn đến cuối."

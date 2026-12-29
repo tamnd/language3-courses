@@ -1,0 +1,13 @@
+schema: 1
+pair: la-from-zh
+title: "拉丁语：给说中文的人"
+about: "你会把拉丁语当作一种可以听、可以说的语言来学习。你会认识奥斯提亚一家酒馆里的人，也会读简短的原文。"
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  la.s.long-a: "长元音的时间是短元音的两倍，可以改变词的意思。"
+  la.s.double-consonant: "双辅音要停一下再说。中文没有双辅音。"
+  la.s.qu-c: "`c` 总是读 `k`，在 `e` 和 `i` 前面也一样。"
+  la.s.v-b: "在古罗马的拉丁语里，`v` 读得像拼音的 `w`。"
+  la.s.final-m: "词尾表示这个词在句子里的作用。中文用词的顺序来表示。"
+  la.s.stress: "重音的位置要看音节的长短。音节没有声调。"

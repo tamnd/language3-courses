@@ -1,0 +1,12 @@
+schema: 1
+pair: la-from-en
+title: "Latin for English speakers"
+about: "You learn Latin as a language to hear and speak. You meet people in a tavern in Ostia and read short real texts."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  la.s.long-a: "A long vowel takes twice the time and can make another word. English changes the sound and not only the length."
+  la.s.double-consonant: "Hold a double consonant for a moment. English writes two letters and says one."
+  la.s.qu-c: "`c` is always as in `cat`, also before `e` and `i`."
+  la.s.v-b: "In the Latin of Rome, `v` sounds as `w` in `wine`."
+  la.s.final-m: "The ending changes with the work of the word in the sentence. English uses the order of the words."
