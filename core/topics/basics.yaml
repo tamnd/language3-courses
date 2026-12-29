@@ -1,0 +1,20 @@
+# These texts are for writers. The learner reads the texts in languages/<code>/texts/.
+schema: 1
+topic: basics
+ideas:
+  hello: hello
+  i: I
+  you: you
+  "no": "no, not"
+  and: and
+  younger-person: younger person
+  older-man: man who is a little older
+  older-woman: woman who is a little older
+  "yes": "yes"
+  be: to be
+  he: he
+  she: she
+  we: we
+  this: this
+  that: that
+  good: good

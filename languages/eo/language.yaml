@@ -1,6 +1,6 @@
 schema: 1
 code: eo
-name: {own: Esperanto, en: Esperanto, vi: Quốc tế ngữ, zh: 世界语}
+name: {own: Esperanto, en: Esperanto}
 iso639_3: epo
 glottocode: espe1235
 script: Latn
@@ -23,4 +23,20 @@ read_by: expert
 evidence_needed: true
 varieties: {main: International Esperanto}
 common: [la, kaj, estas, ne, mi, vi, en, al, de, ke, por, kun, tiu, sed, ĉu]
+# The value of each point in core/points.yaml. A program compares two languages with them.
+grammar:
+  asking-for-things: i-would-like
+  what-question: first
+  choice-question: same-or
+  politeness: please-words
+  counting-things: plural-ending
+  who-does-what: ending
+  describing-words: both
+  yes-no-question: word-at-start
+  articles: the-only
+  verb-forms: time
+  word-for-you: one-word
+# The sounds from core/points.yaml that people already know when they speak this language.
+has_sounds: [ts-at-start, s-and-sh, j-in-job, zh-in-measure, rough-h, s-and-z, z-and-j, l-and-r, tapped-r,
+  s-at-end, k-at-end, m-at-end, n-at-end, stress-of-word]
 state: draft

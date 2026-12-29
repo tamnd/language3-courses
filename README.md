@@ -8,6 +8,14 @@ Language 3.0 is a free and open way to learn a language. It has a path of small 
 
 The first milestone puts six languages and one sample unit for each of them into this repository. No course is open to learners yet: a unit opens when a named native reader has read it. For Esperanto and Latin the reader is an expert, because these languages have few or no native speakers.
 
+## How a course is made
+
+Nobody writes a course for a pair of languages. Each language points to one shared core of ideas, messages and situations, and each group of learners has one text for each of them. The program [lhb](https://github.com/tamnd/language3-agent) joins the two sides. So a new language is one folder, and it works at once for all people who already have texts here.
+
+```sh
+lhb join vi-from-en
+```
+
 ## Read more
 
 - [The format of a course](docs/format.md)

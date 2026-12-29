@@ -1,0 +1,95 @@
+# These texts are for writers. The learner reads the texts in languages/<code>/texts/.
+schema: 1
+topic: order-food
+can_do: I can order food and drink and pay.
+ideas:
+  drink: to drink
+  eat: to eat
+  what: what
+  give: to give
+  one: one
+  two: two
+  tens: ten (after another number)
+  five-after-ten: five (after ten or twenty)
+  thousand: thousand
+  coffee: coffee
+  tea: tea
+  milk: milk
+  ice: ice
+  sugar: sugar
+  hot: hot
+  bread: bread
+  filled-roll: filled roll
+  loaf: counting word (for bread)
+  here: here
+  or-question: or (in a question)
+  take-away: to take away
+  how-much: how much
+  money: money
+  hand-over: to hand over
+  thank: to thank
+  polite-start: polite word (at the start of an answer)
+  polite-end: polite word (at the end)
+  calling-word: calling word (after a name)
+  oh: oh
+  sorry: to say sorry
+  take: to take
+  three: three
+  four: four
+  five: five
+  ten: ten
+  want: to want
+  would-like: would like (polite)
+  please: please
+  can: can
+  have: to have
+  with: with
+  without: without
+  or: or
+  water: water
+  juice: juice
+  soup: soup
+  noodles: noodles
+  wine: wine
+  cake: cake
+  menu: menu
+  cup: cup
+  small: small
+  big: big
+  cold: cold
+  also: also
+  for: for
+messages:
+  hello-what-to-drink: "Hello. What would you like to drink?"
+  what-to-eat: "What would you like to eat?"
+  iced-milk-coffee-please: "An iced coffee with milk, please."
+  here-or-take-away: "For here or to take away?"
+  here-how-much: "For here, please. How much is it?"
+  price-25-thousand: Twenty five thousand.
+  here-you-are: Here you are.
+  thank-you: Thank you.
+  iced-tea-please: "An iced tea, please."
+  filled-roll-please: "A filled roll, please."
+  hot-tea-or-iced-tea: "Hot tea or iced tea?"
+  iced-tea-no-sugar: "Iced tea with no sugar, please."
+  thank-you-very-much: Thank you very much.
+  hot-tea-and-iced-milk-coffee: "A hot tea and an iced coffee with milk, please."
+  here-is-your-coffee: Here is your coffee.
+  this-coffee-is-hot: "Excuse me, this coffee is hot! I drink iced coffee."
+  oh-i-am-sorry: "Oh, I am sorry!"
+  iced-coffee-with-or-without-milk: "Iced coffee with milk, or iced coffee?"
+  how-much-is-it: "How much is it?"
+  i-take-no-money: I will not take any money.
+  oh-thank-you: "Oh, thank you!"
+situations:
+  coffee-from-older-seller: You are 29. The seller is a man of 40. Order an iced coffee with milk.
+  roll-from-younger-seller: You are a woman of 29. The seller is a girl of 16. Order a filled roll.
+  ask-the-price: Ask how much it is.
+task:
+  card: "You are with a friend. Order one drink for each of you and one thing to eat. Ask the price, pay and say thank you."
+  goals:
+    - I ordered for both of us.
+    - I used polite words.
+    - I asked the price and understood it.
+    - I paid and said thank you.
+  partner: You are the seller. You have drinks and something to eat. Do not explain grammar. Sell the food and the drinks.

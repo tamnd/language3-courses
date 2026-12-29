@@ -1,0 +1,95 @@
+schema: 1
+topic: order-food
+state: checked
+can_do: 我会点吃的、点喝的，也会付钱。
+ideas:
+  drink: 喝
+  eat: 吃
+  what: 什么
+  give: 给
+  one: 一
+  two: 二
+  tens: 十（在别的数字后面）
+  five-after-ten: 五（在十位数后面）
+  thousand: 千
+  coffee: 咖啡
+  tea: 茶
+  milk: 牛奶
+  ice: 冰
+  sugar: 糖
+  hot: 热
+  bread: 面包
+  filled-roll: 夹东西的面包
+  loaf: 量词（用于面包）
+  here: 这里
+  or-question: 还是
+  take-away: 带走
+  how-much: 多少
+  money: 钱
+  hand-over: 交给
+  thank: 谢谢
+  polite-start: 礼貌词（在回答的开头）
+  polite-end: 礼貌词（在句子末尾）
+  calling-word: 叫人的词（在称呼后面）
+  oh: 哎呀
+  sorry: 对不起
+  take: 拿
+  three: 三
+  four: 四
+  five: 五
+  ten: 十
+  want: 要
+  would-like: 想要（比较客气）
+  please: 请
+  can: 可以
+  have: 有
+  with: 和（一起）
+  without: 没有
+  or: 或者
+  water: 水
+  juice: 果汁
+  soup: 汤
+  noodles: 面条
+  wine: 葡萄酒
+  cake: 蛋糕
+  menu: 菜单
+  cup: 杯子
+  small: 小
+  big: 大
+  cold: 冷
+  also: 也
+  for: 给，为了
+messages:
+  hello-what-to-drink: 你好。你喝什么？
+  what-to-eat: 你吃什么？
+  iced-milk-coffee-please: 请给我一杯冰牛奶咖啡。
+  here-or-take-away: 你在这里喝还是带走？
+  here-how-much: 我在这里喝。多少钱？
+  price-25-thousand: 两万五。
+  here-you-are: 给你。
+  thank-you: 谢谢你。
+  iced-tea-please: 请给我一杯冰茶。
+  filled-roll-please: 请给我一个夹东西的面包。
+  hot-tea-or-iced-tea: 热茶还是冰茶？
+  iced-tea-no-sugar: 请给我冰茶，不加糖。
+  thank-you-very-much: 非常感谢。
+  hot-tea-and-iced-milk-coffee: 请给我一杯热茶和一杯冰牛奶咖啡。
+  here-is-your-coffee: 这是您的咖啡。
+  this-coffee-is-hot: 你好，这杯咖啡是热的！我喝冰咖啡。
+  oh-i-am-sorry: 哎呀，对不起！
+  iced-coffee-with-or-without-milk: 冰牛奶咖啡还是冰咖啡？
+  how-much-is-it: 多少钱？
+  i-take-no-money: 我不收钱。
+  oh-thank-you: 哎呀，谢谢你！
+situations:
+  coffee-from-older-seller: 你二十九岁，老板是四十岁的男人。点一杯冰牛奶咖啡。
+  roll-from-younger-seller: 你是二十九岁的女人，卖东西的女孩十六岁。买一个夹东西的面包。
+  ask-the-price: 问多少钱。
+task:
+  card: 你和一个朋友在一起。给每个人点一杯喝的，再点一样吃的。问多少钱，付钱，然后说谢谢。
+  goals:
+    - 我给两个人都点了。
+    - 我用了礼貌的词。
+    - 我问了多少钱，也听懂了。
+    - 我付了钱，也说了谢谢。
+  partner: 你是卖东西的人，有喝的，也有吃的。不要讲语法，只卖东西。

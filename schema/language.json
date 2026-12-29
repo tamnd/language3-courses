@@ -32,16 +32,25 @@
       "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*$"
     },
     "name": {
-      "description": "The name of the language: `own` is the name in the language itself, and each other key is the code of a source language.",
+      "description": "The name of the language in the language itself and in English. The names in other languages are in `texts/course.yaml` of those languages.",
       "type": "object",
-      "additionalProperties": {
-        "type": "string",
-        "minLength": 1
-      },
+      "additionalProperties": false,
       "required": [
         "own",
         "en"
-      ]
+      ],
+      "properties": {
+        "own": {
+          "description": "The name in the language itself.",
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "description": "The name in English, for writers.",
+          "type": "string",
+          "minLength": 1
+        }
+      }
     },
     "iso639_3": {
       "description": "The code of ISO 639-3.",
@@ -206,18 +215,8 @@
         "^[a-z]+$": {
           "type": "object",
           "additionalProperties": false,
-          "required": [
-            "name"
-          ],
+          "required": [],
           "properties": {
-            "name": {
-              "description": "The name of the reading, for each source language.",
-              "type": "object",
-              "additionalProperties": {
-                "type": "string",
-                "minLength": 1
-              }
-            },
             "marks": {
               "description": "Marks that carry meaning, by the name of the mistake: `tone` or `mark`.",
               "type": "object",
@@ -328,23 +327,23 @@
         "minLength": 1
       }
     },
-    "course": {
-      "description": "For a language that learners speak: the title and the text of a new course. `{language}` stands for the name of the target language.",
+    "grammar": {
+      "description": "How the language does each point of `core/points.yaml`, as `adjective-order: after`.",
       "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "title",
-        "about"
-      ],
-      "properties": {
-        "title": {
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
           "type": "string",
-          "minLength": 1
-        },
-        "about": {
-          "type": "string",
-          "minLength": 1
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
         }
+      },
+      "additionalProperties": false
+    },
+    "has_sounds": {
+      "description": "The kinds of sounds from `core/points.yaml` that speakers of this language know. A learner who speaks this language gets less practice for them.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
       }
     }
   }

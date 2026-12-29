@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/tamnd/language3-courses/main/schema/unit.json",
   "title": "unit",
-  "description": "One unit on the side of the target language. It knows nothing about the learner. All pairs of the language use it.",
+  "description": "One unit on the side of the target language. It points to `core/` for each meaning, so all learners use it.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -179,6 +179,15 @@
               "heard",
               "tried"
             ]
+          },
+          "means": {
+            "description": "The ideas from `core/topics/`. The first one is the short meaning below a sentence.",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "minItems": 1
           }
         }
       }
@@ -228,6 +237,12 @@
               "heard",
               "tried"
             ]
+          },
+          "point": {
+            "description": "The point of grammar from `core/points.yaml` that explains the pattern.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
           }
         }
       }
@@ -321,6 +336,12 @@
               "heard",
               "tried"
             ]
+          },
+          "says": {
+            "description": "The message from `core/topics/`. It gives the meaning in the language of each learner.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
           }
         }
       }
@@ -399,6 +420,73 @@
             }
           },
           "minItems": 1
+        }
+      }
+    },
+    "topic": {
+      "description": "The topic from `core/topics/`.",
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "questions": {
+      "description": "Situations in which the learner writes or says a sentence. The answers do not depend on the language of the learner.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "asks",
+          "answers",
+          "right",
+          "wrong"
+        ],
+        "properties": {
+          "id": {
+            "description": "The id, as `vi-a1-u03-q01`.",
+            "type": "string",
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*-[a-c][12]-u[0-9]{2}-q[0-9]{2}$"
+          },
+          "asks": {
+            "description": "The situation from `core/topics/`.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "of": {
+            "description": "The sentence that is a model answer.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*-[a-c][12]-u[0-9]{2}-(s|x)[0-9]{2}$"
+          },
+          "answers": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "description": "An answer grammar. `~` at the start means accepted with a note, `!` means a known mistake, and `::` stands before the id of a note in `core/points.yaml`.",
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "right": {
+            "description": "Answers that must be accepted. They test the grammar.",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 3
+          },
+          "wrong": {
+            "description": "Answers that must be refused.",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 3
+          }
         }
       }
     }

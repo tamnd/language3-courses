@@ -16,6 +16,7 @@ units:
     sound: la.s.long-i
   - id: a1-u03
     can_do: order food and drink
+    topic: order-food
     patterns: ["Dā mihi [thing]-m", "Velīsne ...?", "cum, sine", "Quantī cōnstat?"]
     sound: la.s.final-m
   - id: a1-u04

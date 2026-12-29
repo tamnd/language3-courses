@@ -1,0 +1,30 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  vi.p.cho-request:
+    title: 点东西
+    text: "先说 `cho`，再说称呼自己的词，最后说东西。`Cho` 的意思是“给”，在这里很自然。礼貌在称呼里：对年纪大的老板说 `em`，对年纪小的说 `chị` 或 `anh`。"
+    watch_out: "中文说“我要”，但是 `Tôi muốn một cà phê` 在店里听起来有点硬。"
+  vi.p.gi-question:
+    title: 问“什么”
+    text: "`gì` 放在动词后面，跟中文的“什么”一样：`Em uống gì?`"
+  vi.p.hay-or:
+    title: 问“还是”
+    text: "`hay` 放在两个东西中间，用在问句里，跟中文的“还是”一样。"
+  vi.p.da-a:
+    title: 对年纪大的人有礼貌
+    text: "回答的开头说 `dạ`，句子的末尾说 `ạ`。这两个词没有自己的意思，只表示尊敬。"
+mistakes:
+  vi-a1-u03-q01:
+    - {answer: "Cho em [một] [ly | cốc] đá sữa cà phê", text: "中文先说“冰”和“牛奶”，越南语先说“咖啡”。"}
+contrast:
+  - id: order
+    learner_says: Cho em một đá trà.
+    because: 中文把“冰”放在“茶”前面。越南语把它放在后面。
+    say: Cho em một trà đá.
+  - id: you
+    learner_says: Tôi cảm ơn bạn.
+    because: 中文对谁都可以说“我”和“你”。越南语要按年纪选称呼。
+    say: Em cảm ơn anh.
+culture: "很多人在咖啡摊坐很久，冰茶有时候不要钱。`Em gửi anh` 的意思是“我交给你”，付钱的时候说。说得快的时候会省掉 `nghìn`，所以 `hai lăm` 就是两万五。价格会变，这里的价格只是例子。"

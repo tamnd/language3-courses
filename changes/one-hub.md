@@ -1,0 +1,4 @@
+- Added: A core of ideas, messages, situations and points of grammar that all languages share.
+- Added: Texts for learners who speak English, Vietnamese or Chinese. Each text is written one time and works for all languages.
+- Added: The unit "Order food and drinks" of Vietnamese. The checks of the program pass, and no person has read it yet.
+- Changed: Breaking: The questions and their answers move from the pair to the unit of the language. The files of a pair are optional.

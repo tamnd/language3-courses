@@ -2,14 +2,12 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/tamnd/language3-courses/main/schema/course.json",
   "title": "course",
-  "description": "One pair: a target language for the speakers of a source language.",
+  "description": "Extra texts for one pair. The file is optional, because a program makes each pair from two languages.",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "schema",
     "pair",
-    "title",
-    "about",
     "state"
   ],
   "properties": {

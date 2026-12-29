@@ -4,50 +4,62 @@ state: draft
 contrasts:
   - id: zh.s.four-tones
     kind: tone
+    point: tones
     items: ["mā", "má", "mǎ", "mà"]
     examples: [[妈, 麻, 马, 骂], [汤, 糖, 躺, 烫]]
   - id: zh.s.tone-two-three
     kind: tone
+    point: low-and-rising-tone
     items: ["á", "ǎ"]
     examples: [[糖, 躺], [十, 使], [鱼, 雨]]
   - id: zh.s.three-before-three
     kind: tone
+    point: tone-change
     items: ["ǎ + ǎ"]
     examples: [[你好, 你们]]
     note: "The first of two third tones becomes a second tone. The pinyin does not change."
   - id: zh.s.b-p
     kind: consonant
+    point: air-after-p-t
     items: ["b", "p"]
     examples: [[爸, 怕], [笨, 喷]]
   - id: zh.s.d-t
     kind: consonant
+    point: air-after-p-t
     items: ["d", "t"]
     examples: [[肚, 兔], [大, 踏]]
   - id: zh.s.zh-z
     kind: consonant
+    point: tongue-back
     items: ["zh", "z"]
     examples: [[找, 早], [张, 脏]]
   - id: zh.s.sh-s
     kind: consonant
+    point: tongue-back
     items: ["sh", "s"]
     examples: [[是, 四], [山, 三]]
   - id: zh.s.j-q-x
     kind: consonant
+    point: tongue-front
     items: ["j", "q", "x"]
     examples: [[鸡, 七, 西], [见, 欠, 现]]
   - id: zh.s.x-sh
     kind: consonant
+    point: tongue-front
     items: ["x", "sh"]
     examples: [[西, 师], [小, 少]]
   - id: zh.s.u-umlaut
     kind: vowel
+    point: round-i
     items: ["ü", "u"]
     examples: [[女, 努], [绿, 路]]
   - id: zh.s.n-ng
     kind: final
+    point: n-and-ng
     items: ["-n", "-ng"]
     examples: [[山, 伤], [民, 明], [金, 京]]
   - id: zh.s.r-l
     kind: consonant
+    point: l-and-r
     items: ["r", "l"]
     examples: [[热, 乐], [日, 力]]

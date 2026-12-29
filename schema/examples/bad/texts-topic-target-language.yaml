@@ -1,0 +1,6 @@
+# expect: 'language' was unexpected
+schema: 1
+topic: order-food
+state: draft
+language: vi
+ideas: {tea: tea}

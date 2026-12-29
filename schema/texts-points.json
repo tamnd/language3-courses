@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/tamnd/language3-courses/main/schema/texts-points.json",
+  "title": "texts-points",
+  "description": "The cards about grammar and sounds, and the notes. The language in which the learner reads. One file works for all languages that a person can learn.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "state",
+    "titles",
+    "grammar",
+    "sounds",
+    "notes"
+  ],
+  "properties": {
+    "schema": {
+      "description": "The number of the format. It is 1 in all files.",
+      "const": 1
+    },
+    "state": {
+      "description": "The state of the text. A person moves it past `checked`.",
+      "enum": [
+        "draft",
+        "checked",
+        "read",
+        "heard",
+        "tried"
+      ]
+    },
+    "readers": {
+      "description": "The people who read the file. A state from `read` on needs one or more.",
+      "type": "array",
+      "items": {
+        "description": "Name or role of a person who read the file, with the date, as `Reader A 2027-02-01`.",
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "titles": {
+      "description": "The title of each point of grammar.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "grammar": {
+      "description": "The text for each value of a point, as `adjective-order.after`.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9-]+\\.[a-z0-9-]+$": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sounds": {
+      "description": "How to hear and make each kind of sound.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "notes": {
+      "description": "The text of each note.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

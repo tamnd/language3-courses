@@ -1,0 +1,16 @@
+# `{language}` stands for the name of the language that the learner chooses.
+schema: 1
+state: checked
+title: "{language}：给说中文的人"
+about: "你会学习在每天的生活里听、说、读{language}。"
+names:
+  vi: 越南语
+  en: 英语
+  zh: 中文
+  ja: 日语
+  eo: 世界语
+  la: 拉丁语
+readings:
+  pinyin: 拼音
+  kana: 假名
+  romaji: 罗马字

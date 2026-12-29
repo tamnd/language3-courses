@@ -1,6 +1,6 @@
 schema: 1
 code: la
-name: {own: Latina, en: Latin, vi: tiếng La-tinh, zh: 拉丁语}
+name: {own: Latina, en: Latin}
 iso639_3: lat
 glottocode: lati1261
 script: Latn
@@ -22,4 +22,20 @@ read_by: expert
 evidence_needed: true
 varieties: {classical: Latin of Rome about the year 100, church: Latin of the church}
 common: [et, est, in, non, ad, cum, sum, ex, qui, quod, sed, mihi, tibi]
+# The value of each point in core/points.yaml. A program compares two languages with them.
+grammar:
+  asking-for-things: give-me
+  what-question: first
+  choice-question: special-or
+  politeness: please-words
+  counting-things: plural-ending
+  who-does-what: ending
+  describing-words: both
+  yes-no-question: ending
+  articles: none
+  verb-forms: person-and-time
+  word-for-you: one-word
+# The sounds from core/points.yaml that people already know when they speak this language.
+has_sounds: [long-vowels, double-consonants, l-and-r, tapped-r, s-at-end, k-at-end, m-at-end, n-at-end,
+  stress-of-word]
 state: draft

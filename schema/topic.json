@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/tamnd/language3-courses/main/schema/topic.json",
+  "title": "topic",
+  "description": "What people do and say in one topic, for all languages. The texts are in English and they are for writers. The learner reads the texts in `languages/<code>/texts/`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "topic"
+  ],
+  "properties": {
+    "schema": {
+      "description": "The number of the format. It is 1 in all files.",
+      "const": 1
+    },
+    "topic": {
+      "description": "The id of the topic. It is the name of the file.",
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "can_do": {
+      "description": "What a learner can do after the topic.",
+      "type": "string",
+      "minLength": 1
+    },
+    "ideas": {
+      "description": "The meanings of words, as `coffee`. A word of any language points to an idea.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "messages": {
+      "description": "What a sentence says, as `ask-price`. A sentence of any language points to a message.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "situations": {
+      "description": "Situations in which the learner says something. A question of any language points to a situation.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "task": {
+      "description": "The task at the end of a unit.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "card",
+        "goals"
+      ],
+      "properties": {
+        "card": {
+          "description": "What the learner does.",
+          "type": "string",
+          "minLength": 1
+        },
+        "goals": {
+          "type": "array",
+          "items": {
+            "description": "One thing that the learner can say yes to.",
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 2
+        },
+        "partner": {
+          "description": "What the other person does.",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

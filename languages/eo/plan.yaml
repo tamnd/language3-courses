@@ -16,6 +16,7 @@ units:
     sound: eo.s.s-sh
   - id: a1-u03
     can_do: order food and drink
+    topic: order-food
     patterns: ["Mi ŝatus [thing]n", "Ĉu vi havas ...?", "kun, sen"]
     sound: eo.s.final-n
   - id: a1-u04

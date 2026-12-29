@@ -5,4 +5,5 @@ people:
 units:
   - id: a1-u03
     can_do: order a drink and pay
+    topic: order-food
     patterns: ["cho + [person] + [thing]"]

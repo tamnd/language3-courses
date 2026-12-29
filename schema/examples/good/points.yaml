@@ -1,0 +1,9 @@
+schema: 1
+grammar:
+  asking-for-things:
+    about: How a person asks for a thing in a shop.
+    values:
+      give-me: Say the word for `give`, then the word for you, then the thing.
+      thing-please: Say the thing first.
+sounds: {flat-u: A sound like `u` with flat lips.}
+notes: {you-give: The sentence says that the learner gives the thing.}

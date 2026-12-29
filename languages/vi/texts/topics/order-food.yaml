@@ -1,0 +1,95 @@
+schema: 1
+topic: order-food
+state: checked
+can_do: "Tôi có thể gọi đồ ăn, đồ uống và trả tiền."
+ideas:
+  drink: uống
+  eat: ăn
+  what: gì
+  give: cho
+  one: một
+  two: hai
+  tens: mười (sau một số khác)
+  five-after-ten: năm (sau số hàng chục)
+  thousand: nghìn
+  coffee: cà phê
+  tea: trà
+  milk: sữa
+  ice: đá
+  sugar: đường
+  hot: nóng
+  bread: bánh mì
+  filled-roll: bánh mì kẹp
+  loaf: từ để đếm (dùng cho bánh mì)
+  here: ở đây
+  or-question: hay (trong câu hỏi)
+  take-away: mang về
+  how-much: bao nhiêu
+  money: tiền
+  hand-over: đưa
+  thank: cảm ơn
+  polite-start: từ lịch sự (ở đầu câu trả lời)
+  polite-end: từ lịch sự (ở cuối câu)
+  calling-word: từ để gọi (đứng sau tên)
+  oh: ôi
+  sorry: xin lỗi
+  take: lấy
+  three: ba
+  four: bốn
+  five: năm
+  ten: mười
+  want: muốn
+  would-like: muốn (lịch sự)
+  please: làm ơn
+  can: có thể
+  have: có
+  with: với
+  without: không có
+  or: hoặc
+  water: nước
+  juice: nước ép
+  soup: súp
+  noodles: mì
+  wine: rượu vang
+  cake: bánh ngọt
+  menu: thực đơn
+  cup: tách
+  small: nhỏ
+  big: lớn
+  cold: lạnh
+  also: cũng
+  for: cho
+messages:
+  hello-what-to-drink: "Xin chào. Bạn uống gì?"
+  what-to-eat: "Bạn ăn gì?"
+  iced-milk-coffee-please: Cho tôi một cà phê sữa đá.
+  here-or-take-away: "Bạn dùng ở đây hay mang về?"
+  here-how-much: "Tôi uống ở đây. Bao nhiêu tiền?"
+  price-25-thousand: Hai mươi lăm nghìn.
+  here-you-are: Tôi gửi tiền đây.
+  thank-you: Cảm ơn bạn.
+  iced-tea-please: Cho tôi một trà đá.
+  filled-roll-please: Cho tôi một ổ bánh mì.
+  hot-tea-or-iced-tea: "Trà nóng hay trà đá?"
+  iced-tea-no-sugar: "Cho tôi trà đá, không đường."
+  thank-you-very-much: Cảm ơn bạn nhiều.
+  hot-tea-and-iced-milk-coffee: Cho tôi một trà nóng và một cà phê sữa đá.
+  here-is-your-coffee: Cà phê của bạn đây.
+  this-coffee-is-hot: "Bạn ơi, cà phê này nóng! Tôi uống cà phê đá."
+  oh-i-am-sorry: "Ôi, tôi xin lỗi!"
+  iced-coffee-with-or-without-milk: "Cà phê sữa đá hay cà phê đá?"
+  how-much-is-it: "Bao nhiêu tiền?"
+  i-take-no-money: Tôi không lấy tiền.
+  oh-thank-you: "Ôi, cảm ơn bạn!"
+situations:
+  coffee-from-older-seller: Bạn 29 tuổi. Người bán là một người đàn ông 40 tuổi. Bạn gọi một cà phê sữa đá.
+  roll-from-younger-seller: Bạn là một phụ nữ 29 tuổi. Người bán là một cô gái 16 tuổi. Bạn gọi một ổ bánh mì.
+  ask-the-price: Bạn hỏi giá.
+task:
+  card: "Bạn đi cùng một người bạn. Bạn gọi cho mỗi người một đồ uống và gọi một món ăn. Bạn hỏi giá, trả tiền và cảm ơn."
+  goals:
+    - Tôi đã gọi cho cả hai người.
+    - Tôi đã dùng từ lịch sự.
+    - Tôi đã hỏi giá và hiểu câu trả lời.
+    - Tôi đã trả tiền và cảm ơn.
+  partner: "Bạn là người bán. Bạn có đồ uống và đồ ăn. Bạn không giải thích ngữ pháp, chỉ bán hàng."

@@ -1,0 +1,4 @@
+# expect: is not of type 'string'
+schema: 1
+topic: order-food
+ideas: {tea: [tea, green tea]}

@@ -1,6 +1,6 @@
 schema: 1
 code: en
-name: {own: English, en: English, vi: tiếng Anh, zh: 英语}
+name: {own: English, en: English}
 iso639_3: eng
 glottocode: stan1293
 script: Latn
@@ -18,5 +18,21 @@ typo_from: 5
 endings: [s, es, ed, d, ing]
 varieties: {us: American English, uk: British English}
 common: [the, a, is, and, of, to, you, in, it, that, for, this, with, are, not, say, word, people, when]
-course: {title: "{language} for English speakers", about: "You learn to hear, say and read {language} in the things that you do each day."}
+# The value of each point in core/points.yaml. A program compares two languages with them.
+grammar:
+  asking-for-things: i-would-like
+  what-question: first
+  choice-question: same-or
+  politeness: please-words
+  counting-things: plural-ending
+  who-does-what: order
+  describing-words: before
+  yes-no-question: verb-first
+  articles: a-and-the
+  verb-forms: person-and-time
+  word-for-you: one-word
+# The sounds from core/points.yaml that people already know when they speak this language.
+has_sounds: [s-at-end, groups-at-end, voice-at-end, k-at-end, m-at-end, n-at-end, n-and-ng, long-and-short-i,
+  long-and-short-u, th, s-and-sh, v-and-w, l-and-r, air-after-p-t, j-in-job, zh-in-measure, z-and-j, s-and-z,
+  stress-of-word]
 state: draft
