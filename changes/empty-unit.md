@@ -1,2 +1,0 @@
-- Added: A language can have the field `course` with the title for new pairs.
-- Changed: A draft of a unit can have a scene and a story with no lines.
