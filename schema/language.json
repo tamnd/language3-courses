@@ -316,6 +316,25 @@
         "type": "string",
         "minLength": 1
       }
+    },
+    "course": {
+      "description": "For a language that learners speak: the title and the text of a new course. `{language}` stands for the name of the target language.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "about"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "about": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
     }
   }
 }
