@@ -1,0 +1,34 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  eo.p.would-like:
+    title: Gọi một món
+    text: "Bạn nói `mi ŝatus`, rồi nói món đồ có `-n` ở cuối: `Mi ŝatus kafon.` Bạn thêm `mi petas` để nói lịch sự. Cụm này có nghĩa là “tôi xin”."
+    watch_out: "`Mi ŝatas kafon` có nghĩa là “tôi thích cà phê”. Đuôi `-us` làm cho câu thành lời gọi món lịch sự."
+  eo.p.object-n:
+    title: Thêm `-n` vào món đồ
+    text: "Thứ mà ai đó có, muốn hoặc uống thì có đuôi `-n`: `Mi trinkas teon.` Từ có nghĩa là “gì” cũng vậy: `Kion vi ŝatus?` Từ miêu tả cũng có đuôi này: `bonan kukon`. Nhiều thứ thì có đuôi `-jn`, và giá tiền cũng vậy: `dek kvin zlotojn`."
+    watch_out: "Ở đây, sau `estas` và sau `jen` không có `-n`: `Jen via kafo.`"
+  eo.p.cu-question:
+    title: Hỏi câu có hoặc không
+    text: "Bạn đặt `ĉu` ở đầu câu. Phần còn lại không đổi: `Vi havas kukon.` và `Ĉu vi havas kukon?` Tiếng Việt đặt “không” ở cuối câu, còn Esperanto đặt `ĉu` ở đầu."
+  eo.p.kun-sen:
+    title: Nói “có” hoặc “không có” thứ gì kèm theo
+    text: "Bạn đặt `kun` (với, có) hoặc `sen` (không có) trước thứ đi kèm: `kafon kun lakto`, `teon sen sukero`."
+    watch_out: "Từ đứng sau `kun` hoặc `sen` không có `-n`. Bạn gọi cà phê, còn `lakto` chỉ tả ly cà phê đó."
+mistakes:
+  eo-a1-u03-q01:
+    - {answer: "Mi ŝatus [unu] (kafon | kafo) (lakto | lakton) [mi petas]", text: "Tiếng Việt nói “cà phê sữa” không có từ nối. Esperanto cần `kun`: `kafon kun lakto`."}
+  eo-a1-u03-q02:
+    - {answer: "[Ĉu] vi havas (kukon | kuko) ne", text: "Tiếng Việt đặt “không” ở cuối câu hỏi. Esperanto chỉ cần `ĉu` ở đầu câu."}
+contrast:
+  - id: object-n
+    learner_says: Mi ŝatus kafo.
+    because: Từ trong tiếng Việt không bao giờ đổi đuôi.
+    say: Mi ŝatus kafon.
+  - id: with
+    learner_says: Mi ŝatus kafon lakto.
+    because: Tiếng Việt nói “cà phê sữa”, không có từ ở giữa.
+    say: Mi ŝatus kafon kun lakto.
+culture: "L. L. Zamenhof, người tạo ra Esperanto, sinh ở Białystok. Quán trong bài này không có thật, và giá tiền chỉ là ví dụ. Ở nhiều cuộc gặp của người trẻ có `gufujo`, một chỗ yên tĩnh để uống trà ban đêm. Khi có người mời bạn uống, bạn nói `Jes, dankon` hoặc `Ne, dankon`. Nếu chỉ nói `Dankon`, người nghe có thể không biết bạn đồng ý hay từ chối. Từ `vi` dùng được cho mọi tuổi."

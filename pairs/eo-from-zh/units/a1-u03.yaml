@@ -1,0 +1,32 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  eo.p.would-like:
+    title: 点东西
+    text: "先说 `mi ŝatus`，再说东西，东西的词尾加 `-n`：`Mi ŝatus kafon.` 加上 `mi petas` 就有礼貌，它的意思是“我请求”。"
+    watch_out: "`Mi ŝatas kafon` 的意思是“我喜欢咖啡”。词尾 `-us` 才表示“我想要”。"
+  eo.p.object-n:
+    title: 给东西加上 `-n`
+    text: "一个人有的、要的、喝的东西，词尾都加 `-n`：`Mi trinkas teon.` “什么”也要加：`Kion vi ŝatus?` 形容的词也要加：`bonan kukon`。不止一个的时候用 `-jn`，价钱也一样：`dek kvin zlotojn`。"
+    watch_out: "这里 `estas` 和 `jen` 后面不加 `-n`：`Jen via kafo.`"
+  eo.p.cu-question:
+    title: 问“是不是”
+    text: "把 `ĉu` 放在句子开头，别的都不变：`Vi havas kukon.` 和 `Ĉu vi havas kukon?` 中文的“吗”在末尾，`ĉu` 在开头。"
+  eo.p.kun-sen:
+    title: 说“加”和“不加”
+    text: "`kun` 的意思是“有、加”，`sen` 的意思是“没有、不加”。它们放在第二个东西前面：`kafon kun lakto`，`teon sen sukero`。"
+    watch_out: "`kun` 和 `sen` 后面的词不加 `-n`。你点的是咖啡，`lakto` 只说明是什么样的咖啡。"
+mistakes:
+  eo-a1-u03-q01:
+    - {answer: "Mi ŝatus [unu] (lakto | lakton) (kafon | kafo) [mi petas]", text: "中文先说“牛奶”，再说“咖啡”。这里先说咖啡，再说 `kun lakto`。"}
+contrast:
+  - id: object-n
+    learner_says: Mi ŝatus kafo.
+    because: 中文的词没有词尾，不会变。
+    say: Mi ŝatus kafon.
+  - id: question-word
+    learner_says: Vi havas kukon ĉu?
+    because: 中文把“吗”放在句子末尾。`ĉu` 放在末尾的意思是“对吧”。
+    say: Ĉu vi havas kukon?
+culture: "创造世界语的柴门霍夫（L. L. Zamenhof）出生在比亚韦斯托克（Białystok）。这里的咖啡店不是真的，价钱也只是例子。很多年轻人的聚会有 `gufujo`，就是晚上安静喝茶的地方。别人请你喝东西的时候，说 `Jes, dankon` 或者 `Ne, dankon`。只说 `Dankon`，别人可能不知道你要不要。对谁都可以用 `vi`。"

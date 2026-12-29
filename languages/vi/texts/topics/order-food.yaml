@@ -69,6 +69,15 @@ ideas:
   excuse-me: xin lỗi (để gọi ai đó)
   new: mới
   cookie: bánh quy
+  cheese: phô mai
+  ask-for: xin
+  cost: có giá
+  zloty: zloty (tiền của Ba Lan)
+  here-is: đây là
+  thanks: lời cảm ơn
+  much: nhiều
+  forgive: tha lỗi
+  pay: trả tiền
   welcome: xin mời (nói với khách vào quán)
   a-drink: đồ uống
   food: đồ ăn
@@ -116,6 +125,19 @@ messages:
   your-iced-coffee-and-two-cookies: Cà phê đá của bạn và hai cái bánh quy đây.
   two-cookies: "Hai cái bánh quy à?"
   one-cookie-each: Một cái cho bạn và một cái cho tôi!
+  coffee-with-milk-please: Cho tôi một cà phê sữa.
+  price-15-zloty: Giá là mười lăm zloty.
+  tea-no-sugar-please: Cho tôi một trà không đường.
+  water-and-cheese-sandwich: Cho tôi nước và một bánh mì kẹp phô mai.
+  tea-or-coffee: "Bạn uống trà hay cà phê?"
+  do-you-have-cake: "Quán có bánh ngọt không?"
+  yes-we-have-good-cake: "Có, quán có bánh ngọt ngon."
+  coffee-tea-and-cake-please: "Cho tôi một cà phê, một trà và một bánh ngọt."
+  thanks-oh-it-has-no-milk: "Cảm ơn bạn. Ôi, cà phê này không có sữa!"
+  oh-i-have-coffee-with-milk: "Ôi, tôi lại có cà phê sữa!"
+  i-drink-coffee-without-milk: Tôi uống cà phê không sữa.
+  and-i-drink-coffee-with-milk: Còn tôi uống cà phê sữa.
+  i-pay-for-you: Tôi trả tiền cho bạn.
   price-500-yen: Năm trăm yên.
   menu-question: "Xin lỗi, quán có thực đơn không?"
   sugar-question: "Quán có đường không?"
@@ -136,6 +158,8 @@ situations:
   ask-the-price: Bạn hỏi giá.
   order-iced-milk-coffee: Bạn gọi một cà phê sữa đá. Bạn nói lịch sự.
   order-two-coffees: Bạn đi cùng một người bạn. Bạn gọi hai cà phê. Bạn nói lịch sự.
+  order-coffee-with-milk: Bạn đang ở trong quán. Bạn gọi một cà phê sữa.
+  ask-for-cake: Bạn đang ở trong quán. Bạn hỏi quán có bánh ngọt không.
   order-two-hot-coffees-and-sandwich: Bạn đi cùng một người bạn. Bạn gọi hai cà phê nóng và một bánh mì kẹp.
 task:
   card: "Bạn đi cùng một người bạn. Bạn gọi cho mỗi người một đồ uống và gọi một món ăn. Bạn hỏi giá, trả tiền và cảm ơn."

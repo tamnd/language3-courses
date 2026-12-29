@@ -69,6 +69,15 @@ ideas:
   excuse-me: 不好意思（叫人的时候）
   new: 新
   cookie: 饼干
+  cheese: 奶酪
+  ask-for: 请求
+  cost: 值（多少钱）
+  zloty: 兹罗提（波兰的钱）
+  here-is: 这就是
+  thanks: 感谢
+  much: 很多
+  forgive: 原谅
+  pay: 付钱
   welcome: 欢迎光临
   a-drink: 喝的东西
   food: 吃的东西
@@ -116,6 +125,19 @@ messages:
   your-iced-coffee-and-two-cookies: 这是你的冰咖啡，还有两块饼干。
   two-cookies: 两块饼干？
   one-cookie-each: 一块给你，一块给我！
+  coffee-with-milk-please: 请给我一杯牛奶咖啡。
+  price-15-zloty: 十五兹罗提。
+  tea-no-sugar-please: 请给我一杯茶，不加糖。
+  water-and-cheese-sandwich: 我想要水和一个奶酪三明治。
+  tea-or-coffee: 你想喝茶还是咖啡？
+  do-you-have-cake: 有蛋糕吗？
+  yes-we-have-good-cake: 有，我们有好吃的蛋糕。
+  coffee-tea-and-cake-please: 请给我一杯咖啡、一杯茶和一块蛋糕。
+  thanks-oh-it-has-no-milk: 谢谢。哎呀，这杯没有牛奶！
+  oh-i-have-coffee-with-milk: 哎呀，我这杯是牛奶咖啡！
+  i-drink-coffee-without-milk: 我喝不加牛奶的咖啡。
+  and-i-drink-coffee-with-milk: 我呢，喝牛奶咖啡。
+  i-pay-for-you: 我帮你付钱。
   price-500-yen: 五百日元。
   menu-question: 不好意思，有菜单吗？
   sugar-question: 有糖吗？
@@ -136,6 +158,8 @@ situations:
   ask-the-price: 问多少钱。
   order-iced-milk-coffee: 点一杯冰牛奶咖啡。要说得有礼貌。
   order-two-coffees: 你和一个朋友在一起。点两杯咖啡。要说得有礼貌。
+  order-coffee-with-milk: 你在咖啡店里。点一杯牛奶咖啡。
+  ask-for-cake: 你在咖啡店里。问有没有蛋糕。
   order-two-hot-coffees-and-sandwich: 你和一个朋友在一起。点两杯热咖啡和一个三明治。
 task:
   card: 你和一个朋友在一起。给每个人点一杯喝的，再点一样吃的。问多少钱，付钱，然后说谢谢。

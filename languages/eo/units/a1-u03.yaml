@@ -1,0 +1,232 @@
+schema: 1
+unit: a1-u03
+topic: order-food
+state: checked
+words:
+  - {id: eo.w.saluton, text: saluton, kind: interjection, means: [hello], unit: a1-u01, evidence: "Reta Vortaro, saluton"}
+  - {id: eo.w.mi, text: mi, kind: pronoun, means: [i], unit: a1-u01, forms: [min], evidence: "Reta Vortaro, mi"}
+  - {id: eo.w.vi, text: vi, kind: pronoun, means: [you], unit: a1-u01, forms: [vin], evidence: "Reta Vortaro, vi"}
+  - {id: eo.w.esti, text: esti, kind: verb, means: [be], unit: a1-u01, forms: [estas], evidence: "Reta Vortaro, esti"}
+  - {id: eo.w.via, text: via, kind: determiner, means: [your], unit: a1-u01, forms: [vian], evidence: "Reta Vortaro, via"}
+  - {id: eo.w.ni, text: ni, kind: pronoun, means: [we], unit: a1-u02, forms: [nin], evidence: "Reta Vortaro, ni"}
+  - {id: eo.w.kaj, text: kaj, kind: conjunction, means: [and], unit: a1-u02, evidence: "Reta Vortaro, kaj"}
+  - {id: eo.w.la, text: la, kind: determiner, means: [the], unit: a1-u02, evidence: "Reta Vortaro, la"}
+  - {id: eo.w.bona, text: bona, kind: adjective, means: [good], unit: a1-u01, forms: [bonan], evidence: "Reta Vortaro, bona"}
+  - {id: eo.w.cu, text: ĉu, kind: particle, means: [yes-or-no-word], unit: a1-u02, evidence: "Reta Vortaro, ĉu"}
+  - {id: eo.w.jes, text: jes, kind: interjection, means: [yes], unit: a1-u02, evidence: "Reta Vortaro, jes"}
+  - {id: eo.w.trinki, text: trinki, kind: verb, means: [drink], forms: [trinkas], evidence: "Reta Vortaro, trinki"}
+  - {id: eo.w.mangi, text: manĝi, kind: verb, means: [eat], forms: [manĝas], evidence: "Reta Vortaro, manĝi"}
+  - {id: eo.w.kio, text: kio, kind: question, means: [what], forms: [kion], evidence: "Reta Vortaro, kio"}
+  - {id: eo.w.satus, text: ŝatus, kind: verb, means: [would-like], evidence: "Reta Vortaro, ŝati"}
+  - {id: eo.w.kafo, text: kafo, kind: noun, means: [coffee], forms: [kafon], evidence: "Reta Vortaro, kafo"}
+  - {id: eo.w.teo, text: teo, kind: noun, means: [tea], forms: [teon], evidence: "Reta Vortaro, teo"}
+  - {id: eo.w.lakto, text: lakto, kind: noun, means: [milk], forms: [lakton], evidence: "Reta Vortaro, lakto"}
+  - {id: eo.w.sukero, text: sukero, kind: noun, means: [sugar], forms: [sukeron], evidence: "Reta Vortaro, sukero"}
+  - {id: eo.w.akvo, text: akvo, kind: noun, means: [water], forms: [akvon], evidence: "Reta Vortaro, akvo"}
+  - {id: eo.w.kuko, text: kuko, kind: noun, means: [cake], forms: [kukon], evidence: "Reta Vortaro, kuko"}
+  - {id: eo.w.sandvico, text: sandviĉo, kind: noun, means: [sandwich], forms: [sandviĉon], evidence: "Reta Vortaro, sandviĉo"}
+  - {id: eo.w.fromago, text: fromaĝo, kind: noun, means: [cheese], forms: [fromaĝon], evidence: "Reta Vortaro, fromaĝo"}
+  - {id: eo.w.kun, text: kun, kind: preposition, means: [with], evidence: "Reta Vortaro, kun"}
+  - {id: eo.w.sen, text: sen, kind: preposition, means: [without], evidence: "Reta Vortaro, sen"}
+  - {id: eo.w.au, text: aŭ, kind: conjunction, means: [or], evidence: "Reta Vortaro, aŭ"}
+  - {id: eo.w.por, text: por, kind: preposition, means: [for], evidence: "Reta Vortaro, por"}
+  - {id: eo.w.ci-tie, text: ĉi tie, kind: adverb, means: [here], evidence: "Reta Vortaro, ĉi tie"}
+  - {id: eo.w.kunporti, text: kunporti, kind: verb, means: [take-away], evidence: "Reta Vortaro, kunporti"}
+  - {id: eo.w.kiom, text: kiom, kind: question, means: [how-much], evidence: "Reta Vortaro, kiom"}
+  - {id: eo.w.kosti, text: kosti, kind: verb, means: [cost], forms: [kostas], evidence: "Reta Vortaro, kosti"}
+  - {id: eo.w.gi, text: ĝi, kind: pronoun, means: [it], forms: [ĝin], evidence: "Reta Vortaro, ĝi"}
+  - {id: eo.w.dek, text: dek, kind: number, means: [ten], evidence: "Reta Vortaro, dek"}
+  - {id: eo.w.kvin, text: kvin, kind: number, means: [five], evidence: "Reta Vortaro, kvin"}
+  - {id: eo.w.zloto, text: zloto, kind: noun, means: [zloty], forms: [zlotoj, zlotojn], evidence: "Reta Vortaro, zloto"}
+  - {id: eo.w.jen, text: jen, kind: adverb, means: [here-is], evidence: "Reta Vortaro, jen"}
+  - {id: eo.w.mono, text: mono, kind: noun, means: [money], forms: [monon], evidence: "Reta Vortaro, mono"}
+  - {id: eo.w.danko, text: danko, kind: noun, means: [thanks], forms: [dankon], evidence: "Reta Vortaro, danko"}
+  - {id: eo.w.peti, text: peti, kind: verb, means: [ask-for], forms: [petas], evidence: "Reta Vortaro, peti"}
+  - {id: eo.w.havi, text: havi, kind: verb, means: [have], forms: [havas], evidence: "Reta Vortaro, havi"}
+  - {id: eo.w.multa, text: multa, kind: adjective, means: [much], forms: [multan], evidence: "Reta Vortaro, multa"}
+  - {id: eo.w.ho, text: ho, kind: interjection, means: [oh], evidence: "Reta Vortaro, ho"}
+  - {id: eo.w.pardoni, text: pardoni, kind: verb, means: [forgive], forms: [pardonu], evidence: "Reta Vortaro, pardoni"}
+  - {id: eo.w.pagi, text: pagi, kind: verb, means: [pay], forms: [pagas], evidence: "Reta Vortaro, pagi"}
+patterns:
+  - id: eo.p.would-like
+    form: "mi ŝatus + [thing]n"
+    point: asking-for-things
+    examples: [eo-a1-u03-s02, eo-a1-u03-s08, eo-a1-u03-s10, eo-a1-u03-s14]
+  - id: eo.p.object-n
+    form: "[person] + [verb] + [thing]n"
+    point: who-does-what
+    examples: [eo-a1-u03-s01, eo-a1-u03-s09, eo-a1-u03-s13, eo-a1-u03-s05]
+  - id: eo.p.cu-question
+    form: "Ĉu + [person] + [verb] + [thing]n?"
+    point: yes-no-question
+    examples: [eo-a1-u03-s11, eo-a1-u03-s12]
+  - id: eo.p.kun-sen
+    form: "[thing] + kun / sen + [thing]"
+    point: with-and-without
+    examples: [eo-a1-u03-s02, eo-a1-u03-s08, eo-a1-u03-s10]
+sentences:
+  - id: eo-a1-u03-s01
+    who: ana
+    text: "Saluton! Kion vi ŝatus trinki?"
+    says: hello-what-to-drink
+    words: [saluton, kion, vi, ŝatus, trinki]
+  - id: eo-a1-u03-s02
+    who: mei
+    text: "Mi ŝatus kafon kun lakto, mi petas."
+    says: coffee-with-milk-please
+    words: [mi, ŝatus, kafon, kun, lakto, mi, petas]
+  - id: eo-a1-u03-s03
+    who: ana
+    text: "Ĉu ĉi tie aŭ por kunporti?"
+    says: here-or-take-away
+    words: [ĉu, ĉi tie, aŭ, por, kunporti]
+  - id: eo-a1-u03-s04
+    who: mei
+    text: "Ĉi tie, mi petas. Kiom ĝi kostas?"
+    says: here-how-much
+    words: [ĉi tie, mi, petas, kiom, ĝi, kostas]
+  - id: eo-a1-u03-s05
+    who: ana
+    text: Ĝi kostas dek kvin zlotojn.
+    says: price-15-zloty
+    words: [ĝi, kostas, dek, kvin, zlotojn]
+  - id: eo-a1-u03-s06
+    who: mei
+    text: Jen la mono.
+    says: here-you-are
+    words: [jen, la, mono]
+  - id: eo-a1-u03-s07
+    who: ana
+    text: Dankon!
+    says: thank-you
+    words: [dankon]
+  - id: eo-a1-u03-s08
+    who: petro
+    text: "Mi ŝatus teon sen sukero, mi petas."
+    says: tea-no-sugar-please
+    words: [mi, ŝatus, teon, sen, sukero, mi, petas]
+  - id: eo-a1-u03-s09
+    who: ana
+    text: "Kion vi ŝatus manĝi?"
+    says: what-to-eat
+    words: [kion, vi, ŝatus, manĝi]
+  - id: eo-a1-u03-s10
+    who: mei
+    text: Mi ŝatus akvon kaj sandviĉon kun fromaĝo.
+    says: water-and-cheese-sandwich
+    words: [mi, ŝatus, akvon, kaj, sandviĉon, kun, fromaĝo]
+  - id: eo-a1-u03-s11
+    who: ana
+    text: "Ĉu vi ŝatus teon aŭ kafon?"
+    says: tea-or-coffee
+    words: [ĉu, vi, ŝatus, teon, aŭ, kafon]
+  - id: eo-a1-u03-s12
+    who: mei
+    text: "Ĉu vi havas kukon?"
+    says: do-you-have-cake
+    words: [ĉu, vi, havas, kukon]
+  - id: eo-a1-u03-s13
+    who: ana
+    text: "Jes, ni havas bonan kukon."
+    says: yes-we-have-good-cake
+    words: [jes, ni, havas, bonan, kukon]
+  - id: eo-a1-u03-s14
+    who: mei
+    text: "Mi ŝatus kafon, teon kaj kukon, mi petas."
+    says: coffee-tea-and-cake-please
+    words: [mi, ŝatus, kafon, teon, kaj, kukon, mi, petas]
+  - id: eo-a1-u03-x01
+    who: ana
+    text: Jen via kafo.
+    says: here-is-your-coffee
+    words: [jen, via, kafo]
+  - id: eo-a1-u03-x02
+    who: mei
+    text: "Dankon. Ho, ĝi estas sen lakto!"
+    says: thanks-oh-it-has-no-milk
+    words: [dankon, ho, ĝi, estas, sen, lakto]
+  - id: eo-a1-u03-x03
+    who: petro
+    text: "Ho, mi havas kafon kun lakto!"
+    says: oh-i-have-coffee-with-milk
+    words: [ho, mi, havas, kafon, kun, lakto]
+  - id: eo-a1-u03-x04
+    who: ana
+    text: "Ho, pardonu!"
+    says: oh-i-am-sorry
+    words: [ho, pardonu]
+  - id: eo-a1-u03-x05
+    who: petro
+    text: Mi trinkas kafon sen lakto.
+    says: i-drink-coffee-without-milk
+    words: [mi, trinkas, kafon, sen, lakto]
+  - id: eo-a1-u03-x06
+    who: mei
+    text: Kaj mi trinkas kafon kun lakto.
+    says: and-i-drink-coffee-with-milk
+    words: [kaj, mi, trinkas, kafon, kun, lakto]
+  - id: eo-a1-u03-x07
+    who: petro
+    text: Mi pagas por vi.
+    says: i-pay-for-you
+    words: [mi, pagas, por, vi]
+  - id: eo-a1-u03-x08
+    who: mei
+    text: Multan dankon!
+    says: thank-you-very-much
+    words: [multan, dankon]
+questions:
+  - id: eo-a1-u03-q01
+    asks: order-coffee-with-milk
+    of: eo-a1-u03-s02
+    answers:
+      - "[Saluton] mi (ŝatus | volus | dezirus) [havi | trinki] [unu] (kafon kun lakto | laktokafon) [mi petas | bonvolu | dankon]"
+      - "[Saluton] mi petas [unu] (kafon kun lakto | laktokafon) [dankon]"
+      - "[Saluton] [unu] (kafon kun lakto | laktokafon) [mi petas | bonvolu | dankon]"
+      - "[Saluton] mi (ŝatus | volus) [mendi | havi | trinki] [unu] tason da (kafo kun lakto | laktokafo) [mi petas]"
+      - "[Saluton] mi (ŝatus | volus) mendi [unu] (kafon kun lakto | laktokafon) [mi petas]"
+      - "[Saluton] mi (deziras | prenas | prenos) [unu] (kafon kun lakto | laktokafon) [mi petas | dankon]"
+      - "[Saluton] bonvolu [doni al mi | alporti al mi] [unu] (kafon kun lakto | laktokafon) [dankon]"
+      - "[Saluton] donu al mi [unu] kafon kun lakto mi petas"
+      - "[Saluton] ĉu vi (povas | povus) doni al mi [unu] kafon kun lakto [mi petas]"
+      - "[Saluton] ĉu mi (povas | povus) havi [unu] kafon kun lakto [mi petas]"
+      - "~ [Saluton] mi volas [havi | trinki] [unu] kafon kun lakto [mi petas | dankon] :: sounds-hard"
+      - "! [Saluton] mi ŝatas kafon kun lakto [mi petas] :: says-you-like-it"
+      - "! [Saluton] mi (ŝatus | volus | volas | petas) [havi | trinki] [unu] kafo kun (lakto | lakton) [mi petas | dankon] :: object-ending-missing"
+      - "! [Saluton] [unu] kafo kun lakto [mi petas | bonvolu | dankon] :: object-ending-missing"
+      - "! [Saluton] [mi (ŝatus | volus | volas | petas)] [unu] kafon kun lakton [mi petas | dankon] :: no-object-ending-after-with"
+    right: ["Mi ŝatus kafon kun lakto, mi petas", "Mi petas kafon kun lakto", "Kafon kun lakto, dankon"]
+    wrong: [Mi ŝatus kafo kun lakto, Mi ŝatus kafon kun lakton, Mi ŝatus kafon sen lakto]
+  - id: eo-a1-u03-q02
+    asks: ask-for-cake
+    of: eo-a1-u03-s12
+    answers:
+      - "[Saluton | Pardonu] ĉu vi [ankaŭ] havas [iun | ian] (kukon | kukojn) [ĉi tie | mi petas]"
+      - "[Saluton | Pardonu] ĉu [ĉi tie] estas [ankaŭ] (kuko | kukoj) [ĉi tie]"
+      - "~ [Saluton | Pardonu] vi havas (kukon | kukojn) ĉu :: other-way-more-common"
+      - "! [Saluton | Pardonu] ĉu [ĉi tie] estas (kukon | kukojn) [ĉi tie] :: no-object-ending-after-be"
+      - "[Saluton | Pardonu] ĉu vi (vendas | ofertas) (kukon | kukojn)"
+      - "! [Saluton | Pardonu] ĉu vi havas (kuko | kukoj) [mi petas] :: object-ending-missing"
+      - "! [Saluton | Pardonu] (vi havas | havas vi) (kukon | kukojn | kuko | kukoj) :: question-word-missing"
+    right: [Ĉu vi havas kukon, "Saluton, ĉu vi havas kukojn", Ĉu estas kuko]
+    wrong: [Ĉu vi havas kuko, Vi havas kukon, Ĉu mi havas kukon]
+  - id: eo-a1-u03-q03
+    asks: ask-the-price
+    answers:
+      - "[Pardonu] kiom [ĝi | tio | ĉi tio | ĉio | la kafo] kostas [mi petas]"
+      - "[Pardonu] kiom kostas [ĝi | tio | ĉi tio | ĉio | la kafo] [mi petas]"
+      - "[Pardonu] kiom mi (pagu | ŝuldas | ŝuldas al vi | devas pagi) [mi petas]"
+      - "[Pardonu] kia estas la prezo"
+      - "! [Pardonu] (kio | kion) [ĝi | tio] kostas :: price-not-what"
+    right: [Kiom ĝi kostas, Kiom kostas, Kiom mi pagu]
+    wrong: [Kio ĝi kostas, Kion kostas, Kiom vi havas]
+scene:
+  place: a small café in Białystok
+  lines: [eo-a1-u03-s01, eo-a1-u03-s02, eo-a1-u03-s03, eo-a1-u03-s04, eo-a1-u03-s05, eo-a1-u03-s06, eo-a1-u03-s07]
+story:
+  title: Kafo sen lakto
+  lines: [eo-a1-u03-x01, eo-a1-u03-x02, eo-a1-u03-x03, eo-a1-u03-x04, eo-a1-u03-x05, eo-a1-u03-x06, eo-a1-u03-x07, eo-a1-u03-x08]
+sound: eo.s.final-n
+task:
+  model:
+    - [eo-a1-u03-s01, eo-a1-u03-s14, eo-a1-u03-s03, eo-a1-u03-s04, eo-a1-u03-s05, eo-a1-u03-s06, eo-a1-u03-s07]

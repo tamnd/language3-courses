@@ -1,0 +1,29 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  eo.p.would-like:
+    title: Ask for a thing
+    text: "Say `mi ŝatus`, then the thing with `-n` at the end: `Mi ŝatus kafon.` Add `mi petas` to be polite. It means `I ask`, and it does the work of `please`."
+    watch_out: "`Mi ŝatas kafon` means `I like coffee`. The ending `-us` makes it `I would like`."
+  eo.p.object-n:
+    title: Put `-n` on the thing
+    text: "The thing that somebody has, wants or drinks ends in `-n`: `Mi trinkas teon.` The word for `what` gets it too: `Kion vi ŝatus?` A describing word also gets it: `bonan kukon`. More than one thing ends in `-jn`, and a price has the same ending: `dek kvin zlotojn`."
+    watch_out: "After `estas` and after `jen` there is no `-n` here: `Jen via kafo.`"
+  eo.p.cu-question:
+    title: Ask a question with yes or no
+    text: "Put `ĉu` in front of the sentence. Nothing else changes: `Vi havas kukon.` and `Ĉu vi havas kukon?` It does the work of `do` in `Do you have cake?`"
+  eo.p.kun-sen:
+    title: Say `with` or `without`
+    text: "Put `kun` (with) or `sen` (without) before the second thing: `kafon kun lakto`, `teon sen sukero`."
+    watch_out: "The word after `kun` or `sen` has no `-n`, because the person wants the coffee and `lakto` only describes it."
+contrast:
+  - id: object-n
+    learner_says: Mi ŝatus kafo.
+    because: An English word does not change when it is the object.
+    say: Mi ŝatus kafon.
+  - id: a
+    learner_says: Mi ŝatus unu kukon.
+    because: English puts `a` before the thing. Esperanto has no word for `a`, and `unu` is the number one.
+    say: Mi ŝatus kukon.
+culture: "L. L. Zamenhof, who made Esperanto, was born in Białystok. The café in this unit is not a real place, and the price is only an example. At many youth meetings there is a `gufujo`, a quiet place to drink tea at night. When somebody offers you a drink, say `Jes, dankon` or `Ne, dankon`. Only `Dankon` can mean yes or no."

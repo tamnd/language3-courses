@@ -108,6 +108,11 @@ notes:
   question-order: In a question the verb stands before the person or the thing.
   one-verb-too-many: There is one verb too many here. Keep one of them.
   price-not-number: "This asks for the number of things. For a price, use the other question word."
+  object-ending-missing: The thing that you ask for or have needs its object ending.
+  no-object-ending-after-with: Do not put the object ending on the word after `with` or `without`.
+  no-object-ending-after-be: Do not put the object ending on the word after `is`.
+  question-word-missing: A question with yes or no needs its question word.
+  price-not-what: "This uses the word for `what`. For a price, use the word for `how much`."
   please-give-me-at-end: The word for `please give me` stands at the end.
   number-after-thing: Say the thing first and the number after it.
   for-friends: "This is correct between friends. In a shop, use the polite form."
