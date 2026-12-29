@@ -1,0 +1,49 @@
+# The differences that a learner must hear. The items are written in the usual spelling or in the reading of the language.
+schema: 1
+state: draft
+contrasts:
+  - id: en.s.final-s
+    kind: final
+    items: ["-s", "no ending"]
+    examples: [[book, books], [cat, cats], [drink, drinks]]
+  - id: en.s.final-ed
+    kind: final
+    items: ["-ed", "no ending"]
+    examples: [[miss, missed], [call, called], [walk, walked]]
+  - id: en.s.final-voice
+    kind: final
+    items: ["-t and -d", "-s and -z"]
+    examples: [[bat, bad], [rice, rise], [price, prize], [cart, card]]
+  - id: en.s.final-k
+    kind: final
+    items: ["-k", "no ending"]
+    examples: [[see, seek]]
+    note: "Speakers of Vietnamese and Chinese often do not let the air out after `-k`."
+  - id: en.s.final-m-n
+    kind: final
+    items: ["-m", "-n", "-ng"]
+    examples: [[some, son, sung], [ram, ran, rang]]
+  - id: en.s.ee-i
+    kind: vowel
+    items: ["ee", "i"]
+    examples: [[sheep, ship], [leave, live], [seat, sit]]
+  - id: en.s.oo-u
+    kind: vowel
+    items: ["oo", "u"]
+    examples: [[fool, full], [pool, pull]]
+  - id: en.s.th-t
+    kind: consonant
+    items: ["th", "t"]
+    examples: [[three, tree], [thank, tank], [thin, tin]]
+  - id: en.s.s-sh
+    kind: consonant
+    items: ["s", "sh"]
+    examples: [[sip, ship], [see, she], [sell, shell]]
+  - id: en.s.v-w
+    kind: consonant
+    items: ["v", "w"]
+    examples: [[vet, wet], [vine, wine]]
+  - id: en.s.l-r
+    kind: consonant
+    items: ["l", "r"]
+    examples: [[light, right], [glass, grass], [play, pray]]

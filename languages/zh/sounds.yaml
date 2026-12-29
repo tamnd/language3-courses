@@ -1,0 +1,53 @@
+# The differences that a learner must hear. The items are written in the usual spelling or in the reading of the language.
+schema: 1
+state: draft
+contrasts:
+  - id: zh.s.four-tones
+    kind: tone
+    items: ["mā", "má", "mǎ", "mà"]
+    examples: [[妈, 麻, 马, 骂], [汤, 糖, 躺, 烫]]
+  - id: zh.s.tone-two-three
+    kind: tone
+    items: ["á", "ǎ"]
+    examples: [[糖, 躺], [十, 使], [鱼, 雨]]
+  - id: zh.s.three-before-three
+    kind: tone
+    items: ["ǎ + ǎ"]
+    examples: [[你好, 你们]]
+    note: "The first of two third tones becomes a second tone. The pinyin does not change."
+  - id: zh.s.b-p
+    kind: consonant
+    items: ["b", "p"]
+    examples: [[爸, 怕], [笨, 喷]]
+  - id: zh.s.d-t
+    kind: consonant
+    items: ["d", "t"]
+    examples: [[肚, 兔], [大, 踏]]
+  - id: zh.s.zh-z
+    kind: consonant
+    items: ["zh", "z"]
+    examples: [[找, 早], [张, 脏]]
+  - id: zh.s.sh-s
+    kind: consonant
+    items: ["sh", "s"]
+    examples: [[是, 四], [山, 三]]
+  - id: zh.s.j-q-x
+    kind: consonant
+    items: ["j", "q", "x"]
+    examples: [[鸡, 七, 西], [见, 欠, 现]]
+  - id: zh.s.x-sh
+    kind: consonant
+    items: ["x", "sh"]
+    examples: [[西, 师], [小, 少]]
+  - id: zh.s.u-umlaut
+    kind: vowel
+    items: ["ü", "u"]
+    examples: [[女, 努], [绿, 路]]
+  - id: zh.s.n-ng
+    kind: final
+    items: ["-n", "-ng"]
+    examples: [[山, 伤], [民, 明], [金, 京]]
+  - id: zh.s.r-l
+    kind: consonant
+    items: ["r", "l"]
+    examples: [[热, 乐], [日, 力]]

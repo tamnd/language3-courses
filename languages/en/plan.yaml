@@ -1,0 +1,76 @@
+# The draft of level A1. No teacher has read it yet.
+schema: 1
+state: draft
+people:
+  ruth: {name: Ruth, age: 58, voice: f, about: She has a small diner next to a bus station.}
+  sam: {name: Sam, age: 23, voice: m, about: He is the new cook of the diner.}
+  huong: {name: Huong, age: 31, voice: f, about: She came to the town last week and starts a new job.}
+units:
+  - id: a1-u01
+    can_do: greet a person, say my name and spell it
+    patterns: ["I am ...", "you are ..."]
+    sound: en.s.final-m-n
+  - id: a1-u02
+    can_do: say where I am from and what I do
+    patterns: ["he is ..., she is ...", "a, an"]
+    sound: en.s.final-s
+  - id: a1-u03
+    can_do: order food and drink
+    patterns: ["I would like ...", "Can I have ...?", "For here or to go?"]
+    sound: en.s.final-k
+  - id: a1-u04
+    can_do: talk about my things
+    patterns: ["plural", "this, these"]
+  - id: a1-u05
+    can_do: say who is in my family
+    patterns: ["my, her", "'s"]
+  - id: a1-u06
+    can_do: meet somebody at a party
+    review: true
+  - id: a1-u07
+    can_do: say what is in my street
+    patterns: ["there is ..., there are ...", "next to, behind"]
+    sound: en.s.th-t
+  - id: a1-u08
+    can_do: tell the time and talk about my day
+    patterns: ["present simple with I"]
+  - id: a1-u09
+    can_do: talk about the day of another person
+    patterns: ["-s on the verb", "does"]
+  - id: a1-u10
+    can_do: ask and answer about habits
+    patterns: ["Do you ...?", "How often ...?"]
+    sound: en.s.v-w
+  - id: a1-u11
+    can_do: say what I like and do not like
+    patterns: ["don't", "like + -ing"]
+  - id: a1-u12
+    can_do: interview a friend
+    review: true
+  - id: a1-u13
+    can_do: say what I can do
+    patterns: ["can, can't"]
+    sound: en.s.ee-i
+  - id: a1-u14
+    can_do: buy clothes
+    patterns: ["How much ...?", "too ..."]
+    sound: en.s.final-voice
+  - id: a1-u15
+    can_do: say what is happening now
+    patterns: ["am, is, are + -ing"]
+  - id: a1-u16
+    can_do: ask for and give directions
+    patterns: ["Turn ...", "Go ..."]
+    sound: en.s.l-r
+  - id: a1-u17
+    can_do: say what hurts
+    patterns: ["have", "my ... hurts"]
+  - id: a1-u18
+    can_do: plan a weekend
+    review: true
+  - id: a1-u19
+    can_do: write a short message and an email
+    patterns: ["capital letters", "Dear ..."]
+  - id: a1-u20
+    can_do: talk for five minutes with a visitor to my town
+    review: true

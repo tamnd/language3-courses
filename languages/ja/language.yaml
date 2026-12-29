@@ -1,0 +1,23 @@
+schema: 1
+code: ja
+name: {own: 日本語, en: Japanese, vi: tiếng Nhật, zh: 日语}
+iso639_3: jpn
+glottocode: nucl1643
+script: Jpan
+direction: ltr
+spaces: none
+# IDEOGRAPHIC is for the sign `々`.
+letters: {blocks: [HIRAGANA, KATAKANA, CJK, IDEOGRAPHIC]}
+fold: NFKC
+case: ignore
+typo_from: 0
+readings:
+  kana:
+    name: {en: kana, vi: kana, zh: 假名}
+    accept_until: a1-u20
+  romaji:
+    name: {en: Latin letters, vi: chữ La-tinh, zh: 罗马字}
+    show_until: a1-u04
+    accept_until: a1-u04
+varieties: {tokyo: Standard Japanese, osaka: Speech of Osaka}
+state: draft

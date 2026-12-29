@@ -1,0 +1,24 @@
+schema: 1
+code: zh
+name: {own: 中文, en: Chinese, vi: tiếng Trung, zh: 中文}
+iso639_3: cmn
+glottocode: mand1415
+script: Hans
+direction: ltr
+spaces: none
+# Each character that Unicode calls CJK is allowed. The traditional form of a word is in the field `traditional`.
+letters: {blocks: [CJK]}
+fold: NFKC
+case: ignore
+typo_from: 0
+readings:
+  pinyin:
+    name: {en: pinyin, vi: pinyin}
+    marks: {tone: [U+0304, U+0301, U+030C, U+0300]}
+    digits: {"1": U+0304, "2": U+0301, "3": U+030C, "4": U+0300, "5": ""}
+    same: {letters: {v: ü, "u:": ü}}
+    accept_until: a1-u20
+    show_until: a1-u07
+varieties: {mainland: Standard Chinese of the mainland, taiwan: Standard Chinese of Taiwan}
+course: {title: "{language}：给说中文的人", about: "你会学习在每天的生活里听、说、读{language}。"}
+state: draft

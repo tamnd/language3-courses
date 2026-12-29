@@ -1,0 +1,78 @@
+# The draft of level A1. No teacher has read it yet.
+schema: 1
+state: draft
+people:
+  ana: {name: Ana, age: 31, voice: f, about: She came from Brazil and has a small café in Białystok.}
+  petro: {name: Petro, age: 66, voice: m, about: He was a postman and drinks his coffee in the café each day.}
+  mei: {name: Mei, age: 26, voice: f, about: She travels through Europe by train and speaks only Esperanto with the others.}
+units:
+  - id: a1-u01
+    can_do: greet a person and say my name
+    patterns: ["Mi estas ...", "Mia nomo estas ...", "Kiel vi fartas?"]
+    sound: eo.s.c-ch
+  - id: a1-u02
+    can_do: say where I am from and what I do
+    patterns: ["Mi venas el ...", "Ĉu ...?", "-ist-"]
+    sound: eo.s.s-sh
+  - id: a1-u03
+    can_do: order food and drink
+    patterns: ["Mi ŝatus [thing]n", "Ĉu vi havas ...?", "kun, sen"]
+    sound: eo.s.final-n
+  - id: a1-u04
+    can_do: talk about my things
+    patterns: ["-j", "tiu, tio", "mia, via"]
+    sound: eo.s.final-j
+  - id: a1-u05
+    can_do: say who is in my family
+    patterns: ["havas + -n", "-in-", "ge-"]
+    sound: eo.s.g-dj
+  - id: a1-u06
+    can_do: meet the other guests of a small hotel
+    review: true
+  - id: a1-u07
+    can_do: say the opposite of a word
+    patterns: ["mal-", "-a with -j and -n"]
+    sound: eo.s.l-r
+  - id: a1-u08
+    can_do: tell the time and the day
+    patterns: ["Estas la ... horo", "je", "hodiaŭ, morgaŭ"]
+    sound: eo.s.h-kh
+  - id: a1-u09
+    can_do: talk about my day
+    patterns: ["-as", "unue, poste"]
+  - id: a1-u10
+    can_do: say where something is
+    patterns: ["en, sur, sub, apud", "Kie estas ...?"]
+  - id: a1-u11
+    can_do: go somewhere
+    patterns: ["al", "per", "-n for the direction"]
+    sound: eo.s.j-zh
+  - id: a1-u12
+    can_do: plan an evening
+    patterns: ["-u", "Ĉu ni ...?"]
+  - id: a1-u13
+    can_do: say what I like
+    patterns: ["ŝati, preferi", "ĉar"]
+  - id: a1-u14
+    can_do: say what I can, know and must do
+    patterns: ["povi, scii, devi + -i"]
+  - id: a1-u15
+    can_do: compare two things
+    patterns: ["pli ol", "plej", "tre"]
+    sound: eo.s.s-z
+  - id: a1-u16
+    can_do: say what I did
+    patterns: ["-is", "hieraŭ"]
+  - id: a1-u17
+    can_do: say what I will do
+    patterns: ["-os", "kiam"]
+  - id: a1-u18
+    can_do: build a new word from words that I know
+    patterns: ["-ej-, -il-, -ul-, -et-, -eg-"]
+    sound: eo.s.stress
+  - id: a1-u19
+    can_do: write a message to a person in another country
+    patterns: ["Kara ...", "ke", "demandi ĉu"]
+  - id: a1-u20
+    can_do: talk for five minutes with a person from another country
+    review: true

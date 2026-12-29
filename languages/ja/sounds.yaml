@@ -1,0 +1,38 @@
+# The differences that a learner must hear. The items are written in the usual spelling or in the reading of the language.
+schema: 1
+state: draft
+contrasts:
+  - id: ja.s.long-vowel
+    kind: length
+    items: ["short", "long"]
+    examples: [[おばさん, おばあさん], [ビル, ビール], [ゆき, ゆうき]]
+  - id: ja.s.double-consonant
+    kind: length
+    items: ["one beat", "two beats"]
+    examples: [[きて, きって], [かた, かった], [さか, さっか]]
+  - id: ja.s.tsu-su
+    kind: consonant
+    items: ["つ", "す"]
+    examples: [[つき, すき], [いつ, いす]]
+  - id: ja.s.za-ja
+    kind: consonant
+    items: ["ぞ", "じょ"]
+    examples: [[ぞう, じょう]]
+  - id: ja.s.ra-da
+    kind: consonant
+    items: ["ら", "だ"]
+    examples: [[らく, だく], [ろく, どく]]
+  - id: ja.s.small-yo
+    kind: length
+    items: ["びよ", "びょ"]
+    examples: [[びよういん, びょういん], [じゆう, じゅう]]
+  - id: ja.s.n-before-vowel
+    kind: length
+    items: ["ん", "な"]
+    examples: [[きんえん, きねん]]
+    note: "`ん` has its own beat."
+  - id: ja.s.pitch-high-first
+    kind: pitch
+    items: ["high first", "low first"]
+    examples: [[雨, 飴], [箸, 橋]]
+    note: "Only for listening. The app does not judge the voice of the learner."

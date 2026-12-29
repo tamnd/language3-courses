@@ -1,0 +1,78 @@
+# The draft of level A1. No teacher has read it yet.
+schema: 1
+state: draft
+people:
+  xiaolan: {name: 小兰, age: 34, voice: f, about: She runs a noodle shop in Nanning with her sister.}
+  xiaomei: {name: 小梅, age: 27, voice: f, about: She is the younger sister and cooks.}
+  tom: {name: 汤姆, age: 30, voice: m, about: He came to Nanning to teach and eats in the shop each day.}
+units:
+  - id: a1-u01
+    can_do: greet a person and say my name
+    patterns: ["我叫 ...", "你好", "... 呢？"]
+    sound: zh.s.four-tones
+  - id: a1-u02
+    can_do: say where I am from
+    patterns: ["我是 ... 人", "你是哪国人？", "不是"]
+    sound: zh.s.three-before-three
+  - id: a1-u03
+    can_do: order food and drink
+    patterns: ["我要 + [thing]", "[number] + [measure word] + [thing]", "多少钱？"]
+    sound: zh.s.b-p
+  - id: a1-u04
+    can_do: say who is in my family
+    patterns: ["我有 ...", "没有", "几个？"]
+  - id: a1-u05
+    can_do: say what this and that is
+    patterns: ["这是 ...", "那是 ...", "我的 ..."]
+    sound: zh.s.zh-z
+  - id: a1-u06
+    can_do: meet a new neighbour
+    review: true
+  - id: a1-u07
+    can_do: shop at a market
+    patterns: ["三斤", "太 ... 了", "便宜一点"]
+    sound: zh.s.j-q-x
+  - id: a1-u08
+    can_do: tell the time and the day
+    patterns: ["现在 ... 点", "星期 ...", "time before the verb"]
+  - id: a1-u09
+    can_do: talk about my day
+    patterns: ["我 ... 点起床", "然后"]
+  - id: a1-u10
+    can_do: say where something is
+    patterns: ["在 ...", "... 在哪儿？", "上面, 里面"]
+    sound: zh.s.u-umlaut
+  - id: a1-u11
+    can_do: go somewhere
+    patterns: ["去", "坐地铁", "怎么走？"]
+    sound: zh.s.sh-s
+  - id: a1-u12
+    can_do: plan an evening
+    patterns: ["吧"]
+  - id: a1-u13
+    can_do: say what I like
+    patterns: ["喜欢", "想", "觉得"]
+    sound: zh.s.n-ng
+  - id: a1-u14
+    can_do: say what I can do
+    patterns: ["会", "能", "可以"]
+  - id: a1-u15
+    can_do: say how something is
+    patterns: ["很 before an adjective", "最"]
+    sound: zh.s.tone-two-three
+  - id: a1-u16
+    can_do: say what I did
+    patterns: ["了 after the verb", "没"]
+  - id: a1-u17
+    can_do: say what I am doing now
+    patterns: ["在 before the verb", "正在"]
+    sound: zh.s.r-l
+  - id: a1-u18
+    can_do: see a doctor
+    patterns: ["... 疼", "要 for must"]
+  - id: a1-u19
+    can_do: make a call and leave a message
+    patterns: ["给 ... 打电话", "请 ..."]
+  - id: a1-u20
+    can_do: tell a friend about my week
+    review: true

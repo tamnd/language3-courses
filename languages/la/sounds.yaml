@@ -1,0 +1,46 @@
+# The differences that a learner must hear. The items are written in the usual spelling or in the reading of the language.
+schema: 1
+state: draft
+contrasts:
+  - id: la.s.long-a
+    kind: length
+    items: ["a", "ā"]
+    examples: [[malum, mālum], [latus, lātus]]
+  - id: la.s.long-i
+    kind: length
+    items: ["i", "ī"]
+    examples: [[liber, līber]]
+  - id: la.s.long-e
+    kind: length
+    items: ["e", "ē"]
+    examples: [[venit, vēnit], [legit, lēgit]]
+  - id: la.s.long-o
+    kind: length
+    items: ["o", "ō"]
+    examples: [[os, ōs], [populus, pōpulus]]
+  - id: la.s.double-consonant
+    kind: length
+    items: ["n", "nn"]
+    examples: [[ager, agger]]
+  - id: la.s.ae-e
+    kind: vowel
+    items: ["ae", "e"]
+    examples: [[aequus, equus], [aes, es]]
+  - id: la.s.qu-c
+    kind: consonant
+    items: ["qu", "c"]
+    examples: [[quī, cui]]
+    note: "`c` has always the sound of `k`."
+  - id: la.s.v-b
+    kind: consonant
+    items: ["v", "b"]
+    examples: [[vīs, bis], [vōs, bōs]]
+    note: "`v` has the sound of `w` in English."
+  - id: la.s.final-m
+    kind: final
+    items: ["-um", "-ō"]
+    examples: [[vīnum, vīnō], [oleum, oleō]]
+  - id: la.s.stress
+    kind: stress
+    items: ["long or short syllable before the last"]
+    examples: [[amīcus, medicus], [habēre, legere]]

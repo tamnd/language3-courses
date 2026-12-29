@@ -1,0 +1,75 @@
+# The draft of level A1. No teacher has read it yet.
+schema: 1
+state: draft
+people:
+  tanaka: {name: 田中, age: 61, voice: f, about: She has worked in a bakery in Osaka for 30 years.}
+  mai: {name: マイ, age: 24, voice: f, about: She is new in the night shift of the bakery.}
+  ken: {name: ケン, age: 27, voice: m, about: He came from abroad and bakes the bread.}
+units:
+  - id: a1-u01
+    can_do: greet a person and say my name
+    patterns: ["... です", "はじめまして"]
+    sound: ja.s.long-vowel
+  - id: a1-u02
+    can_do: say where I am from and what I do
+    patterns: ["... から来ました", "... は ... です"]
+  - id: a1-u03
+    can_do: order food and drink
+    patterns: ["[thing] をください", "[thing] はありますか", "[thing] と [thing]"]
+    sound: ja.s.double-consonant
+  - id: a1-u04
+    can_do: say what is mine and whose this is
+    patterns: ["これ, それ, あれ", "の"]
+  - id: a1-u05
+    can_do: say no and ask again
+    patterns: ["じゃありません", "もう一度"]
+    sound: ja.s.small-yo
+  - id: a1-u06
+    can_do: get through a first night at work
+    review: true
+  - id: a1-u07
+    can_do: shop and ask the price
+    patterns: ["いくら", "counting with つ, 枚, 本"]
+    sound: ja.s.tsu-su
+  - id: a1-u08
+    can_do: tell the time and the day
+    patterns: ["... 時", "... 曜日", "に"]
+  - id: a1-u09
+    can_do: talk about my day
+    patterns: ["ます", "を", "で"]
+  - id: a1-u10
+    can_do: say where something is
+    patterns: ["あります, います", "の上に"]
+  - id: a1-u11
+    can_do: go somewhere
+    patterns: ["へ", "で", "どうやって"]
+    sound: ja.s.ra-da
+  - id: a1-u12
+    can_do: invite somebody
+    patterns: ["ませんか", "ましょう"]
+  - id: a1-u13
+    can_do: talk with friends
+    patterns: ["plain form", "うん, ううん"]
+  - id: a1-u14
+    can_do: say what I like and can do
+    patterns: ["が好き", "が上手", "ことができます"]
+  - id: a1-u15
+    can_do: say how something is
+    patterns: ["adjectives with い and な"]
+    sound: ja.s.za-ja
+  - id: a1-u16
+    can_do: say what I did
+    patterns: ["ました", "でした", "かったです"]
+  - id: a1-u17
+    can_do: ask for a favour
+    patterns: ["てください", "てもいいですか"]
+  - id: a1-u18
+    can_do: say what I am doing now
+    patterns: ["ています"]
+    sound: ja.s.n-before-vowel
+  - id: a1-u19
+    can_do: see a doctor
+    patterns: ["が痛い", "たほうがいい"]
+  - id: a1-u20
+    can_do: tell a friend about my week
+    review: true

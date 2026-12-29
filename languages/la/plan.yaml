@@ -1,0 +1,78 @@
+# The draft of level A1. No teacher has read it yet.
+schema: 1
+state: draft
+people:
+  livia: {name: Līvia, age: 45, voice: f, about: She has a tavern near the harbour of Ostia about the year 120.}
+  marcus: {name: Mārcus, age: 22, voice: m, about: He came on a ship from Hispania and looks for work.}
+  syra: {name: Syra, age: 19, voice: f, about: She works in the tavern and knows all the guests.}
+units:
+  - id: a1-u01
+    can_do: greet a person and say my name
+    patterns: ["Salvē", "Mihi nōmen est ...", "Quid tibi nōmen est?"]
+    sound: la.s.long-a
+  - id: a1-u02
+    can_do: say who I am and where I am from
+    patterns: ["sum, es, est", "ex + [place]", "-us, -a"]
+    sound: la.s.long-i
+  - id: a1-u03
+    can_do: order food and drink
+    patterns: ["Dā mihi [thing]-m", "Velīsne ...?", "cum, sine", "Quantī cōnstat?"]
+    sound: la.s.final-m
+  - id: a1-u04
+    can_do: talk about my things
+    patterns: ["hic, haec, hoc", "meus, tuus"]
+  - id: a1-u05
+    can_do: say who is in my family
+    patterns: ["habeō", "-ī and -ae for \"of\""]
+    sound: la.s.long-e
+  - id: a1-u06
+    can_do: buy three things at a market
+    review: true
+  - id: a1-u07
+    can_do: talk about more than one person or thing
+    patterns: ["-ī, -ae, -a", "sunt"]
+    sound: la.s.ae-e
+  - id: a1-u08
+    can_do: tell the hour and the day
+    patterns: ["hōra prīma", "hodiē, crās, herī"]
+  - id: a1-u09
+    can_do: talk about my day
+    patterns: ["-ō, -s, -t, -mus, -tis, -nt"]
+    sound: la.s.stress
+  - id: a1-u10
+    can_do: say where something is
+    patterns: ["in + -ō, -ā", "Ubi est ...?"]
+  - id: a1-u11
+    can_do: go somewhere
+    patterns: ["eō, īs, it", "ad + -m"]
+    sound: la.s.v-b
+  - id: a1-u12
+    can_do: invite somebody to dinner
+    patterns: ["venī, venīte"]
+  - id: a1-u13
+    can_do: say what I like
+    patterns: ["mihi placet", "amō"]
+    sound: la.s.long-o
+  - id: a1-u14
+    can_do: say what I can do and must do
+    patterns: ["possum, dēbeō + -re"]
+    sound: la.s.double-consonant
+  - id: a1-u15
+    can_do: compare two people
+    patterns: ["-ior, -issimus", "quam"]
+  - id: a1-u16
+    can_do: tell how life was
+    patterns: ["eram", "-bam, -bat"]
+  - id: a1-u17
+    can_do: say what I did
+    patterns: ["-ī, -istī, -it"]
+    sound: la.s.qu-c
+  - id: a1-u18
+    can_do: ask for a favour and thank
+    patterns: ["-e, -te", "quaesō", "grātiās agō"]
+  - id: a1-u19
+    can_do: read a text on a wall and a short letter
+    patterns: ["S. D.", "Valē"]
+  - id: a1-u20
+    can_do: tell a friend about my week
+    review: true
