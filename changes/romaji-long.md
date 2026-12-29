@@ -1,1 +1,0 @@
-- Added: A learner of Japanese can write a long vowel in Latin letters with two letters, as `koohii` or `kouhii` for `kōhī`.
