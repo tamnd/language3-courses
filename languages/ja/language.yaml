@@ -14,7 +14,9 @@ typo_from: 0
 readings:
   kana:
     accept_until: a1-u20
+  # A usual keyboard has no letter with a line above it. People write a long vowel with two letters in its place.
   romaji:
+    same: {letters: {ou: ō, oo: ō, uu: ū, ee: ē, aa: ā, ii: ī}}
     show_until: a1-u04
     accept_until: a1-u04
 varieties: {tokyo: Standard Japanese, osaka: Speech of Osaka}
