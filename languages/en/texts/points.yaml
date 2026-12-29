@@ -108,3 +108,6 @@ notes:
   question-order: In a question the verb stands before the person or the thing.
   one-verb-too-many: There is one verb too many here. Keep one of them.
   price-not-number: "This asks for the number of things. For a price, use the other question word."
+  please-give-me-at-end: The word for `please give me` stands at the end.
+  number-after-thing: Say the thing first and the number after it.
+  for-friends: "This is correct between friends. In a shop, use the polite form."

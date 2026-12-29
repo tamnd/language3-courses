@@ -69,6 +69,22 @@ ideas:
   excuse-me: xin lỗi (để gọi ai đó)
   new: mới
   cookie: bánh quy
+  welcome: xin mời (nói với khách vào quán)
+  a-drink: đồ uống
+  food: đồ ăn
+  choose: chọn
+  give-me-please: cho tôi xin
+  coffee-with-milk: cà phê sữa
+  in-the-shop: tại quán
+  yen: yên
+  hundred: trăm
+  black-tea: hồng trà
+  do: làm
+  curry-bread: bánh rán nhân cà ri
+  tasty: ngon
+  not-needed: không cần
+  object-word: từ chỉ đối tượng (sau món đồ)
+  choice-word: từ chỉ lựa chọn (sau món được chọn)
 messages:
   hello-what-to-drink: "Xin chào. Bạn uống gì?"
   what-to-eat: "Bạn ăn gì?"
@@ -100,12 +116,27 @@ messages:
   your-iced-coffee-and-two-cookies: Cà phê đá của bạn và hai cái bánh quy đây.
   two-cookies: "Hai cái bánh quy à?"
   one-cookie-each: Một cái cho bạn và một cái cho tôi!
+  price-500-yen: Năm trăm yên.
+  menu-question: "Xin lỗi, quán có thực đơn không?"
+  sugar-question: "Quán có đường không?"
+  sandwich-please: Cho tôi một bánh mì kẹp.
+  hot-or-iced: "Nóng hay đá?"
+  black-tea-and-water-please: Cho tôi hồng trà và nước.
+  two-hot-coffees-and-sandwich: Cho tôi hai cà phê nóng và một bánh mì kẹp.
+  sandwich-question: "Xin lỗi, quán có bánh mì kẹp không?"
+  curry-bread-only: "Xin lỗi, quán không có. Quán có bánh nhân cà ri."
+  curry-bread-please: Cho tôi một bánh nhân cà ri.
+  and-to-drink: "Còn đồ uống?"
+  water-please: Cho tôi nước.
+  tasty-how-much: "Ngon quá. Bao nhiêu tiền?"
+  no-money-from-ken: Không cần trả tiền. Đây là quà của Ken.
 situations:
   coffee-from-older-seller: Bạn 29 tuổi. Người bán là một người đàn ông 40 tuổi. Bạn gọi một cà phê sữa đá.
   roll-from-younger-seller: Bạn là một phụ nữ 29 tuổi. Người bán là một cô gái 16 tuổi. Bạn gọi một ổ bánh mì.
   ask-the-price: Bạn hỏi giá.
   order-iced-milk-coffee: Bạn gọi một cà phê sữa đá. Bạn nói lịch sự.
   order-two-coffees: Bạn đi cùng một người bạn. Bạn gọi hai cà phê. Bạn nói lịch sự.
+  order-two-hot-coffees-and-sandwich: Bạn đi cùng một người bạn. Bạn gọi hai cà phê nóng và một bánh mì kẹp.
 task:
   card: "Bạn đi cùng một người bạn. Bạn gọi cho mỗi người một đồ uống và gọi một món ăn. Bạn hỏi giá, trả tiền và cảm ơn."
   goals:

@@ -1,0 +1,21 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  ja.p.o-kudasai:
+    title: Gọi món
+    text: "Bạn nói món đồ trước, rồi nói từ nhỏ `を`, rồi nói `ください`. Số lượng đứng ở giữa: `サンドイッチを一つください`. Khi gọi hai món, bạn đặt `と` ở giữa hai món."
+    watch_out: "`と` chỉ nối hai món đồ. Nó không nối hai câu như từ “và”."
+  ja.p.wa-arimasu-ka:
+    title: Hỏi quán có món đó không
+    text: "Bạn nói món đồ, rồi nói `は`, rồi nói `ありますか`. Từ `か` ở cuối câu có vai trò như “không” trong câu hỏi. Bạn trả lời `あります` nếu có và `ありません` nếu không có."
+contrast:
+  - id: number
+    learner_says: 一つサンドイッチをください。
+    because: Tiếng Việt đặt số trước món đồ. Trong tiếng Nhật, số đứng sau món đồ và sau `を`.
+    say: サンドイッチを一つください。
+  - id: verb-first
+    learner_says: ください、コーヒー。
+    because: Tiếng Việt bắt đầu bằng từ “cho”. Trong tiếng Nhật, `ください` đứng ở cuối câu.
+    say: コーヒーをください。
+culture: "Người bán nói `いらっしゃいませ` với mọi khách, và bạn không cần trả lời. Nhiều quán có một khay nhỏ cạnh quầy tính tiền, và bạn đặt tiền vào đó. Ở Nhật, khách không đưa tiền boa. Giá trong bài này chỉ là ví dụ."

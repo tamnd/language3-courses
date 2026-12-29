@@ -69,6 +69,22 @@ ideas:
   excuse-me: excuse me
   new: new
   cookie: cookie
+  welcome: welcome (to a guest in a shop)
+  a-drink: drink
+  food: food
+  choose: to choose
+  give-me-please: please give me
+  coffee-with-milk: coffee with milk
+  in-the-shop: in the shop
+  yen: yen
+  hundred: hundred
+  black-tea: black tea
+  do: to do
+  curry-bread: fried roll with curry in it
+  tasty: tasty
+  not-needed: not needed
+  object-word: object word (after the thing that somebody wants or uses)
+  choice-word: choice word (after the thing that somebody chooses)
 messages:
   hello-what-to-drink: "Hello. What would you like to drink?"
   what-to-eat: "What would you like to eat?"
@@ -100,12 +116,27 @@ messages:
   your-iced-coffee-and-two-cookies: Here is your iced coffee and two cookies.
   two-cookies: "Two cookies?"
   one-cookie-each: "A cookie for you, and a cookie for me!"
+  price-500-yen: Five hundred yen.
+  menu-question: "Excuse me, do you have a menu?"
+  sugar-question: "Do you have sugar?"
+  sandwich-please: "A sandwich, please."
+  hot-or-iced: "Hot or iced?"
+  black-tea-and-water-please: "A black tea and a water, please."
+  two-hot-coffees-and-sandwich: "Two hot coffees and a sandwich, please."
+  sandwich-question: "Excuse me, do you have sandwiches?"
+  curry-bread-only: "I am sorry, we do not. We have curry bread."
+  curry-bread-please: "A curry bread, please."
+  and-to-drink: "And to drink?"
+  water-please: "Some water, please."
+  tasty-how-much: "This is very good. How much is it?"
+  no-money-from-ken: I do not need any money. It is from Ken.
 situations:
   coffee-from-older-seller: You are 29. The seller is a man of 40. Order an iced coffee with milk.
   roll-from-younger-seller: You are a woman of 29. The seller is a girl of 16. Order a filled roll.
   ask-the-price: Ask how much it is.
   order-iced-milk-coffee: Order an iced coffee with milk. Be polite.
   order-two-coffees: You are with a friend. Order two coffees. Be polite.
+  order-two-hot-coffees-and-sandwich: You are with a friend. Order two hot coffees and one sandwich.
 task:
   card: "You are with a friend. Order one drink for each of you and one thing to eat. Ask the price, pay and say thank you."
   goals:

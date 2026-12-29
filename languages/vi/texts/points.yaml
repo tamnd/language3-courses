@@ -108,3 +108,6 @@ notes:
   question-order: "Trong câu hỏi, động từ đứng trước người hoặc đồ vật."
   one-verb-too-many: Câu này thừa một động từ. Bạn chỉ giữ một từ.
   price-not-number: "Câu này hỏi số lượng đồ vật. Khi hỏi giá, bạn dùng từ để hỏi khác."
+  please-give-me-at-end: Từ có nghĩa là “cho tôi xin” đứng ở cuối câu.
+  number-after-thing: "Bạn nói món đồ trước, rồi nói số lượng sau."
+  for-friends: "Câu này đúng khi nói với bạn bè. Trong quán, bạn dùng dạng lịch sự."
