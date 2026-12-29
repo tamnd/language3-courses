@@ -96,7 +96,7 @@ sentences:
   - id: zh-a1-u03-s06
     who: tom
     text: 在这里吃。多少钱？
-    says: eat-here-how-much
+    says: here-how-much
     words: [在这里, 吃, 多少, 钱]
     readings:
       pinyin: [zài zhèlǐ, chī, duōshao, qián]
