@@ -118,6 +118,8 @@ notes:
   for-friends: "This is correct between friends. In a shop, use the polite form."
   describing-word-ending: The ending of the describing word must agree with the thing.
   how-much-needs-price-ending: "For a price, the word for `how much` needs another ending."
+  counting-word-missing: A counting word must stand between the number and the thing.
+  other-word-for-two: "Before a counting word, use the other word for `two`."
 terms:
   thing: thing
   person: person
@@ -133,3 +135,4 @@ terms:
   last-syllable-but-one: the last syllable but one
   long-syllable-before-last: long syllable before the last
   short-syllable-before-last: short syllable before the last
+  counting-word: counting word

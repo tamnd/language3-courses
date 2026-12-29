@@ -1,0 +1,36 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  zh.p.yao-request:
+    title: Gọi món với `我要`
+    text: "Bạn nói `我要`, rồi nói món đồ. `要` có nghĩa là “muốn”. Trong quán, nói như vậy là bình thường, không cứng như “tôi muốn” trong tiếng Việt. `请给我` có nghĩa là “làm ơn cho tôi” và lịch sự hơn một chút."
+  zh.p.number-measure:
+    title: Đếm cốc và bát
+    text: "Bạn đặt từ chỉ loại giữa số và đồ vật, giống như “một bát mì”. `杯` dùng cho cốc, `碗` dùng cho bát. Trước từ chỉ loại, “hai” là `两`. Trong số lớn hơn, “hai” là `二`, như `二十五`."
+    watch_out: "Tiếng Việt có thể nói “một trà đá”. Tiếng Trung phải có từ chỉ loại: `一杯冰茶`."
+  zh.p.question-word:
+    title: Hỏi “gì” và “bao nhiêu tiền”
+    text: "`什么` đứng ở chỗ của câu trả lời, giống như “gì”: `你喝什么？` Để hỏi giá, bạn nói `多少钱？`, đúng thứ tự như “bao nhiêu tiền?”"
+  zh.p.haishi-or:
+    title: Hỏi “cái này hay cái kia”
+    text: "Bạn đặt `还是` giữa hai thứ, giống như “hay”. Bạn chỉ dùng từ này trong câu hỏi."
+mistakes:
+  zh-a1-u03-q01:
+    - {answer: "[我要 | 请给我 | 给我] 一碗面牛肉", text: "Tiếng Việt nói “mì” trước “bò”. Tiếng Trung nói `牛肉` trước `面`."}
+  zh-a1-u03-q02:
+    - {answer: "[我要 | 我们要 | 请给我 | 给我] 两杯茶冰", text: "Tiếng Việt nói “trà” trước “đá”. Tiếng Trung nói `冰` trước `茶`."}
+contrast:
+  - id: order
+    learner_says: 我要一杯茶冰。
+    because: Tiếng Việt đặt “đá” sau “trà”. Tiếng Trung đặt `冰` trước `茶`.
+    say: 我要一杯冰茶。
+  - id: noodles
+    learner_says: 我要一碗面牛肉。
+    because: Tiếng Việt nói “mì” trước “bò”. Tiếng Trung nói `牛肉` trước `面`.
+    say: 我要一碗牛肉面。
+  - id: counting-word
+    learner_says: 我要一冰茶。
+    because: Tiếng Việt có thể nói “một trà đá” mà không cần từ “cốc”.
+    say: 我要一杯冰茶。
+culture: "Ở nhiều quán, khách trả tiền bằng điện thoại và quét mã trên bàn hoặc trên tường. `老板` có nghĩa là “ông chủ, bà chủ”, và khách hay gọi chủ quán như vậy. Nam Ninh nổi tiếng với các món bún, phở làm từ gạo. Giá có thể thay đổi, nên giá trong bài chỉ là ví dụ."

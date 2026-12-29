@@ -141,6 +141,8 @@ notes:
   for-friends: "The sentence is right between friends, and it is too short for a shop."
   describing-word-ending: The describing word has an ending that does not agree with the thing.
   how-much-needs-price-ending: The word for `how much` has the ending for an amount and not the ending for a price.
+  counting-word-missing: A counting word must stand between the number and the thing.
+  other-word-for-two: "Before a counting word, use the other word for `two`."
 # Names for the places in a pattern and in a contrast of sounds, as `[thing]`.
 terms:
   thing: A thing that a person wants or talks about.
@@ -157,3 +159,4 @@ terms:
   last-syllable-but-one: The syllable before the last one.
   long-syllable-before-last: The syllable before the last one is long.
   short-syllable-before-last: The syllable before the last one is short.
+  counting-word: The word that stands between a number and a thing.

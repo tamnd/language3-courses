@@ -97,6 +97,13 @@ ideas:
   honey: 蜂蜜
   as-coin: 钱币（古罗马的 `as`）
   hey: 喂（叫人的时候）
+  two-of: 二（在量词前面）
+  cup-count: 杯（量词）
+  bowl-count: 碗（量词）
+  beef: 牛肉
+  yuan: 元
+  shop-owner: 老板
+  pay-the-bill: 买单
 messages:
   hello-what-to-drink: 你好。你喝什么？
   what-to-eat: 你吃什么？
@@ -170,6 +177,18 @@ messages:
   livia-is-drinking-the-wine: 水？葡萄酒是利维娅在喝！
   hot-wine-with-honey-question: 你要加蜂蜜的热葡萄酒吗？
   yes-please-how-much: 要。多少钱？
+  beef-noodles-please: 请给我一碗牛肉面。
+  two-iced-teas-please: 请给我两杯冰茶。
+  two-noodles-and-hot-tea-please: 请给我两碗面和一杯热茶。
+  eat-here-how-much: 在这里吃。多少钱？
+  price-25-yuan: 二十五块。
+  one-bowl-or-two: 一碗还是两碗？
+  one-bowl-and-water-please: 一碗。再请给我一杯水。
+  here-are-two-noodles-and-water: 两碗面，一杯水，给你。
+  sorry-one-bowl-not-two: 对不起，我要一碗，不是两碗。
+  one-for-you-one-for-me: 一碗给你，一碗给我！
+  good-tea-or-water: 好！你喝茶还是喝水？
+  iced-tea-and-i-pay: 我要冰茶。我买单！
 situations:
   coffee-from-older-seller: 你二十九岁，老板是四十岁的男人。点一杯冰牛奶咖啡。
   roll-from-younger-seller: 你是二十九岁的女人，卖东西的女孩十六岁。买一个夹东西的面包。
@@ -181,6 +200,8 @@ situations:
   order-two-hot-coffees-and-sandwich: 你和一个朋友在一起。点两杯热咖啡和一个三明治。
   order-cold-water: 点冷水。
   order-bread-with-cheese: 点面包加奶酪。
+  order-beef-noodles: 点一碗牛肉面。
+  order-two-iced-teas: 你和一个朋友在一起。点两杯冰茶。
 task:
   card: 你和一个朋友在一起。给每个人点一杯喝的，再点一样吃的。问多少钱，付钱，然后说谢谢。
   goals:
