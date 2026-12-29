@@ -1,0 +1,1 @@
+- Changed: The checks use `lhb` 0.1.0.
