@@ -28,9 +28,11 @@ grammar:
   politeness.please-words: "Polite words, as `please`, show respect. The verb can also have a soft form."
   counting-things.counting-word: A counting word stands with the number. Each kind of thing has its own counting word.
   counting-things.plural-ending: The number stands before the thing. The word for the thing changes when there is more than one.
+  counting-things.number-after: The number stands after the thing. The word for the thing changes when there is more than one.
   who-does-what.order: "The order of the words shows it. The person stands before the verb, and the thing stands after it."
   who-does-what.ending: The ending of the word shows it. So the order of the words can change.
   who-does-what.particle: A small word after each part shows it. The verb stands at the end.
+  who-does-what.first-sound: The order of the words shows it. The thing that gets the action often has a new first sound.
   with-and-without.word-before: The word for `with` or `without` stands before the thing.
   with-and-without.word-after: The word for `with` or `without` stands after the thing.
   describing-words.after: The describing word stands after the thing.
@@ -40,6 +42,7 @@ grammar:
   yes-no-question.word-at-start: A small word at the start makes the question. The rest does not change.
   yes-no-question.ending: An ending on the first word makes the question.
   yes-no-question.verb-first: A helping verb goes to the start of the question.
+  yes-no-question.voice-only: Only the voice makes the question. The words and their order do not change.
   articles.a-and-the: "There is a word for one thing that is new, and another word for a thing that both people know."
   articles.the-only: There is a word for a thing that both people know. A new thing has no such word.
   articles.none: There are no such words. The situation shows which thing you mean.
@@ -120,6 +123,7 @@ notes:
   how-much-needs-price-ending: "For a price, the word for `how much` needs another ending."
   counting-word-missing: A counting word must stand between the number and the thing.
   other-word-for-two: "Before a counting word, use the other word for `two`."
+  first-sound-missing: A word in this place needs its other form with a new first sound.
 terms:
   thing: thing
   person: person

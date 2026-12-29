@@ -30,12 +30,14 @@ grammar:
     values:
       counting-word: A counting word stands with the number. Each kind of thing has its own counting word.
       plural-ending: The number stands before the thing. The word for the thing changes when there is more than one.
+      number-after: The number stands after the thing. The word for the thing changes when there is more than one.
   who-does-what:
     about: How you know who does something and who or what gets it.
     values:
       order: "The order of the words shows it. The person stands before the verb, and the thing stands after it."
       ending: The ending of the word shows it. So the order of the words can change.
       particle: A small word after each part shows it. The verb stands at the end.
+      first-sound: The order of the words shows it. The thing that gets the action often has a new first sound.
   with-and-without:
     about: Where the word for `with` or `without` stands.
     values:
@@ -54,6 +56,7 @@ grammar:
       word-at-start: A small word at the start makes the question. The rest does not change.
       ending: An ending on the first word makes the question.
       verb-first: A helping verb goes to the start of the question.
+      voice-only: Only the voice makes the question. The words and their order do not change.
   articles:
     about: The words for `a` and `the`.
     values:
@@ -143,6 +146,7 @@ notes:
   how-much-needs-price-ending: The word for `how much` has the ending for an amount and not the ending for a price.
   counting-word-missing: A counting word must stand between the number and the thing.
   other-word-for-two: "Before a counting word, use the other word for `two`."
+  first-sound-missing: The word keeps its first sound in a place where the first sound changes.
 # Names for the places in a pattern and in a contrast of sounds, as `[thing]`.
 terms:
   thing: A thing that a person wants or talks about.

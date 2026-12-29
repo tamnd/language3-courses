@@ -118,7 +118,7 @@ When you need a new idea or a new message, add it to the topic. Then run `lhb ne
 
 Run `lhb status ko` at the end. It shows how many messages the unit shares with other languages. Half or more is good. A lower number is right when your language really says other things, so never make a sentence worse for this number.
 
-[Shared messages](shared-messages.md) shows the numbers of the first topic and says why four languages share less than half.
+[Shared messages](shared-messages.md) shows the numbers of the first topic and says why five languages share less than half.
 
 ## Before you open a pull request
 

@@ -1,0 +1,4 @@
+- Added: Sindarin, with a sample unit about food and drink for people who speak English, Vietnamese or Chinese. The course says that it is Neo-Sindarin and that it is not official.
+- Added: The languages can have three more values for points of grammar: a number after the thing, a new first sound for the thing that gets the action, and a question with the voice only.
+- Changed: Our own Sindarin text has the licence CC BY-SA 4.0. The other course data has no licence yet, as before.
+- Changed: The checks use `lhb` 0.1.1. It checks the licence of a language and needs the file `LICENSE` in the folder.

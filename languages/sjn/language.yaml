@@ -1,0 +1,44 @@
+schema: 1
+code: sjn
+# Tolkien used the name `Sindarin`. He did not write down a name that this language has for itself, so both names here are the same.
+name: {own: Sindarin, en: Sindarin}
+iso639_3: sjn
+script: Latn
+direction: ltr
+spaces: words
+# Our own text of this language has its own licence. See the file LICENSE in this folder.
+licence: CC-BY-SA-4.0
+# We write Latin letters only. `k` and `z` are not in this spelling, because `c` has always the sound of `k`.
+letters: {chars: aáâbcdeéêfghiíîlmnoóôprstuúûvwyýŷ}
+marks:
+  mark: [U+0301, U+0302]
+# The marks show long vowels. Many people cannot type them, so an answer with no marks is right.
+same:
+  letters: {á: a, â: a, é: e, ê: e, í: i, î: i, ó: o, ô: o, ú: u, û: u, ý: y, ŷ: y}
+fold: NFC
+case: ignore
+# A verb form often differs from another form by one letter, as `annon` and `annin`. So a short word has no typo.
+typo_from: 6
+# Nobody has Sindarin as a first language, so a person who has studied its sources reads the units.
+read_by: expert
+evidence_needed: true
+varieties: {neo-sindarin: Sindarin as people of today write it}
+common: [nin, annin, ammen, allen, egor, man, sí]
+# The value of each point in core/points.yaml. A program compares two languages with them.
+grammar:
+  asking-for-things: give-me
+  what-question: first
+  choice-question: same-or
+  politeness: please-words
+  counting-things: number-after
+  who-does-what: first-sound
+  with-and-without: word-before
+  describing-words: after
+  yes-no-question: voice-only
+  articles: the-only
+  verb-forms: person-and-time
+  word-for-you: polite-word
+# The sounds from core/points.yaml that people already know when they speak this language.
+has_sounds: [long-vowels, l-and-r, tapped-r, th, rough-h, round-i, v-and-w, s-at-end, k-at-end, m-at-end, n-at-end,
+  n-and-ng, voice-at-end, groups-at-end, stress-of-word]
+state: draft

@@ -1,0 +1,78 @@
+# The draft of a first level. No official level exists for this language: no exam, no school and no list of words says what a beginner must know. The ids start with `a1`, because the format needs a level, and this is not a claim about the levels of the Council of Europe. No expert has read the plan yet. The people, their names and their house are our own work. The names are not Sindarin words.
+schema: 1
+state: draft
+people:
+  savel: {name: Savel, age: 52, voice: f, about: She has a small house near a road and gives food to people who travel.}
+  toren: {name: Toren, age: 24, voice: m, about: He travels on foot and pays with songs when he has no silver.}
+  neda: {name: Neda, age: 19, voice: f, about: She lives in the house with Savel and brings the food.}
+units:
+  - id: a1-u01
+    can_do: greet a friend
+    patterns: ["Suilad", "Suilad, mellon"]
+    sound: sjn.s.d-t
+  - id: a1-u02
+    can_do: say who I am and how I am
+    patterns: ["no word for `is`", "[person] + [thing]"]
+    sound: sjn.s.long-i
+  - id: a1-u03
+    can_do: order food and drink
+    topic: order-food
+    patterns: ["Anno [thing] annin", "bast, vast", "[A] egor [B]?", "Man annon?"]
+    sound: sjn.s.c-ch
+  - id: a1-u04
+    can_do: talk about a thing that we both know
+    patterns: ["i + [thing] with a new first sound"]
+    sound: sjn.s.b-v
+  - id: a1-u05
+    can_do: say who is in my family
+    patterns: ["two names, one after the other, for \"of\""]
+    sound: sjn.s.dh-th
+  - id: a1-u06
+    can_do: meet a traveller and offer food
+    review: true
+  - id: a1-u07
+    can_do: talk about more than one thing
+    patterns: ["a new vowel for more than one"]
+    sound: sjn.s.y-i
+  - id: a1-u08
+    can_do: say what a thing looks like
+    patterns: ["[thing] + describing word"]
+    sound: sjn.s.l-r
+  - id: a1-u09
+    can_do: say what I do
+    patterns: ["-n, -g, -l"]
+  - id: a1-u10
+    can_do: say where something is
+    patterns: ["place words + [thing]"]
+  - id: a1-u11
+    can_do: say where I go
+    patterns: ["na + [place]"]
+    sound: sjn.s.c-g
+  - id: a1-u12
+    can_do: walk with a friend and talk about the way
+    review: true
+  - id: a1-u13
+    can_do: ask questions
+    patterns: ["man ...?", "a question with the voice only"]
+  - id: a1-u14
+    can_do: say no
+    patterns: ["ú-", "law", "baw"]
+  - id: a1-u15
+    can_do: ask somebody to do something
+    patterns: ["-o"]
+    sound: sjn.s.stress
+  - id: a1-u16
+    can_do: say whose thing it is
+    patterns: ["[thing] + nín"]
+  - id: a1-u17
+    can_do: count things and name the day
+    patterns: ["[thing] + [number]"]
+  - id: a1-u18
+    can_do: say what I did
+    patterns: ["-nt, -nnen"]
+  - id: a1-u19
+    can_do: read a short text
+    patterns: ["words that join two sentences"]
+  - id: a1-u20
+    can_do: tell a small story
+    review: true

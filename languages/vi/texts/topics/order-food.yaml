@@ -104,6 +104,8 @@ ideas:
   yuan: tệ
   shop-owner: chủ quán
   pay-the-bill: thanh toán
+  silver: bạc
+  warm: ấm
 messages:
   hello-what-to-drink: "Xin chào. Bạn uống gì?"
   what-to-eat: "Bạn ăn gì?"
@@ -188,6 +190,23 @@ messages:
   one-for-you-one-for-me: "Một bát cho bạn, một bát cho tôi!"
   good-tea-or-water: "Tốt quá! Bạn uống trà hay nước?"
   iced-tea-and-i-pay: Tôi uống trà đá. Và tôi trả tiền!
+  hello-what-can-i-give-you: "Xin chào. Bạn dùng gì?"
+  bread-with-cheese-or-honey: "Bánh mì với phô mai hay bánh mì với mật ong?"
+  bread-with-honey-please: Cho tôi bánh mì với mật ong.
+  here-are-water-bread-and-honey: Nước và bánh mì với mật ong đây.
+  silver-please: Cho tôi xin một ít bạc.
+  wine-or-water: "Rượu vang hay nước?"
+  wine-and-water-please: Cho tôi rượu vang và nước.
+  wine-without-water-please: Cho tôi rượu vang không pha nước.
+  water-for-us-please: Cho chúng tôi nước.
+  cold-or-warm-water: "Nước lạnh hay nước ấm?"
+  hello-i-have-no-silver: Xin chào. Tôi không có bạc.
+  hello-friend-what-can-i-give-you: "Chào bạn của tôi. Bạn dùng gì?"
+  here-are-cold-water-and-bread: Nước lạnh và bánh mì đây.
+  thanks-how-much: "Cảm ơn bạn! Bao nhiêu tiền?"
+  no-sing-for-us: "Không, không! Bạn hãy hát cho chúng tôi nghe."
+  good-i-sing-for-you: "Hay quá! Tôi hát cho bạn nghe."
+  good-here-is-wine-for-you: "Hay quá! Rượu vang cho bạn đây."
 situations:
   coffee-from-older-seller: Bạn 29 tuổi. Người bán là một người đàn ông 40 tuổi. Bạn gọi một cà phê sữa đá.
   roll-from-younger-seller: Bạn là một phụ nữ 29 tuổi. Người bán là một cô gái 16 tuổi. Bạn gọi một ổ bánh mì.

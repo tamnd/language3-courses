@@ -13,18 +13,20 @@ These are the numbers for the topic `order-food`:
 | Vietnamese | 17 | 21 |
 | English | 12 | 21 |
 | Chinese | 10 | 21 |
+| Latin | 10 | 22 |
 | Esperanto | 9 | 22 |
-| Japanese | 8 | 22 |
-| Latin | 7 | 22 |
+| Japanese | 9 | 22 |
+| Sindarin | 7 | 24 |
 
-Four languages have less than half. We compared all messages of the topic and looked for two messages with the same use. We found one pair, and now it is one message. The other messages of only one language have a different use, so they stay.
+Five languages have less than half. We compared all messages of the topic and looked for two messages with the same use. We found one pair, and now it is one message. The other messages of only one language have a different use, so they stay.
 
-## Why four languages share less
+## Why five languages share less
 
 - **Chinese:** The scene is in a noodle shop, so the learner orders bowls of noodles. The unit teaches how to count bowls and glasses, and the story is about one bowl or two bowls. The price is in yuan.
 - **Esperanto:** The unit teaches the words for "with" and "without", so the learner orders coffee with milk and tea without sugar. The story is about two cups that change places. The price is in zloty.
 - **Japanese:** The unit teaches how to ask if a shop has a thing, so it has questions about a menu, sugar and sandwiches. The story is about a customer who asks for a sandwich and then buys curry bread. The price is in yen.
 - **Latin:** The scene is in a tavern near the harbour of Ostia, about the year 120. The tavern has no coffee and no tea. People drink wine and water, and they pay with Roman coins.
+- **Sindarin:** The scene is in a small house near a road, in a world with no coffee and no coins of today. The learner orders wine, water, bread, cheese and honey, and pays with silver. The story is about a guest who has no silver and sings a song.
 
 These sentences are what people say in that place. We do not change them to get a higher number.
 

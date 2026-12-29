@@ -2,6 +2,8 @@ The licence of language3-courses
 
 1. The folders schema/ and scripts/ and the files in .github/ are under the MIT licence. See LICENSE-CODE.
 
-2. The course data is everything in the folders languages/, pairs/, shared/ and bridge/. The licence of the course data is not chosen yet. Until it is chosen, all rights in the course data are reserved. You can read the data and report errors.
+2. The course data is everything in the folders languages/, pairs/, shared/ and bridge/. One language is an exception, see 3. For all other languages, the licence of the course data is not chosen yet. Until it is chosen, all rights in this course data are reserved. You can read the data and report errors.
 
 The plan is the Creative Commons Attribution 4.0 International licence (CC BY 4.0). This choice cannot be taken back, so the owner makes it in an issue of this repository before the first release of a course.
+
+3. The exception is Sindarin. Our own text in the folders languages/sjn/, pairs/sjn-from-en/, pairs/sjn-from-vi/ and pairs/sjn-from-zh/ is under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0). See languages/sjn/LICENSE. This licence covers our own work only, and not the words that come from the works of J.R.R. Tolkien. The plan for CC BY 4.0 above does not change it. The texts for Sindarin in the folders of other languages, as languages/en/texts/, belong to 2.

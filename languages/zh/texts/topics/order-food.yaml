@@ -104,6 +104,8 @@ ideas:
   yuan: 元
   shop-owner: 老板
   pay-the-bill: 买单
+  silver: 银子
+  warm: 温
 messages:
   hello-what-to-drink: 你好。你喝什么？
   what-to-eat: 你吃什么？
@@ -188,6 +190,23 @@ messages:
   one-for-you-one-for-me: 一碗给你，一碗给我！
   good-tea-or-water: 好！你喝茶还是喝水？
   iced-tea-and-i-pay: 我要冰茶。我买单！
+  hello-what-can-i-give-you: 你好。你要点什么？
+  bread-with-cheese-or-honey: 面包加奶酪，还是面包加蜂蜜？
+  bread-with-honey-please: 请给我面包和蜂蜜。
+  here-are-water-bread-and-honey: 这是水，还有面包和蜂蜜。
+  silver-please: 请给我一点银子。
+  wine-or-water: 葡萄酒还是水？
+  wine-and-water-please: 请给我葡萄酒和水。
+  wine-without-water-please: 请给我不加水的葡萄酒。
+  water-for-us-please: 请给我们水。
+  cold-or-warm-water: 冷水还是温水？
+  hello-i-have-no-silver: 你好。我没有银子。
+  hello-friend-what-can-i-give-you: 朋友，你好。你要点什么？
+  here-are-cold-water-and-bread: 这是冷水和面包。
+  thanks-how-much: 谢谢你！多少钱？
+  no-sing-for-us: 不用，不用！给我们唱首歌吧。
+  good-i-sing-for-you: 太好了！我唱给你听。
+  good-here-is-wine-for-you: 太好了！这是给你的葡萄酒。
 situations:
   coffee-from-older-seller: 你二十九岁，老板是四十岁的男人。点一杯冰牛奶咖啡。
   roll-from-younger-seller: 你是二十九岁的女人，卖东西的女孩十六岁。买一个夹东西的面包。

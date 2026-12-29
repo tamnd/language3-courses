@@ -104,6 +104,8 @@ ideas:
   yuan: yuan
   shop-owner: owner of the shop
   pay-the-bill: to pay the bill
+  silver: silver
+  warm: warm
 messages:
   hello-what-to-drink: "Hello. What would you like to drink?"
   what-to-eat: "What would you like to eat?"
@@ -188,6 +190,23 @@ messages:
   one-for-you-one-for-me: One bowl for you and one bowl for me!
   good-tea-or-water: "Good! Would you like tea or water?"
   iced-tea-and-i-pay: I would like iced tea. And I will pay!
+  hello-what-can-i-give-you: "Hello. What can I give you?"
+  bread-with-cheese-or-honey: "Bread with cheese or bread with honey?"
+  bread-with-honey-please: "Bread with honey, please."
+  here-are-water-bread-and-honey: "Here is the water, and bread with honey."
+  silver-please: "Some silver, please."
+  wine-or-water: "Wine or water?"
+  wine-and-water-please: "Wine and water, please."
+  wine-without-water-please: "Wine without water, please."
+  water-for-us-please: "Some water for us, please."
+  cold-or-warm-water: "Cold water or warm water?"
+  hello-i-have-no-silver: Hello. I have no silver.
+  hello-friend-what-can-i-give-you: "Hello, my friend. What can I give you?"
+  here-are-cold-water-and-bread: Here is cold water and bread.
+  thanks-how-much: "Thank you! How much is it?"
+  no-sing-for-us: "No, no! Sing for us."
+  good-i-sing-for-you: "Good! I will sing for you."
+  good-here-is-wine-for-you: "Good! Here is wine for you."
 situations:
   coffee-from-older-seller: You are 29. The seller is a man of 40. Order an iced coffee with milk.
   roll-from-younger-seller: You are a woman of 29. The seller is a girl of 16. Order a filled roll.

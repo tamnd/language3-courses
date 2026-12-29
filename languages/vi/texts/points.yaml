@@ -28,9 +28,11 @@ grammar:
   politeness.please-words: Những từ lịch sự như “xin” hoặc “làm ơn” tỏ ý kính trọng. Động từ cũng có thể có dạng mềm hơn.
   counting-things.counting-word: Một từ chỉ loại đi cùng với số. Mỗi loại đồ vật có từ riêng.
   counting-things.plural-ending: Số đứng trước đồ vật. Từ chỉ đồ vật đổi dạng khi có nhiều hơn một.
+  counting-things.number-after: Số đứng sau đồ vật. Từ chỉ đồ vật đổi dạng khi có nhiều hơn một.
   who-does-what.order: "Thứ tự các từ cho biết điều đó. Người đứng trước động từ, đồ vật đứng sau."
   who-does-what.ending: Đuôi của từ cho biết điều đó. Vì vậy thứ tự các từ có thể thay đổi.
   who-does-what.particle: Một từ nhỏ đứng sau mỗi phần cho biết điều đó. Động từ đứng ở cuối.
+  who-does-what.first-sound: Thứ tự các từ cho biết điều đó. Từ chỉ đồ vật nhận hành động thường đổi âm đầu.
   with-and-without.word-before: Từ có nghĩa là “với” hoặc “không” đứng trước món đồ.
   with-and-without.word-after: Từ có nghĩa là “với” hoặc “không” đứng sau món đồ.
   describing-words.after: Từ miêu tả đứng sau đồ vật.
@@ -40,6 +42,7 @@ grammar:
   yes-no-question.word-at-start: Một từ nhỏ ở đầu câu làm thành câu hỏi. Phần còn lại không đổi.
   yes-no-question.ending: Một đuôi gắn vào từ đầu tiên làm thành câu hỏi.
   yes-no-question.verb-first: Một trợ động từ lên đứng ở đầu câu hỏi.
+  yes-no-question.voice-only: Chỉ có giọng nói làm thành câu hỏi. Các từ và thứ tự của chúng không đổi.
   articles.a-and-the: "Có một từ cho thứ mới nói lần đầu, và một từ khác cho thứ mà cả hai người đều biết."
   articles.the-only: Có một từ cho thứ mà cả hai người đều biết. Thứ mới nói lần đầu thì không cần từ nào.
   articles.none: Không có những từ như vậy. Tình huống cho biết bạn nói đến thứ nào.
@@ -120,6 +123,7 @@ notes:
   how-much-needs-price-ending: "Khi hỏi giá, từ có nghĩa là “bao nhiêu” cần một đuôi khác."
   counting-word-missing: Giữa số và đồ vật phải có một từ chỉ loại.
   other-word-for-two: "Trước từ chỉ loại, bạn dùng một từ khác có nghĩa là “hai”."
+  first-sound-missing: Ở chỗ này từ phải đổi âm đầu.
 terms:
   thing: đồ vật
   person: người
