@@ -36,6 +36,11 @@ grammar:
       order: "The order of the words shows it. The person stands before the verb, and the thing stands after it."
       ending: The ending of the word shows it. So the order of the words can change.
       particle: A small word after each part shows it. The verb stands at the end.
+  with-and-without:
+    about: Where the word for `with` or `without` stands.
+    values:
+      word-before: The word for `with` or `without` stands before the thing.
+      word-after: The word for `with` or `without` stands after the thing.
   describing-words:
     about: Where a describing word stands.
     values:
@@ -117,3 +122,12 @@ notes:
   you-give: The sentence says that the learner gives the thing.
   describing-word-order: The describing word is in the wrong place.
   no-word-for-is: The question has no word for `is`.
+  add-please: "The answer is right, and a word for `please` makes it polite."
+  sounds-hard: "People understand the sentence, and it does not sound polite."
+  says-you-like-it: The sentence says that the learner likes the thing. It does not order it.
+  small-word-before-one-thing: "The small word for one thing is missing, as `a` in English."
+  small-word-before-vowel: "The small word has another form before a vowel, as `an` in English."
+  more-than-one-needs-ending: The ending for more than one is missing.
+  question-order: The words of the question stand in the order of a normal sentence.
+  one-verb-too-many: "The sentence has two verbs, and one is enough, as in `how much is it cost`."
+  price-not-number: The question asks for the number of things and not for the price.

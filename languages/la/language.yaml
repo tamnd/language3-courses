@@ -30,6 +30,7 @@ grammar:
   politeness: please-words
   counting-things: plural-ending
   who-does-what: ending
+  with-and-without: word-before
   describing-words: both
   yes-no-question: ending
   articles: none

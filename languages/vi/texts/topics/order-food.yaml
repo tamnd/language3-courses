@@ -59,6 +59,16 @@ ideas:
   cold: lạnh
   also: cũng
   for: cho
+  polite-wish: từ lịch sự (khi nói điều mình muốn)
+  like: thích
+  before-verb: từ nhỏ (đứng trước động từ)
+  iced: có đá
+  egg: trứng
+  sandwich: bánh mì kẹp
+  dollar: đô la
+  excuse-me: xin lỗi (để gọi ai đó)
+  new: mới
+  cookie: bánh quy
 messages:
   hello-what-to-drink: "Xin chào. Bạn uống gì?"
   what-to-eat: "Bạn ăn gì?"
@@ -81,10 +91,21 @@ messages:
   how-much-is-it: "Bao nhiêu tiền?"
   i-take-no-money: Tôi không lấy tiền.
   oh-thank-you: "Ôi, cảm ơn bạn!"
+  egg-sandwich-please: Cho tôi một bánh mì kẹp trứng.
+  price-10-dollars: Mười đô la.
+  two-coffees-please: "Bạn ơi, cho tôi hai cà phê."
+  this-is-hot-iced-coffee-please: "Bạn ơi, cà phê này nóng. Cho tôi một cà phê đá."
+  sorry-i-am-new-here: Tôi xin lỗi! Tôi là người mới ở đây.
+  i-am-new-here-too: Tôi cũng là người mới ở đây!
+  your-iced-coffee-and-two-cookies: Cà phê đá của bạn và hai cái bánh quy đây.
+  two-cookies: "Hai cái bánh quy à?"
+  one-cookie-each: Một cái cho bạn và một cái cho tôi!
 situations:
   coffee-from-older-seller: Bạn 29 tuổi. Người bán là một người đàn ông 40 tuổi. Bạn gọi một cà phê sữa đá.
   roll-from-younger-seller: Bạn là một phụ nữ 29 tuổi. Người bán là một cô gái 16 tuổi. Bạn gọi một ổ bánh mì.
   ask-the-price: Bạn hỏi giá.
+  order-iced-milk-coffee: Bạn gọi một cà phê sữa đá. Bạn nói lịch sự.
+  order-two-coffees: Bạn đi cùng một người bạn. Bạn gọi hai cà phê. Bạn nói lịch sự.
 task:
   card: "Bạn đi cùng một người bạn. Bạn gọi cho mỗi người một đồ uống và gọi một món ăn. Bạn hỏi giá, trả tiền và cảm ơn."
   goals:

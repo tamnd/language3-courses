@@ -26,6 +26,7 @@ grammar:
   politeness: verb-form
   counting-things: counting-word
   who-does-what: particle
+  with-and-without: word-after
   describing-words: before
   yes-no-question: word-at-end
   articles: none

@@ -26,6 +26,7 @@ grammar:
   politeness: please-words
   counting-things: plural-ending
   who-does-what: order
+  with-and-without: word-before
   describing-words: before
   yes-no-question: verb-first
   articles: a-and-the

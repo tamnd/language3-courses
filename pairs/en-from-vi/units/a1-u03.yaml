@@ -1,0 +1,33 @@
+schema: 1
+unit: a1-u03
+state: checked
+sentences:
+  en-a1-u03-s03: {meaning: "Bạn dùng ở đây hay mang về?", gloss: [dùng, ở đây, hay, mang về]}
+  en-a1-u03-s04: {meaning: "Tôi dùng ở đây. Bao nhiêu tiền?", gloss: [dùng, ở đây, làm ơn, bao nhiêu, là, nó]}
+patterns:
+  en.p.would-like:
+    title: Gọi một món
+    text: "Bạn nói `I would like`, rồi nói món đồ. Trước một món đồ, bạn dùng `a`, hoặc `an` nếu từ sau bắt đầu bằng nguyên âm: `a hot tea`, `an iced tea`. Khi nói, người ta hay rút ngắn thành `I'd like`."
+    watch_out: "`I like coffee` có nghĩa là bạn thích cà phê. Câu này không phải là câu gọi món."
+  en.p.can-i-have:
+    title: Hỏi xin một món
+    text: "`Can` đứng ở đầu câu hỏi, trước `I`. Cuối câu bạn thêm `please`. Tiếng Anh không có từ như “ạ”, nên `please` giúp câu nói lịch sự."
+  en.p.count-ending:
+    title: Đếm hai món trở lên
+    text: "Tiếng Việt nói “hai cà phê” và từ không đổi. Tiếng Anh thêm `-s` khi có nhiều hơn một: `two coffees`, `ten dollars`. Bạn đọc rõ âm cuối này."
+  en.p.this-or-that:
+    title: Hỏi “cái này hay cái kia”
+    text: "Bạn đặt `or` giữa hai thứ: `Hot tea or iced tea?`. Từ `or` dùng được cho cả “hay” và “hoặc”. `For here or to go?` là câu người bán ở Mỹ hay hỏi. Bạn trả lời `For here, please` hoặc `To go, please`."
+contrast:
+  - id: order
+    learner_says: I would like a coffee milk ice.
+    because: Tiếng Việt nói “cà phê sữa đá”. Tiếng Anh đặt `iced` ở trước và nói `with milk` ở sau.
+    say: I would like an iced coffee with milk.
+  - id: plural
+    learner_says: Can I have two coffee, please?
+    because: Từ trong tiếng Việt không đổi khi có nhiều hơn một, nên người học hay quên `-s`.
+    say: Can I have two coffees, please?
+mistakes:
+  en-a1-u03-q01:
+    - {answer: "[I would like | can I have] (a | an | one) coffee milk (ice | iced) [please]", text: "Thứ tự này là của tiếng Việt. Tiếng Anh nói `iced` trước `coffee`, rồi nói `with milk`."}
+culture: "Ở Mỹ, người bán gọi mọi khách là `you`, dù khách già hay trẻ. Giá trên thực đơn thường chưa có thuế. Khi có người phục vụ tại bàn, khách thường để lại thêm tiền tip, khoảng 15 đến 20 phần trăm. Ở Anh, người ta hỏi `Eat in or take away?`"

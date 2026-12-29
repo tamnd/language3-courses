@@ -7,6 +7,7 @@ titles:
   politeness: Nói lịch sự
   counting-things: Đếm đồ vật
   who-does-what: Biết ai làm gì
+  with-and-without: Nói “có” hoặc “không có” một thứ
   describing-words: Tả một đồ vật
   yes-no-question: Hỏi câu có hoặc không
   articles: Những từ như “a” và “the” trong tiếng Anh
@@ -30,6 +31,8 @@ grammar:
   who-does-what.order: "Thứ tự các từ cho biết điều đó. Người đứng trước động từ, đồ vật đứng sau."
   who-does-what.ending: Đuôi của từ cho biết điều đó. Vì vậy thứ tự các từ có thể thay đổi.
   who-does-what.particle: Một từ nhỏ đứng sau mỗi phần cho biết điều đó. Động từ đứng ở cuối.
+  with-and-without.word-before: Từ có nghĩa là “với” hoặc “không” đứng trước món đồ.
+  with-and-without.word-after: Từ có nghĩa là “với” hoặc “không” đứng sau món đồ.
   describing-words.after: Từ miêu tả đứng sau đồ vật.
   describing-words.before: Từ miêu tả đứng trước đồ vật.
   describing-words.both: Từ miêu tả có thể đứng trước hoặc sau đồ vật. Đuôi của nó đổi theo đồ vật.
@@ -96,3 +99,12 @@ notes:
   you-give: Câu này có nghĩa là bạn đưa món đồ cho người khác.
   describing-word-order: Từ miêu tả phải đứng ở chỗ khác.
   no-word-for-is: Câu hỏi này không có từ có nghĩa là “là”.
+  add-please: Người nghe vẫn hiểu. Bạn thêm từ có nghĩa là “làm ơn” để nói lịch sự.
+  sounds-hard: "Người nghe vẫn hiểu, nhưng câu này nghe hơi cứng. Bạn dùng cách nói nhẹ hơn."
+  says-you-like-it: Câu này nói rằng bạn thích món đó. Nó không phải là câu gọi món.
+  small-word-before-one-thing: Bạn thêm từ có nghĩa là “một” trước một món đồ.
+  small-word-before-vowel: Từ nhỏ này đổi dạng khi đứng trước nguyên âm. Ở đây bạn cần dạng kia.
+  more-than-one-needs-ending: Có nhiều hơn một. Từ chỉ đồ vật cần có đuôi.
+  question-order: "Trong câu hỏi, động từ đứng trước người hoặc đồ vật."
+  one-verb-too-many: Câu này thừa một động từ. Bạn chỉ giữ một từ.
+  price-not-number: "Câu này hỏi số lượng đồ vật. Khi hỏi giá, bạn dùng từ để hỏi khác."
