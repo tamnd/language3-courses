@@ -108,8 +108,8 @@ messages:
   hello-what-to-drink: 你好。你喝什么？
   what-to-eat: 你吃什么？
   iced-milk-coffee-please: 请给我一杯冰牛奶咖啡。
-  here-or-take-away: 你在这里喝还是带走？
-  here-how-much: 我在这里喝。多少钱？
+  here-or-take-away: 在店里用还是带走？
+  here-how-much: 在店里用。多少钱？
   price-25-thousand: 两万五。
   here-you-are: 给你。
   thank-you: 谢谢你。
@@ -180,7 +180,6 @@ messages:
   beef-noodles-please: 请给我一碗牛肉面。
   two-iced-teas-please: 请给我两杯冰茶。
   two-noodles-and-hot-tea-please: 请给我两碗面和一杯热茶。
-  eat-here-how-much: 在这里吃。多少钱？
   price-25-yuan: 二十五块。
   one-bowl-or-two: 一碗还是两碗？
   one-bowl-and-water-please: 一碗。再请给我一杯水。

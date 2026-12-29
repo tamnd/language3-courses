@@ -22,6 +22,7 @@ lhb join vi-from-en
 - [Add a group of learners](docs/add-learners.md)
 - [The format of a course](docs/format.md)
 - [How to write answers](docs/answers.md)
+- [Shared messages](docs/shared-messages.md)
 
 ## The repositories
 
