@@ -1,0 +1,8 @@
+schema: 1
+state: draft
+people:
+  minh: {name: Minh, age: 40, voice: m}
+units:
+  - id: a1-u03
+    can_do: order a drink and pay
+    patterns: ["cho + [person] + [thing]"]

@@ -1,0 +1,15 @@
+# expect: 'tone_rule' was unexpected
+schema: 1
+code: vi
+name: {own: Tiếng Việt, en: Vietnamese}
+iso639_3: vie
+script: Latn
+direction: ltr
+spaces: syllables
+letters: {chars: abc}
+fold: NFC
+case: ignore
+typo_from: 0
+varieties: {south: Ho Chi Minh City}
+tone_rule: vietnamese
+state: draft

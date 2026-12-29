@@ -1,0 +1,5 @@
+# expect: ['cam'] is too short
+schema: 1
+state: draft
+contrasts:
+  - {id: vi.s.a-aa, kind: vowel, items: [a, â], examples: [[cam]]}

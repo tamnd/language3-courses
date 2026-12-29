@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/tamnd/language3-courses/main/schema/plan.json",
+  "title": "plan",
+  "description": "The plan of the levels: what a learner can do after each unit.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "state",
+    "units"
+  ],
+  "properties": {
+    "schema": {
+      "description": "The number of the format. It is 1 in all files.",
+      "const": 1
+    },
+    "state": {
+      "description": "The state of the text. A person moves it past `checked`.",
+      "enum": [
+        "draft",
+        "checked",
+        "read",
+        "heard",
+        "tried"
+      ]
+    },
+    "readers": {
+      "description": "The people who read the file. A state from `read` on needs one or more.",
+      "type": "array",
+      "items": {
+        "description": "Name or role of a person who read the file, with the date, as `Reader A 2027-02-01`.",
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "people": {
+      "description": "The people of the story, by a short id.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "voice"
+          ],
+          "properties": {
+            "name": {
+              "description": "The name in the target language.",
+              "type": "string",
+              "minLength": 1
+            },
+            "age": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "voice": {
+              "description": "The voice for the audio.",
+              "enum": [
+                "f",
+                "m"
+              ]
+            },
+            "about": {
+              "description": "Who the person is.",
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "can_do"
+        ],
+        "properties": {
+          "id": {
+            "description": "The level and the number, as `a1-u03`.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-c][12]-u[0-9]{2}$"
+          },
+          "can_do": {
+            "description": "What a learner can do after the unit, in English, after the words \"I can\".",
+            "type": "string",
+            "minLength": 1
+          },
+          "patterns": {
+            "description": "The patterns of the unit.",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "sound": {
+            "description": "The sound of the unit.",
+            "type": "string",
+            "minLength": 1
+          },
+          "script": {
+            "description": "The new signs of the unit.",
+            "type": "string",
+            "minLength": 1
+          },
+          "review": {
+            "type": "boolean",
+            "description": "True for a unit that only repeats."
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

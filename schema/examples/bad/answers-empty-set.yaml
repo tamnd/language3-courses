@@ -1,0 +1,3 @@
+# expect: [] should be non-empty
+schema: 1
+sets: {I-polite-vi: []}

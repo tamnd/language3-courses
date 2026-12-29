@@ -1,0 +1,23 @@
+schema: 1
+unit: a1-u03
+state: draft
+can_do: I can order a drink and pay.
+words: {vi.w.tra: tea}
+patterns:
+  vi.p.cho-request:
+    title: Ask for a thing
+    text: Say `cho`, then the word for you, then the thing.
+sentences:
+  vi-a1-u03-s01: {meaning: "Tea, please.", gloss: [give, younger person, tea]}
+say_in:
+  - id: vi-from-en-a1-u03-q01
+    situation: You are 29. The seller is 40. Order tea.
+    answers:
+      - "Cho em [một] trà [ạ]"
+      - "~ Cho tôi [một] trà :: older-seller"
+      - "! Em cho trà :: you-give"
+    notes:
+      older-seller: People will understand. To an older seller, say `em`.
+      you-give: This says that you give the tea.
+    right: [Cho em trà, Cho em một trà, Cho em trà ạ]
+    wrong: [Em cho trà, Trà, Cho trà em]
