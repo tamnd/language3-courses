@@ -94,6 +94,9 @@ ideas:
   not-needed: 不需要
   object-word: 宾语助词（在东西后面）
   choice-word: 选择助词（在选的东西后面）
+  honey: 蜂蜜
+  as-coin: 钱币（古罗马的 `as`）
+  hey: 喂（叫人的时候）
 messages:
   hello-what-to-drink: 你好。你喝什么？
   what-to-eat: 你吃什么？
@@ -152,6 +155,21 @@ messages:
   water-please: 请给我水。
   tasty-how-much: 很好吃。多少钱？
   no-money-from-ken: 不用付钱。这是肯送的。
+  wine-please: 请给我葡萄酒。
+  wine-with-or-without-water: 你要加水的葡萄酒，还是不加水的？
+  without-water-how-much: 不加水。多少钱？
+  price-4-coins: 四个钱币。
+  bread-with-cheese-please: 请给我面包和奶酪。
+  hot-or-cold-water: 你要热水还是冷水？
+  cold-water-please: 请给我冷水。
+  how-much-is-the-bread: 面包多少钱？
+  bread-costs-2-coins: 面包两个钱币。
+  hot-wine-cold-water-and-bread-please: 请给我热葡萄酒、冷水和面包。
+  here-are-wine-and-bread: 这是葡萄酒，还有面包和奶酪。
+  hey-syra-it-is-water: 喂，叙拉！这不是葡萄酒，是水！
+  livia-is-drinking-the-wine: 水？葡萄酒是利维娅在喝！
+  hot-wine-with-honey-question: 你要加蜂蜜的热葡萄酒吗？
+  yes-please-how-much: 要。多少钱？
 situations:
   coffee-from-older-seller: 你二十九岁，老板是四十岁的男人。点一杯冰牛奶咖啡。
   roll-from-younger-seller: 你是二十九岁的女人，卖东西的女孩十六岁。买一个夹东西的面包。
@@ -161,6 +179,8 @@ situations:
   order-coffee-with-milk: 你在咖啡店里。点一杯牛奶咖啡。
   ask-for-cake: 你在咖啡店里。问有没有蛋糕。
   order-two-hot-coffees-and-sandwich: 你和一个朋友在一起。点两杯热咖啡和一个三明治。
+  order-cold-water: 点冷水。
+  order-bread-with-cheese: 点面包加奶酪。
 task:
   card: 你和一个朋友在一起。给每个人点一杯喝的，再点一样吃的。问多少钱，付钱，然后说谢谢。
   goals:

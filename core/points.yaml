@@ -139,3 +139,5 @@ notes:
   please-give-me-at-end: The word for `please give me` is not at the end.
   number-after-thing: "The number stands before the thing, and it has to stand after it."
   for-friends: "The sentence is right between friends, and it is too short for a shop."
+  describing-word-ending: The describing word has an ending that does not agree with the thing.
+  how-much-needs-price-ending: The word for `how much` has the ending for an amount and not the ending for a price.

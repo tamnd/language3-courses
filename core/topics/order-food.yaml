@@ -94,6 +94,9 @@ ideas:
   not-needed: not needed
   object-word: object word (after the thing that somebody wants or uses)
   choice-word: choice word (after the thing that somebody chooses)
+  honey: honey
+  as-coin: coin (the Roman coin `as`)
+  hey: hey (to call somebody)
 messages:
   hello-what-to-drink: "Hello. What would you like to drink?"
   what-to-eat: "What would you like to eat?"
@@ -152,6 +155,21 @@ messages:
   water-please: "Some water, please."
   tasty-how-much: "This is very good. How much is it?"
   no-money-from-ken: I do not need any money. It is from Ken.
+  wine-please: "Some wine, please."
+  wine-with-or-without-water: "Would you like wine with water or without water?"
+  without-water-how-much: "Without water, please. How much is it?"
+  price-4-coins: Four coins.
+  bread-with-cheese-please: "Bread with cheese, please."
+  hot-or-cold-water: "Would you like hot water or cold water?"
+  cold-water-please: "Cold water, please."
+  how-much-is-the-bread: "How much is the bread?"
+  bread-costs-2-coins: The bread costs two coins.
+  hot-wine-cold-water-and-bread-please: "Hot wine, cold water and bread, please."
+  here-are-wine-and-bread: "Here is the wine, and bread with cheese."
+  hey-syra-it-is-water: "Hey, Syra! This is not wine. It is water!"
+  livia-is-drinking-the-wine: "Water? Livia is drinking the wine!"
+  hot-wine-with-honey-question: "Would you like hot wine with honey?"
+  yes-please-how-much: "Yes, please. How much is it?"
 situations:
   coffee-from-older-seller: You are 29. The seller is a man of 40. Order an iced coffee with milk.
   roll-from-younger-seller: You are a woman of 29. The seller is a girl of 16. Order a filled roll.
@@ -161,6 +179,8 @@ situations:
   order-coffee-with-milk: You are in a café. Order a coffee with milk.
   ask-for-cake: You are in a café. Ask if they have cake.
   order-two-hot-coffees-and-sandwich: You are with a friend. Order two hot coffees and one sandwich.
+  order-cold-water: Order cold water.
+  order-bread-with-cheese: Order bread with cheese.
 task:
   card: "You are with a friend. Order one drink for each of you and one thing to eat. Ask the price, pay and say thank you."
   goals:

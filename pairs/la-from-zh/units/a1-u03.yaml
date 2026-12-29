@@ -1,0 +1,35 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  la.p.da-mihi:
+    title: 点东西
+    text: "先说 `dā mihi`，再说东西，东西的末尾有 `-m`：`Dā mihi aquam.` 意思是“给我”，这样说不会没礼貌。加上 `quaesō` 就是“请”。形容的词也要加这个词尾：`aquam frīgidam`。"
+    watch_out: "`aqua` 变成 `aquam`，`pānis` 变成 `pānem`。`vīnum` 本来就有 `-m`，所以在这里不变。"
+  la.p.an-or:
+    title: 问“还是”
+    text: "先说 `vīsne`，意思是“你要不要”。`an` 放在两个东西中间，跟中文的“还是”一样。`vīs` 后面的 `-ne` 表示这是问句。"
+    watch_out: "想说“要”，就把动词再说一次：`Volō`。想说“不要”，就说 `Nōlō`。`an` 只用在问句里。"
+  la.p.cum-sine:
+    title: 说“加”或者“不加”
+    text: "`cum`（和、加）或者 `sine`（没有、不加）放在东西前面。东西的词尾要变：`aqua` 变成 `aquā`，`cāseus` 变成 `cāseō`，`mel` 变成 `melle`。这里没有 `-m`。"
+    watch_out: "`cum aquā` 里的 `ā` 是长音。大部分拉丁语的书不写这个符号，所以两个形式看起来都是 `aqua`。"
+  la.p.quanti:
+    title: 问价钱
+    text: "`quantī` 放在问句的开头，意思是“用多少钱”：`Quantī cōnstat pānis?` 回答里的钱币有词尾 `-bus`：`duōbus assibus` 就是两个钱币。`quattuor` 不变。"
+    watch_out: "`quantum` 也表示“多少”，但是它问的是数量，不是价钱。"
+mistakes:
+  la-a1-u03-q01:
+    - {answer: "[quaesō] dā ego (aquam | aqua) (frīgidam | frīgida) [quaesō]", text: "中文的“我”不变。拉丁语的 `ego` 是做事的人，“给我”要说 `dā mihi`。"}
+  la-a1-u03-q02:
+    - {answer: "[quaesō] dā mihi (cum cāseō pānem | cāseō pānem | cāseum pānem) [quaesō]", text: "中文把“奶酪”放在“面包”前面。拉丁语先说面包：`pānem cum cāseō`。"}
+contrast:
+  - id: object-ending
+    learner_says: Dā mihi aqua.
+    because: 中文的词没有词尾，在句子里不变。
+    say: Dā mihi aquam.
+  - id: ending-after-with
+    learner_says: Dā mihi pānem cum cāseum.
+    because: 刚学会 `-m`，就到处都用。`cum` 后面要用另外一个词尾。
+    say: Dā mihi pānem cum cāseō.
+culture: "罗马人喝葡萄酒的时候常常加水，有的人看不起不加水的喝法。他们也喝热水，还喝加热水的葡萄酒。那时候没有咖啡、茶和糖，人们用蜂蜜让东西变甜。`as` 是价值很小的钱币。`tū` 对谁都可以用。这个小酒馆不是真的，价钱也只是例子。"

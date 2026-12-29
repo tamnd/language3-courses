@@ -1,0 +1,35 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  la.p.da-mihi:
+    title: Gọi một món
+    text: "Bạn nói `dā mihi`, rồi nói món đồ có `-m` ở cuối: `Dā mihi aquam.` Cụm này có nghĩa là “cho tôi” và không thô. Bạn thêm `quaesō` để nói “làm ơn”. Từ miêu tả cũng có đuôi này: `aquam frīgidam`."
+    watch_out: "`Aqua` đổi thành `aquam`, `pānis` đổi thành `pānem`. `Vīnum` đã có sẵn `-m`, nên ở đây nó không đổi."
+  la.p.an-or:
+    title: Hỏi “cái này hay cái kia”
+    text: "Bạn bắt đầu bằng `vīsne`, có nghĩa là “bạn có muốn”. Bạn đặt `an` giữa hai thứ, giống như “hay”. Đuôi `-ne` gắn vào `vīs` làm thành câu hỏi."
+    watch_out: "Để nói “có”, bạn nói lại động từ: `Volō` có nghĩa là “tôi muốn”. Để nói “không”, bạn nói `Nōlō`. `An` chỉ dùng trong câu hỏi."
+  la.p.cum-sine:
+    title: Nói “với” hoặc “không có”
+    text: "Bạn đặt `cum` (với) hoặc `sine` (không có) trước món đồ. Đuôi của món đồ đổi: `aqua` thành `aquā`, `cāseus` thành `cāseō`, `mel` thành `melle`. Ở đây không có `-m`."
+    watch_out: "Âm `ā` trong `cum aquā` là âm dài. Phần lớn sách tiếng La-tinh không ghi dấu này, nên bạn thấy hai dạng đều viết là `aqua`."
+  la.p.quanti:
+    title: Hỏi giá
+    text: "Bạn đặt `quantī` ở đầu câu: `Quantī cōnstat pānis?` Từ này có nghĩa là “với giá bao nhiêu”. Trong câu trả lời, tiền có đuôi `-bus`: `duōbus assibus`, tức là hai đồng xu. `Quattuor` thì không đổi."
+    watch_out: "`Quantum` cũng có nghĩa là “bao nhiêu”, nhưng từ này hỏi số lượng, không hỏi giá."
+mistakes:
+  la-a1-u03-q01:
+    - {answer: "[quaesō] dā ego (aquam | aqua) (frīgidam | frīgida) [quaesō]", text: "Từ “tôi” trong tiếng Việt không bao giờ đổi. Trong tiếng La-tinh, `ego` là người làm, còn “cho tôi” là `dā mihi`."}
+  la-a1-u03-q02:
+    - {answer: "[quaesō] dā mihi pānem (cāseum | cāseus | cāseō) [quaesō]", text: "Tiếng Việt có thể nói “bánh mì phô mai”, không có từ ở giữa. Tiếng La-tinh cần `cum`: `pānem cum cāseō`."}
+contrast:
+  - id: object-ending
+    learner_says: Dā mihi aqua.
+    because: Từ trong tiếng Việt không bao giờ đổi đuôi.
+    say: Dā mihi aquam.
+  - id: ending-after-with
+    learner_says: Dā mihi pānem cum cāseum.
+    because: Người học vừa nhớ đuôi `-m` nên dùng nó ở mọi chỗ. Sau `cum`, món đồ có đuôi khác.
+    say: Dā mihi pānem cum cāseō.
+culture: "Người La Mã thường pha rượu vang với nước, và có người coi thường cách uống không pha nước. Họ cũng uống nước nóng, và uống rượu vang pha nước nóng. Thời đó không có cà phê, trà hay đường, nên người ta dùng mật ong để làm ngọt. `As` là đồng tiền có giá trị nhỏ. Từ `tū` dùng được cho mọi tuổi. Quán trong bài này không có thật, và giá tiền chỉ là ví dụ."

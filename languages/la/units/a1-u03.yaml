@@ -1,0 +1,228 @@
+schema: 1
+unit: a1-u03
+topic: order-food
+state: checked
+words:
+  - {id: la.w.salve, text: salvē, kind: interjection, means: [hello], unit: a1-u01, evidence: "Lewis and Short, salveo"}
+  - {id: la.w.ego, text: ego, kind: pronoun, means: [i], unit: a1-u01, forms: [mihi], evidence: "Lewis and Short, ego"}
+  - {id: la.w.tu, text: tū, kind: pronoun, means: [you], unit: a1-u01, forms: [tibi], evidence: "Lewis and Short, tu"}
+  - {id: la.w.quid, text: quid, kind: question, means: [what], unit: a1-u01, evidence: "Lewis and Short, quis"}
+  - {id: la.w.livia, text: Līvia, kind: name, unit: a1-u01, evidence: "Lewis and Short, Livia"}
+  - {id: la.w.syra, text: Syra, kind: name, unit: a1-u01, evidence: "Lewis and Short, Syra"}
+  - {id: la.w.esse, text: esse, kind: verb, means: [be], unit: a1-u02, forms: [est], evidence: "Lewis and Short, sum"}
+  - {id: la.w.non, text: nōn, kind: adverb, means: [no], unit: a1-u02, evidence: "Lewis and Short, non"}
+  - {id: la.w.et, text: et, kind: conjunction, means: [and], unit: a1-u02, evidence: "Lewis and Short, et"}
+  - {id: la.w.bibere, text: bibere, kind: verb, means: [drink], forms: [bibit], evidence: "Lewis and Short, bibo"}
+  - {id: la.w.edere, text: edere, kind: verb, means: [eat], evidence: "Lewis and Short, edo"}
+  - {id: la.w.velle, text: velle, kind: verb, means: [want], forms: [volō, vīs, vīsne], evidence: "Lewis and Short, volo"}
+  - {id: la.w.dare, text: dare, kind: verb, means: [give], forms: [dā], evidence: "Lewis and Short, do"}
+  - {id: la.w.quaeso, text: quaesō, kind: verb, means: [please], evidence: "Lewis and Short, quaeso"}
+  - {id: la.w.vinum, text: vīnum, kind: noun, means: [wine], forms: [vīnō], evidence: "Lewis and Short, vinum"}
+  - {id: la.w.aqua, text: aqua, kind: noun, means: [water], forms: [aquam, aquā], evidence: "Lewis and Short, aqua"}
+  - {id: la.w.panis, text: pānis, kind: noun, means: [bread], forms: [pānem, pāne], evidence: "Lewis and Short, panis"}
+  - {id: la.w.caseus, text: cāseus, kind: noun, means: [cheese], forms: [cāseum, cāseō], evidence: "Lewis and Short, caseus"}
+  - {id: la.w.calidus, text: calidus, kind: adjective, means: [hot], forms: [calidum, calidam], evidence: "Lewis and Short, calidus"}
+  - {id: la.w.frigidus, text: frīgidus, kind: adjective, means: [cold], forms: [frīgidum, frīgidam], evidence: "Lewis and Short, frigidus"}
+  - {id: la.w.cum, text: cum, kind: preposition, means: [with], evidence: "Lewis and Short, cum"}
+  - {id: la.w.sine, text: sine, kind: preposition, means: [without], evidence: "Lewis and Short, sine"}
+  - {id: la.w.an, text: an, kind: conjunction, means: [or-question], evidence: "Lewis and Short, an"}
+  - {id: la.w.quanti, text: quantī, kind: question, means: [how-much], evidence: "Lewis and Short, quantus"}
+  - {id: la.w.constare, text: cōnstāre, kind: verb, means: [cost], forms: [cōnstat], evidence: "Lewis and Short, consto"}
+  - {id: la.w.duo, text: duo, kind: number, means: [two], forms: [duōbus], evidence: "Lewis and Short, duo"}
+  - {id: la.w.quattuor, text: quattuor, kind: number, means: [four], evidence: "Lewis and Short, quattuor"}
+  - {id: la.w.as, text: as, kind: noun, means: [as-coin], forms: [assibus], evidence: "Lewis and Short, as"}
+  - {id: la.w.ecce, text: ecce, kind: adverb, means: [here-is], evidence: "Lewis and Short, ecce"}
+  - {id: la.w.pecunia, text: pecūnia, kind: noun, means: [money], forms: [pecūniam], evidence: "Lewis and Short, pecunia"}
+  - {id: la.w.gratia, text: grātia, kind: noun, means: [thanks], forms: [grātiās], evidence: "Lewis and Short, gratia"}
+  - {id: la.w.agere, text: agere, kind: verb, means: [do], forms: [agō], evidence: "Lewis and Short, ago"}
+  - {id: la.w.heus, text: heus, kind: interjection, means: [hey], evidence: "Lewis and Short, heus"}
+  - {id: la.w.o, text: ō, kind: interjection, means: [oh], evidence: "Lewis and Short, o"}
+  - {id: la.w.ignoscere, text: ignōscere, kind: verb, means: [forgive], forms: [ignōsce], evidence: "Lewis and Short, ignosco"}
+  - {id: la.w.mel, text: mel, kind: noun, means: [honey], forms: [melle], evidence: "Lewis and Short, mel"}
+  - {id: la.w.accipere, text: accipere, kind: verb, means: [take], forms: [accipiō], evidence: "Lewis and Short, accipio"}
+patterns:
+  - id: la.p.da-mihi
+    form: "Dā mihi [thing]-m"
+    point: asking-for-things
+    examples: [la-a1-u03-s02, la-a1-u03-s09, la-a1-u03-s11, la-a1-u03-s14]
+  - id: la.p.an-or
+    form: "Vīsne [A] an [B]?"
+    point: choice-question
+    examples: [la-a1-u03-s03, la-a1-u03-s10]
+  - id: la.p.cum-sine
+    form: "cum / sine + [thing]-ā, -ō, -e"
+    point: who-does-what
+    examples: [la-a1-u03-s03, la-a1-u03-s04, la-a1-u03-s09]
+  - id: la.p.quanti
+    form: "Quantī cōnstat?"
+    point: what-question
+    examples: [la-a1-u03-s04, la-a1-u03-s12, la-a1-u03-s13]
+sentences:
+  - id: la-a1-u03-s01
+    who: livia
+    text: "Salvē. Quid bibere vīs?"
+    says: hello-what-to-drink
+    words: [salvē, quid, bibere, vīs]
+  - id: la-a1-u03-s02
+    who: marcus
+    text: "Dā mihi vīnum, quaesō."
+    says: wine-please
+    words: [dā, mihi, vīnum, quaesō]
+  - id: la-a1-u03-s03
+    who: livia
+    text: "Vīsne vīnum cum aquā an sine aquā?"
+    says: wine-with-or-without-water
+    words: [vīsne, vīnum, cum, aquā, an, sine, aquā]
+  - id: la-a1-u03-s04
+    who: marcus
+    text: "Sine aquā, quaesō. Quantī cōnstat?"
+    says: without-water-how-much
+    words: [sine, aquā, quaesō, quantī, cōnstat]
+  - id: la-a1-u03-s05
+    who: livia
+    text: Quattuor assibus.
+    says: price-4-coins
+    words: [quattuor, assibus]
+  - id: la-a1-u03-s06
+    who: marcus
+    text: Ecce pecūnia.
+    says: here-you-are
+    words: [ecce, pecūnia]
+  - id: la-a1-u03-s07
+    who: livia
+    text: Grātiās tibi agō.
+    says: thank-you
+    words: [grātiās, tibi, agō]
+  - id: la-a1-u03-s08
+    who: syra
+    text: "Quid edere vīs?"
+    says: what-to-eat
+    words: [quid, edere, vīs]
+  - id: la-a1-u03-s09
+    who: marcus
+    text: "Dā mihi pānem cum cāseō, quaesō."
+    says: bread-with-cheese-please
+    words: [dā, mihi, pānem, cum, cāseō, quaesō]
+  - id: la-a1-u03-s10
+    who: syra
+    text: "Vīsne aquam calidam an frīgidam?"
+    says: hot-or-cold-water
+    words: [vīsne, aquam, calidam, an, frīgidam]
+  - id: la-a1-u03-s11
+    who: marcus
+    text: "Dā mihi aquam frīgidam, quaesō."
+    says: cold-water-please
+    words: [dā, mihi, aquam, frīgidam, quaesō]
+  - id: la-a1-u03-s12
+    who: marcus
+    text: "Quantī cōnstat pānis?"
+    says: how-much-is-the-bread
+    words: [quantī, cōnstat, pānis]
+  - id: la-a1-u03-s13
+    who: syra
+    text: Pānis duōbus assibus cōnstat.
+    says: bread-costs-2-coins
+    words: [pānis, duōbus, assibus, cōnstat]
+  - id: la-a1-u03-s14
+    who: marcus
+    text: "Dā mihi vīnum calidum, aquam frīgidam et pānem, quaesō."
+    says: hot-wine-cold-water-and-bread-please
+    words: [dā, mihi, vīnum, calidum, aquam, frīgidam, et, pānem, quaesō]
+  - id: la-a1-u03-x01
+    who: syra
+    text: Ecce vīnum et pānis cum cāseō.
+    says: here-are-wine-and-bread
+    words: [ecce, vīnum, et, pānis, cum, cāseō]
+  - id: la-a1-u03-x02
+    who: marcus
+    text: "Heus, Syra! Nōn est vīnum. Aqua est!"
+    says: hey-syra-it-is-water
+    words: [heus, Syra, nōn, est, vīnum, aqua, est]
+  - id: la-a1-u03-x03
+    who: syra
+    text: "Aqua? Līvia vīnum bibit!"
+    says: livia-is-drinking-the-wine
+    words: [aqua, Līvia, vīnum, bibit]
+  - id: la-a1-u03-x04
+    who: livia
+    text: "Ō, ignōsce mihi!"
+    says: oh-i-am-sorry
+    words: [ō, ignōsce, mihi]
+  - id: la-a1-u03-x05
+    who: livia
+    text: "Vīsne vīnum calidum cum melle?"
+    says: hot-wine-with-honey-question
+    words: [vīsne, vīnum, calidum, cum, melle]
+  - id: la-a1-u03-x06
+    who: marcus
+    text: "Volō. Quantī cōnstat?"
+    says: yes-please-how-much
+    words: [volō, quantī, cōnstat]
+  - id: la-a1-u03-x07
+    who: livia
+    text: Pecūniam nōn accipiō.
+    says: i-take-no-money
+    words: [pecūniam, nōn, accipiō]
+  - id: la-a1-u03-x08
+    who: marcus
+    text: "Ō, grātiās tibi agō!"
+    says: oh-thank-you
+    words: [ō, grātiās, tibi, agō]
+questions:
+  - id: la-a1-u03-q01
+    asks: order-cold-water
+    of: la-a1-u03-s11
+    answers:
+      - "[quaesō] [dā | dā mihi | mihi dā] (aquam frīgidam | frīgidam [aquam]) [quaesō | amābō [tē] | sī [tibi] placet]"
+      - "(dā (quaesō | amābō [tē]) [mihi] | dā mihi (quaesō | amābō [tē]) | mihi quaesō dā) (aquam frīgidam | frīgidam [aquam])"
+      - "(aquam frīgidam | frīgidam [aquam]) [quaesō] (dā mihi | mihi dā | dā) [quaesō]"
+      - "aquam [quaesō] (dā mihi | mihi dā | dā) frīgidam [quaesō]"
+      - "(dā mihi | dā) aquam quaesō frīgidam"
+      - "[quaesō] dā mihi (pōculum aquae frīgidae | aquae frīgidae pōculum) [quaesō]"
+      - "~ (aquam frīgidam | frīgidam aquam) (volō | velim | petō) [quaesō] :: other-way-more-common"
+      - "~ (volō | velim | petō) (aquam frīgidam | frīgidam aquam) [quaesō] :: other-way-more-common"
+      - "! [quaesō] dā mihi (aqua frīgida | frīgida aqua) [quaesō] :: object-ending-missing"
+      - "! (aqua frīgida | frīgida aqua) [quaesō] dā mihi [quaesō] :: object-ending-missing"
+      - "! [quaesō] dā mihi aquam (frīgida | frīgidum | frīgidus) [quaesō] :: describing-word-ending"
+    right: ["Dā mihi aquam frīgidam, quaesō", "Aquam frīgidam mihi dā", "Da mihi, quaeso, frigidam aquam", "Frīgidam, quaesō"]
+    wrong: ["Dā mihi aqua frīgida", "Dā mihi aquam calidam", "Dā mihi aquam frīgidum, quaesō", "Aqua"]
+  - id: la-a1-u03-q02
+    asks: order-bread-with-cheese
+    of: la-a1-u03-s09
+    answers:
+      - "[quaesō] [dā | dā mihi | mihi dā] (pānem cum cāseō | pānem et cāseum | cāseum et pānem | pānem cāseumque) [quaesō | amābō [tē] | sī [tibi] placet]"
+      - "(dā (quaesō | amābō [tē]) [mihi] | dā mihi (quaesō | amābō [tē]) | mihi quaesō dā) (pānem cum cāseō | pānem et cāseum | cāseum et pānem | pānem cāseumque)"
+      - "(pānem cum cāseō | pānem et cāseum | cāseum et pānem | pānem cāseumque) [quaesō] (dā mihi | mihi dā | dā) [quaesō]"
+      - "pānem [quaesō] (dā mihi | mihi dā | dā) cum cāseō [quaesō]"
+      - "(dā mihi | dā) pānem quaesō cum cāseō"
+      - "~ (volō | velim | petō) pānem cum cāseō [quaesō] :: other-way-more-common"
+      - "~ pānem cum cāseō (volō | velim | petō) [quaesō] :: other-way-more-common"
+      - "! [quaesō] dā mihi (pānis | pāne) cum cāseō [quaesō] :: object-ending-missing"
+      - "! [quaesō] dā mihi (pānis et cāseus | cāseus et pānis) [quaesō] :: object-ending-missing"
+      - "! [quaesō] dā mihi pānem cum cāseum [quaesō] :: no-object-ending-after-with"
+    right: ["Dā mihi pānem cum cāseō, quaesō", "Pānem cum cāseō mihi dā", "Da mihi panem et caseum", "Pānem, quaesō, dā mihi cum cāseō"]
+    wrong: ["Dā mihi pānem cum cāseum", "Dā mihi pānis cum cāseō", "Dā mihi pānem sine cāseō", "Pānis"]
+  - id: la-a1-u03-q03
+    asks: ask-the-price
+    answers:
+      - "[quaesō] quantī [hoc | id] (cōnstat | est) [quaesō]"
+      - "[quaesō] quantī (cōnstat | est) (hoc | id) [quaesō]"
+      - "hoc quantī (cōnstat | est) [quaesō]"
+      - "[quaesō] quantī (cōnstant | sunt) [quaesō]"
+      - "[quaesō] quantī [hoc] vēndis [quaesō]"
+      - "[quaesō] quot assibus [hoc] cōnstat [quaesō]"
+      - "! quid [hoc] cōnstat [quaesō] :: price-not-what"
+      - "! quantum [hoc] (cōnstat | est) [quaesō] :: how-much-needs-price-ending"
+    right: ["Quantī cōnstat", "Quaesō, quantī hoc cōnstat", "Quanti est"]
+    wrong: ["Quid cōnstat", "Quantum cōnstat", "Quid est", "Cōnstat"]
+scene:
+  place: "a tavern near the harbour of Ostia, about the year 120"
+  lines: [la-a1-u03-s01, la-a1-u03-s02, la-a1-u03-s03, la-a1-u03-s04, la-a1-u03-s05, la-a1-u03-s06, la-a1-u03-s07]
+story:
+  title: Vīnum sine aquā
+  lines: [la-a1-u03-x01, la-a1-u03-x02, la-a1-u03-x03, la-a1-u03-x04, la-a1-u03-x05, la-a1-u03-x06, la-a1-u03-x07, la-a1-u03-x08]
+sound: la.s.final-m
+task:
+  model:
+    - [la-a1-u03-s01, la-a1-u03-s14, la-a1-u03-s03, la-a1-u03-s04, la-a1-u03-s05, la-a1-u03-s06, la-a1-u03-s07]
+    - [la-a1-u03-s01, la-a1-u03-s02, la-a1-u03-s10, la-a1-u03-s11, la-a1-u03-s08, la-a1-u03-s09, la-a1-u03-s12, la-a1-u03-s13, la-a1-u03-s06, la-a1-u03-s07]
