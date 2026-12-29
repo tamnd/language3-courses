@@ -7,6 +7,7 @@ titles:
   politeness: Speak politely
   counting-things: Count things
   who-does-what: See who does what
+  with-and-without: Say `with` or `without`
   describing-words: Describe a thing
   yes-no-question: Ask a question with yes or no
   articles: Words like `a` and `the`
@@ -30,6 +31,8 @@ grammar:
   who-does-what.order: "The order of the words shows it. The person stands before the verb, and the thing stands after it."
   who-does-what.ending: The ending of the word shows it. So the order of the words can change.
   who-does-what.particle: A small word after each part shows it. The verb stands at the end.
+  with-and-without.word-before: The word for `with` or `without` stands before the thing.
+  with-and-without.word-after: The word for `with` or `without` stands after the thing.
   describing-words.after: The describing word stands after the thing.
   describing-words.before: The describing word stands before the thing.
   describing-words.both: The describing word can stand before or after the thing. Its ending agrees with the thing.
@@ -96,3 +99,12 @@ notes:
   you-give: This says that you give the thing to somebody.
   describing-word-order: The describing word stands in another place.
   no-word-for-is: This question has no word for `is`.
+  add-please: People will understand. Add the word for `please` to be polite.
+  sounds-hard: "People will understand, but this sounds hard. Use a softer form."
+  says-you-like-it: This says that you like it in general. It does not order anything.
+  small-word-before-one-thing: Put the word for `a` before one thing.
+  small-word-before-vowel: The small word changes before a vowel. Here it needs its other form.
+  more-than-one-needs-ending: There is more than one. The word for the thing needs its ending.
+  question-order: In a question the verb stands before the person or the thing.
+  one-verb-too-many: There is one verb too many here. Keep one of them.
+  price-not-number: "This asks for the number of things. For a price, use the other question word."

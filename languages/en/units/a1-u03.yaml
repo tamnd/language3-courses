@@ -1,0 +1,230 @@
+schema: 1
+unit: a1-u03
+topic: order-food
+state: checked
+words:
+  - {id: en.w.hello, text: hello, kind: interjection, means: [hello], unit: a1-u01}
+  - {id: en.w.i, text: I, kind: pronoun, means: [i], unit: a1-u01, forms: [me]}
+  - {id: en.w.you, text: you, kind: pronoun, means: [you], unit: a1-u01}
+  - {id: en.w.your, text: your, kind: determiner, means: [your], unit: a1-u01}
+  - {id: en.w.be, text: be, kind: verb, means: [be], unit: a1-u01, forms: [am, is, are]}
+  - {id: en.w.what, text: what, kind: question, means: [what], unit: a1-u01}
+  - {id: en.w.a, text: a, kind: determiner, means: [one], unit: a1-u02, forms: [an]}
+  - {id: en.w.it, text: it, kind: pronoun, means: [it], unit: a1-u02}
+  - {id: en.w.and, text: and, kind: conjunction, means: [and], unit: a1-u02}
+  - {id: en.w.no, text: "no", kind: determiner, means: [no], unit: a1-u02}
+  - {id: en.w.would, text: would, kind: auxiliary, means: [polite-wish]}
+  - {id: en.w.like, text: like, kind: verb, means: [like], forms: [likes]}
+  - {id: en.w.to, text: to, kind: particle, means: [before-verb]}
+  - {id: en.w.drink, text: drink, kind: verb, means: [drink], forms: [drinks]}
+  - {id: en.w.eat, text: eat, kind: verb, means: [eat], forms: [eats]}
+  - {id: en.w.coffee, text: coffee, kind: noun, means: [coffee], forms: [coffees]}
+  - {id: en.w.tea, text: tea, kind: noun, means: [tea], forms: [teas]}
+  - {id: en.w.milk, text: milk, kind: noun, means: [milk]}
+  - {id: en.w.sugar, text: sugar, kind: noun, means: [sugar]}
+  - {id: en.w.iced, text: iced, kind: adjective, means: [iced]}
+  - {id: en.w.hot, text: hot, kind: adjective, means: [hot]}
+  - {id: en.w.egg, text: egg, kind: noun, means: [egg], forms: [eggs]}
+  - {id: en.w.sandwich, text: sandwich, kind: noun, means: [sandwich], forms: [sandwiches]}
+  - {id: en.w.with, text: with, kind: preposition, means: [with]}
+  - {id: en.w.please, text: please, kind: adverb, means: [please]}
+  - {id: en.w.can, text: can, kind: auxiliary, means: [can]}
+  - {id: en.w.have, text: have, kind: verb, means: [have], forms: [has]}
+  - {id: en.w.for, text: for, kind: preposition, means: [for]}
+  - {id: en.w.here, text: here, kind: adverb, means: [here]}
+  - {id: en.w.to-go, text: to go, kind: phrase, means: [take-away], varieties: {uk: take away}}
+  - {id: en.w.or, text: or, kind: conjunction, means: [or-question, or]}
+  - {id: en.w.how-much, text: how much, kind: question, means: [how-much]}
+  - {id: en.w.two, text: two, kind: number, means: [two]}
+  - {id: en.w.ten, text: ten, kind: number, means: [ten]}
+  - {id: en.w.dollar, text: dollar, kind: noun, means: [dollar], forms: [dollars]}
+  - {id: en.w.thank-you, text: thank you, kind: phrase, means: [thank]}
+  - {id: en.w.excuse-me, text: excuse me, kind: phrase, means: [excuse-me]}
+  - {id: en.w.this, text: this, kind: determiner, means: [this]}
+  - {id: en.w.sorry, text: sorry, kind: adjective, means: [sorry]}
+  - {id: en.w.new, text: new, kind: adjective, means: [new]}
+  - {id: en.w.too, text: too, kind: adverb, means: [also]}
+  - {id: en.w.cookie, text: cookie, kind: noun, means: [cookie], forms: [cookies], varieties: {uk: biscuit}}
+patterns:
+  - id: en.p.would-like
+    form: "I would like + a / an + [thing], please."
+    point: asking-for-things
+    examples: [en-a1-u03-s02, en-a1-u03-s10, en-a1-u03-s12]
+  - id: en.p.can-i-have
+    form: "Can I have + [thing], please?"
+    point: yes-no-question
+    examples: [en-a1-u03-s08, en-a1-u03-s13]
+  - id: en.p.count-ending
+    form: "[number] + [thing] + -s"
+    point: counting-things
+    examples: [en-a1-u03-s05, en-a1-u03-s13]
+  - id: en.p.this-or-that
+    form: "[A] or [B]?"
+    point: choice-question
+    examples: [en-a1-u03-s03, en-a1-u03-s11]
+sentences:
+  - id: en-a1-u03-s01
+    who: ruth
+    text: "Hello. What would you like to drink?"
+    says: hello-what-to-drink
+    words: [hello, what, would, you, like, to, drink]
+  - id: en-a1-u03-s02
+    who: huong
+    text: "I would like an iced coffee with milk, please."
+    says: iced-milk-coffee-please
+    words: [I, would, like, an, iced, coffee, with, milk, please]
+  - id: en-a1-u03-s03
+    who: ruth
+    text: "For here or to go?"
+    says: here-or-take-away
+    words: [for, here, or, to go]
+    varieties: {uk: "Eat in or take away?"}
+  - id: en-a1-u03-s04
+    who: huong
+    text: "For here, please. How much is it?"
+    says: here-how-much
+    words: [for, here, please, how much, is, it]
+    varieties: {uk: "Eat in, please. How much is it?"}
+  - id: en-a1-u03-s05
+    who: ruth
+    text: "Ten dollars, please."
+    says: price-10-dollars
+    words: [ten, dollars, please]
+  - id: en-a1-u03-s06
+    who: huong
+    text: Here you are.
+    says: here-you-are
+    words: [here, you, are]
+  - id: en-a1-u03-s07
+    who: ruth
+    text: Thank you.
+    says: thank-you
+    words: [thank you]
+  - id: en-a1-u03-s08
+    who: huong
+    text: "Can I have an iced tea, please?"
+    says: iced-tea-please
+    words: [can, I, have, an, iced, tea, please]
+  - id: en-a1-u03-s09
+    who: ruth
+    text: "What would you like to eat?"
+    says: what-to-eat
+    words: [what, would, you, like, to, eat]
+  - id: en-a1-u03-s10
+    who: huong
+    text: "I would like an egg sandwich, please."
+    says: egg-sandwich-please
+    words: [I, would, like, an, egg, sandwich, please]
+  - id: en-a1-u03-s11
+    who: ruth
+    text: "Hot tea or iced tea?"
+    says: hot-tea-or-iced-tea
+    words: [hot, tea, or, iced, tea]
+  - id: en-a1-u03-s12
+    who: huong
+    text: "I would like an iced tea with no sugar, please."
+    says: iced-tea-no-sugar
+    words: [I, would, like, an, iced, tea, with, "no", sugar, please]
+  - id: en-a1-u03-s13
+    who: huong
+    text: "Excuse me, can I have two coffees, please?"
+    says: two-coffees-please
+    words: [excuse me, can, I, have, two, coffees, please]
+  - id: en-a1-u03-s14
+    who: huong
+    text: "A hot tea and an iced coffee with milk, please."
+    says: hot-tea-and-iced-milk-coffee
+    words: [a, hot, tea, and, an, iced, coffee, with, milk, please]
+  - id: en-a1-u03-x01
+    who: sam
+    text: Here is your coffee.
+    says: here-is-your-coffee
+    words: [here, is, your, coffee]
+  - id: en-a1-u03-x02
+    who: huong
+    text: "Excuse me, this is hot. Can I have an iced coffee, please?"
+    says: this-is-hot-iced-coffee-please
+    words: [excuse me, this, is, hot, can, I, have, an, iced, coffee, please]
+  - id: en-a1-u03-x03
+    who: sam
+    text: I am sorry! I am new here.
+    says: sorry-i-am-new-here
+    words: [I, am, sorry, I, am, new, here]
+  - id: en-a1-u03-x04
+    who: huong
+    text: I am new here too!
+    says: i-am-new-here-too
+    words: [I, am, new, here, too]
+  - id: en-a1-u03-x05
+    who: sam
+    text: Here is your iced coffee and two cookies.
+    says: your-iced-coffee-and-two-cookies
+    words: [here, is, your, iced, coffee, and, two, cookies]
+  - id: en-a1-u03-x06
+    who: huong
+    text: "Two cookies?"
+    says: two-cookies
+    words: [two, cookies]
+  - id: en-a1-u03-x07
+    who: sam
+    text: "A cookie for you, and a cookie for me!"
+    says: one-cookie-each
+    words: [a, cookie, for, you, and, a, cookie, for, me]
+  - id: en-a1-u03-x08
+    who: huong
+    text: Thank you!
+    says: thank-you
+    words: [thank you]
+questions:
+  - id: en-a1-u03-q01
+    asks: order-iced-milk-coffee
+    of: en-a1-u03-s02
+    answers:
+      - "[Hi | Hello | Excuse me] (I would like [to (have | order)] | (can | could | may) I [please] (have | get)) (an | one) iced coffee with [some] milk [please]"
+      - "[Hi | Hello | Excuse me] (I'll have | I will have | I'll take | I'll get) (an | one) iced coffee with [some] milk please"
+      - "[Hi | Hello | Excuse me] (an | one) iced coffee with [some] milk please"
+      - "~ [I'll have | I will have | I'll take | I'll get] (an | one) iced coffee with [some] milk :: add-please"
+      - "~ [Excuse me] (I want | [please] give me) (an | one) iced coffee with milk [please] :: sounds-hard"
+      - "~ [I would like | can I have | could I have] (an ice coffee with milk | an iced coffee with milk in it | a coffee with (milk and ice | ice and milk)) [please] :: other-way-more-common"
+      - "~ [I would like | can I have | could I have | I want] (iced | ice) coffee with milk [please] :: small-word-before-one-thing"
+      - "! [I would like | can I have | could I have | I want] a (iced | ice) coffee with milk [please] :: small-word-before-vowel"
+      - "! I like [an | a] iced coffee with milk [please] :: says-you-like-it"
+    right: ["I'd like an iced coffee with milk, please.", "Can I get an iced coffee with milk, please?", "Could I please have an iced coffee with milk?", "An iced coffee with milk, please."]
+    wrong: ["I like an iced coffee with milk.", "I would like a iced coffee with milk.", "I would like a hot coffee with milk.", "Can I have an iced coffee, please?"]
+  - id: en-a1-u03-q02
+    asks: order-two-coffees
+    of: en-a1-u03-s13
+    answers:
+      - "[Hi | Hello | Excuse me] ((I | we) would like | we'd like | (can | could | may) (I | we) [please] (have | get)) (two | 2) (coffees | cups of coffee) [please]"
+      - "[Hi | Hello | Excuse me] (I'll have | we'll have | I'll take | we'll take | I'll get) (two | 2) (coffees | cups of coffee) please"
+      - "[Hi | Hello | Excuse me] (two | 2) (coffees | cups of coffee) please"
+      - "~ [I'll have | we'll have | I'll take | we'll take] (two | 2) (coffees | cups of coffee) :: add-please"
+      - "~ [Excuse me] ((I | we) want | [please] give (me | us)) (two | 2) (coffees | cups of coffee) [please] :: sounds-hard"
+      - "! [Excuse me] [(I | we) would like | (can | could) (I | we) have | (I | we) want | [please] give (me | us)] (two | 2) (coffee | cup of coffee | cup coffee) [please] :: more-than-one-needs-ending"
+      - "! (I | we) like (two | 2) (coffees | cups of coffee) [please] :: says-you-like-it"
+    right: ["Excuse me, can I have two coffees, please?", "Two coffees, please.", "We'd like two cups of coffee, please."]
+    wrong: ["Can I have two coffee, please?", "I like two coffees.", "Can I have a coffee, please?"]
+  - id: en-a1-u03-q03
+    asks: ask-the-price
+    answers:
+      - "[Hi | Excuse me] how much (is (it | this | that | everything | the (coffee | tea | sandwich)) | are (they | these | those) | will (it | that) be) [please]"
+      - "[Hi | Excuse me] how much (does (it | this | that) | do (they | these | those)) cost [please]"
+      - "[Excuse me] (how much | what) do (I | we) owe you"
+      - "[Excuse me] (what is | what's | how much is) the (price | total) [please]"
+      - "~ how much [please] :: sounds-hard"
+      - "~ how much money [is (it | this | that) | does (it | this | that) cost] [please] :: other-way-more-common"
+      - "! [Excuse me] how much ((it | this | that) is | (it | this | that) (cost | costs)) [please] :: question-order"
+      - "! [Excuse me] how much (is | are) (it | this | that) (cost | costs) [please] :: one-verb-too-many"
+      - "! [Excuse me] how many ((is | are) (it | this | that) | (money | dollar | dollars) [(is | are) (it | this | that)]) [please] :: price-not-number"
+    right: ["How much is it?", "Excuse me, how much is that?", "How much does it cost?"]
+    wrong: ["How much it is?", "How much is it cost?", "How many is it?", "How is it?"]
+scene:
+  place: a small diner next to a bus station
+  lines: [en-a1-u03-s01, en-a1-u03-s02, en-a1-u03-s09, en-a1-u03-s10, en-a1-u03-s03, en-a1-u03-s04, en-a1-u03-s05, en-a1-u03-s06, en-a1-u03-s07]
+story:
+  title: Two cookies
+  lines: [en-a1-u03-x01, en-a1-u03-x02, en-a1-u03-x03, en-a1-u03-x04, en-a1-u03-x05, en-a1-u03-x06, en-a1-u03-x07, en-a1-u03-x08]
+sound: en.s.final-k
+task:
+  model:
+    - [en-a1-u03-s01, en-a1-u03-s14, en-a1-u03-s09, en-a1-u03-s10, en-a1-u03-s03, en-a1-u03-s04, en-a1-u03-s05, en-a1-u03-s06, en-a1-u03-s07]

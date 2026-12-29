@@ -27,7 +27,7 @@ ideas:
   how-much: how much
   money: money
   hand-over: to hand over
-  thank: to thank
+  thank: "thank you (also: to thank)"
   polite-start: polite word (at the start of an answer)
   polite-end: polite word (at the end)
   calling-word: calling word (after a name)
@@ -59,6 +59,16 @@ ideas:
   cold: cold
   also: also
   for: for
+  polite-wish: polite word (for a soft wish)
+  like: to like
+  before-verb: small word (before a verb)
+  iced: with ice
+  egg: egg
+  sandwich: sandwich
+  dollar: dollar
+  excuse-me: excuse me
+  new: new
+  cookie: cookie
 messages:
   hello-what-to-drink: "Hello. What would you like to drink?"
   what-to-eat: "What would you like to eat?"
@@ -81,10 +91,21 @@ messages:
   how-much-is-it: "How much is it?"
   i-take-no-money: I will not take any money.
   oh-thank-you: "Oh, thank you!"
+  egg-sandwich-please: "An egg sandwich, please."
+  price-10-dollars: "Ten dollars, please."
+  two-coffees-please: "Excuse me, two coffees, please."
+  this-is-hot-iced-coffee-please: "Excuse me, this is hot. An iced coffee, please."
+  sorry-i-am-new-here: I am sorry! I am new here.
+  i-am-new-here-too: I am new here too!
+  your-iced-coffee-and-two-cookies: Here is your iced coffee and two cookies.
+  two-cookies: "Two cookies?"
+  one-cookie-each: "A cookie for you, and a cookie for me!"
 situations:
   coffee-from-older-seller: You are 29. The seller is a man of 40. Order an iced coffee with milk.
   roll-from-younger-seller: You are a woman of 29. The seller is a girl of 16. Order a filled roll.
   ask-the-price: Ask how much it is.
+  order-iced-milk-coffee: Order an iced coffee with milk. Be polite.
+  order-two-coffees: You are with a friend. Order two coffees. Be polite.
 task:
   card: "You are with a friend. Order one drink for each of you and one thing to eat. Ask the price, pay and say thank you."
   goals:

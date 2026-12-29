@@ -7,6 +7,7 @@ titles:
   politeness: 说得有礼貌
   counting-things: 数东西
   who-does-what: 看出谁做什么
+  with-and-without: 说“加”或者“不加”
   describing-words: 说东西怎么样
   yes-no-question: 问“是不是”
   articles: 像英语 `a` 和 `the` 的词
@@ -30,6 +31,8 @@ grammar:
   who-does-what.order: 看词的顺序。人在动词前面，东西在动词后面。
   who-does-what.ending: 看词尾。所以词的顺序可以变。
   who-does-what.particle: 每个部分后面有一个小词表示它的作用。动词放在最后。
+  with-and-without.word-before: 表示“加”或者“不加”的词放在东西前面。
+  with-and-without.word-after: 表示“加”或者“不加”的词放在东西后面。
   describing-words.after: 形容的词放在东西后面。
   describing-words.before: 形容的词放在东西前面。
   describing-words.both: 形容的词可以在前面，也可以在后面。它的词尾跟着东西变。
@@ -96,3 +99,12 @@ notes:
   you-give: 这句话的意思是你把东西给别人。
   describing-word-order: 形容的词不放在这里。
   no-word-for-is: 这个问句不用“是”。
+  add-please: 别人听得懂。加上“请”就有礼貌了。
+  sounds-hard: 别人听得懂，但是听起来有点硬。请用比较客气的说法。
+  says-you-like-it: 这句话只说你喜欢它，不是在点东西。
+  small-word-before-one-thing: 说一个东西的时候，前面要有表示“一个”的词。
+  small-word-before-vowel: 这个小词在元音前面要变。这里要用另外一个形式。
+  more-than-one-needs-ending: 不止一个，所以东西的词要加词尾。
+  question-order: 在问句里，动词放在人或者东西前面。
+  one-verb-too-many: 这里多了一个动词。只留一个就行了。
+  price-not-number: 这是问有几个东西。问价钱要用另外一个疑问词。

@@ -1,0 +1,40 @@
+schema: 1
+unit: a1-u03
+state: checked
+words:
+  en.w.a: 一（个）
+  en.w.two: 两（数数的时候说“二”）
+  en.w.no: 没有（也可以是“不”）
+  en.w.with: 加（牛奶、糖）
+  en.w.for: 给（一个人）
+sentences:
+  en-a1-u03-s03: {meaning: "你在这里吃还是带走？", gloss: [在, 这里, 还是, 带走]}
+  en-a1-u03-s04: {meaning: "我在这里吃。多少钱？", gloss: [在, 这里, 请, 多少, 是, 它]}
+  en-a1-u03-x01: {meaning: "这是你的咖啡。"}
+patterns:
+  en.p.would-like:
+    title: 点东西
+    text: "先说 `I would like`，再说东西。说一个东西的时候，前面用 `a`。后面的词用元音开头，就用 `an`：`a hot tea`，`an iced tea`。说话的时候常常说成 `I'd like`。"
+    watch_out: "`I like coffee` 的意思是“我喜欢咖啡”，不是在点咖啡。"
+  en.p.can-i-have:
+    title: 客气地要东西
+    text: "`Can` 放在问句的开头，在 `I` 前面。中文的“请”放在前面，英语的 `please` 常常放在最后。"
+  en.p.count-ending:
+    title: 说两个或更多的东西
+    text: "英语的数字后面一般不用量词，但是东西的词要加 `-s`：`two coffees`，`ten dollars`。最后的音要说清楚。"
+  en.p.this-or-that:
+    title: 问“这个还是那个”
+    text: "把 `or` 放在两个东西中间：`Hot tea or iced tea?`。中文的“还是”和“或者”在英语里都是 `or`。美国的店员常常问 `For here or to go?`。你可以回答 `For here, please` 或者 `To go, please`。"
+contrast:
+  - id: want
+    learner_says: I want an iced coffee.
+    because: 中文说“我要”很自然。英语的 `I want` 听起来有点硬。
+    say: I would like an iced coffee, please.
+  - id: plural
+    learner_says: Can I have two coffee, please?
+    because: 中文说“两杯咖啡”，“咖啡”不变。英语要加 `-s`。
+    say: Can I have two coffees, please?
+mistakes:
+  en-a1-u03-q01:
+    - {answer: "[I would like | can I have] (a | an) (iced | ice) milk coffee [please]", text: "中文先说“牛奶”，再说“咖啡”。英语把 `with milk` 放在 `coffee` 后面。"}
+culture: "在美国，菜单上的价格一般不包括税。如果有人到桌子旁边为你服务，客人常常多给百分之十五到二十的小费。英国人会问 `Eat in or take away?`"

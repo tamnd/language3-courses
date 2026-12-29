@@ -59,6 +59,16 @@ ideas:
   cold: 冷
   also: 也
   for: 给，为了
+  polite-wish: 礼貌词（说自己想要什么）
+  like: 喜欢
+  before-verb: 小词（放在动词前面）
+  iced: 加冰的
+  egg: 鸡蛋
+  sandwich: 三明治
+  dollar: 美元
+  excuse-me: 不好意思（叫人的时候）
+  new: 新
+  cookie: 饼干
 messages:
   hello-what-to-drink: 你好。你喝什么？
   what-to-eat: 你吃什么？
@@ -81,10 +91,21 @@ messages:
   how-much-is-it: 多少钱？
   i-take-no-money: 我不收钱。
   oh-thank-you: 哎呀，谢谢你！
+  egg-sandwich-please: 请给我一个鸡蛋三明治。
+  price-10-dollars: 十美元。
+  two-coffees-please: 不好意思，请给我两杯咖啡。
+  this-is-hot-iced-coffee-please: 不好意思，这杯是热的。请给我一杯冰咖啡。
+  sorry-i-am-new-here: 对不起！我是新来的。
+  i-am-new-here-too: 我也是新来的！
+  your-iced-coffee-and-two-cookies: 这是你的冰咖啡，还有两块饼干。
+  two-cookies: 两块饼干？
+  one-cookie-each: 一块给你，一块给我！
 situations:
   coffee-from-older-seller: 你二十九岁，老板是四十岁的男人。点一杯冰牛奶咖啡。
   roll-from-younger-seller: 你是二十九岁的女人，卖东西的女孩十六岁。买一个夹东西的面包。
   ask-the-price: 问多少钱。
+  order-iced-milk-coffee: 点一杯冰牛奶咖啡。要说得有礼貌。
+  order-two-coffees: 你和一个朋友在一起。点两杯咖啡。要说得有礼貌。
 task:
   card: 你和一个朋友在一起。给每个人点一杯喝的，再点一样吃的。问多少钱，付钱，然后说谢谢。
   goals:
