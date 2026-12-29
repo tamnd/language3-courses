@@ -69,6 +69,22 @@ ideas:
   excuse-me: 不好意思（叫人的时候）
   new: 新
   cookie: 饼干
+  welcome: 欢迎光临
+  a-drink: 喝的东西
+  food: 吃的东西
+  choose: 选
+  give-me-please: 请给我
+  coffee-with-milk: 牛奶咖啡
+  in-the-shop: 店里
+  yen: 日元
+  hundred: 百
+  black-tea: 红茶
+  do: 做
+  curry-bread: 咖喱面包
+  tasty: 好吃
+  not-needed: 不需要
+  object-word: 宾语助词（在东西后面）
+  choice-word: 选择助词（在选的东西后面）
 messages:
   hello-what-to-drink: 你好。你喝什么？
   what-to-eat: 你吃什么？
@@ -100,12 +116,27 @@ messages:
   your-iced-coffee-and-two-cookies: 这是你的冰咖啡，还有两块饼干。
   two-cookies: 两块饼干？
   one-cookie-each: 一块给你，一块给我！
+  price-500-yen: 五百日元。
+  menu-question: 不好意思，有菜单吗？
+  sugar-question: 有糖吗？
+  sandwich-please: 请给我一个三明治。
+  hot-or-iced: 热的还是冰的？
+  black-tea-and-water-please: 请给我红茶和水。
+  two-hot-coffees-and-sandwich: 请给我两杯热咖啡和一个三明治。
+  sandwich-question: 不好意思，有三明治吗？
+  curry-bread-only: 不好意思，没有。有咖喱面包。
+  curry-bread-please: 请给我一个咖喱面包。
+  and-to-drink: 喝的呢？
+  water-please: 请给我水。
+  tasty-how-much: 很好吃。多少钱？
+  no-money-from-ken: 不用付钱。这是肯送的。
 situations:
   coffee-from-older-seller: 你二十九岁，老板是四十岁的男人。点一杯冰牛奶咖啡。
   roll-from-younger-seller: 你是二十九岁的女人，卖东西的女孩十六岁。买一个夹东西的面包。
   ask-the-price: 问多少钱。
   order-iced-milk-coffee: 点一杯冰牛奶咖啡。要说得有礼貌。
   order-two-coffees: 你和一个朋友在一起。点两杯咖啡。要说得有礼貌。
+  order-two-hot-coffees-and-sandwich: 你和一个朋友在一起。点两杯热咖啡和一个三明治。
 task:
   card: 你和一个朋友在一起。给每个人点一杯喝的，再点一样吃的。问多少钱，付钱，然后说谢谢。
   goals:

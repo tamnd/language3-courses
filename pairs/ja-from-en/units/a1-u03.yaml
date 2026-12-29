@@ -1,0 +1,21 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  ja.p.o-kudasai:
+    title: Ask for a thing
+    text: "Say the thing first, then the small word `を`, then `ください`. A number stands between them: `サンドイッチを一つください`. Put `と` between two things that you order."
+    watch_out: "`と` joins two things. It does not join two sentences."
+  ja.p.wa-arimasu-ka:
+    title: Ask if the shop has a thing
+    text: "Say the thing, then `は`, then `ありますか`. The `か` at the end makes the question. The answer is `あります` for yes and `ありません` for no."
+contrast:
+  - id: number
+    learner_says: 一つサンドイッチをください。
+    because: English puts the number before the thing. In Japanese the number stands after the thing and `を`.
+    say: サンドイッチを一つください。
+  - id: want
+    learner_says: 私はコーヒーが欲しいです。
+    because: English speakers translate `I would like`. In a shop this sounds like a wish and not like an order.
+    say: コーヒーをください。
+culture: "The person in the shop says `いらっしゃいませ` to each guest, and you do not have to answer. Many shops have a small tray next to the till, and you put the money there. People do not give a tip. The price in this unit is only an example."

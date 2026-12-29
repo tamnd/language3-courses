@@ -1,0 +1,281 @@
+schema: 1
+unit: a1-u03
+topic: order-food
+state: checked
+words:
+  - {id: ja.w.hai, text: はい, kind: interjection, means: [yes], unit: a1-u01, readings: {kana: はい, romaji: hai}}
+  - {id: ja.w.sumimasen, text: すみません, kind: interjection, means: [excuse-me-sorry], unit: a1-u01, readings: {kana: すみません, romaji: sumimasen}}
+  - {id: ja.w.arigato, text: ありがとうございます, kind: phrase, means: [thank], unit: a1-u01, readings: {kana: ありがとうございます, romaji: arigatō gozaimasu}}
+  - {id: ja.w.desu, text: です, kind: auxiliary, means: [be], unit: a1-u01, readings: {kana: です, romaji: desu}}
+  - {id: ja.w.ken, text: ケン, kind: name, unit: a1-u01, readings: {kana: ケン, romaji: Ken}}
+  - {id: ja.w.san, text: さん, kind: particle, means: [name-ending], unit: a1-u01, readings: {kana: さん, romaji: san}}
+  - {id: ja.w.wa, text: は, kind: particle, means: [topic-word], unit: a1-u02, readings: {kana: は, romaji: wa}}
+  - {id: ja.w.ka, text: か, kind: particle, means: [question-ending], unit: a1-u02, readings: {kana: か, romaji: ka}}
+  - {id: ja.w.kara, text: から, kind: particle, means: [from], unit: a1-u02, readings: {kana: から, romaji: kara}}
+  - {id: ja.w.irasshaimase, text: いらっしゃいませ, kind: phrase, means: [welcome], readings: {kana: いらっしゃいませ, romaji: irasshaimase}}
+  - {id: ja.w.nomimono, text: 飲み物, kind: noun, means: [a-drink], readings: {kana: のみもの, romaji: nomimono}}
+  - {id: ja.w.tabemono, text: 食べ物, kind: noun, means: [food], readings: {kana: たべもの, romaji: tabemono}}
+  - {id: ja.w.nani, text: 何, kind: question, means: [what], readings: {kana: なに, romaji: nani}}
+  - {id: ja.w.ni, text: に, kind: particle, means: [choice-word], readings: {kana: に, romaji: ni}}
+  - {id: ja.w.shimasu, text: します, kind: verb, means: [choose, do], readings: {kana: します, romaji: shimasu}}
+  - {id: ja.w.o, text: を, kind: particle, means: [object-word], readings: {kana: を, romaji: o}}
+  - {id: ja.w.kudasai, text: ください, kind: phrase, means: [give-me-please], readings: {kana: ください, romaji: kudasai}}
+  - {id: ja.w.arimasu, text: あります, kind: verb, means: [have], forms: [ありません], readings: {kana: あります, romaji: arimasu}}
+  - {id: ja.w.to, text: と, kind: particle, means: [and], readings: {kana: と, romaji: to}}
+  - {id: ja.w.aisu, text: アイス, kind: noun, means: [iced], origin: ice, readings: {kana: アイス, romaji: aisu}}
+  - {id: ja.w.hotto, text: ホット, kind: noun, means: [hot], origin: hot, readings: {kana: ホット, romaji: hotto}}
+  - {id: ja.w.koohii, text: コーヒー, kind: noun, means: [coffee], origin: koffie, readings: {kana: コーヒー, romaji: kōhī}}
+  - {id: ja.w.kafeore, text: カフェオレ, kind: noun, means: [coffee-with-milk], origin: café au lait, readings: {kana: カフェオレ, romaji: kafeore}}
+  - {id: ja.w.koocha, text: 紅茶, kind: noun, means: [black-tea], readings: {kana: こうちゃ, romaji: kōcha}}
+  - {id: ja.w.mizu, text: 水, kind: noun, means: [water], readings: {kana: みず, romaji: mizu}}
+  - {id: ja.w.satoo, text: 砂糖, kind: noun, means: [sugar], readings: {kana: さとう, romaji: satō}}
+  - {id: ja.w.sandoitchi, text: サンドイッチ, kind: noun, means: [sandwich], origin: sandwich, readings: {kana: サンドイッチ, romaji: sandoitchi}}
+  - {id: ja.w.menyuu, text: メニュー, kind: noun, means: [menu], origin: menu, readings: {kana: メニュー, romaji: menyū}}
+  - {id: ja.w.tennai, text: 店内, kind: noun, means: [in-the-shop], readings: {kana: てんない, romaji: tennai}}
+  - {id: ja.w.omochikaeri, text: お持ち帰り, kind: noun, means: [take-away], readings: {kana: おもちかえり, romaji: omochikaeri}}
+  - {id: ja.w.ikura, text: いくら, kind: question, means: [how-much], readings: {kana: いくら, romaji: ikura}}
+  - {id: ja.w.go, text: 五, kind: number, means: [five], readings: {kana: ご, romaji: go}}
+  - {id: ja.w.hyaku, text: 百, kind: number, means: [hundred], readings: {kana: ひゃく, romaji: hyaku}}
+  - {id: ja.w.en, text: 円, kind: noun, means: [yen], readings: {kana: えん, romaji: en}}
+  - {id: ja.w.hitotsu, text: 一つ, kind: number, means: [one], readings: {kana: ひとつ, romaji: hitotsu}}
+  - {id: ja.w.futatsu, text: 二つ, kind: number, means: [two], readings: {kana: ふたつ, romaji: futatsu}}
+  - {id: ja.w.onegaishimasu, text: お願いします, kind: phrase, means: [please], readings: {kana: おねがいします, romaji: onegaishimasu}}
+  - {id: ja.w.kareepan, text: カレーパン, kind: noun, means: [curry-bread], readings: {kana: カレーパン, romaji: karēpan}}
+  - {id: ja.w.oishii, text: おいしい, kind: adjective, means: [tasty], readings: {kana: おいしい, romaji: oishii}}
+  - {id: ja.w.okane, text: お金, kind: noun, means: [money], readings: {kana: おかね, romaji: okane}}
+  - {id: ja.w.irimasen, text: いりません, kind: verb, means: [not-needed], readings: {kana: いりません, romaji: irimasen}}
+  - {id: ja.w.e, text: え, kind: interjection, means: [oh], readings: {kana: え, romaji: e}}
+patterns:
+  - id: ja.p.o-kudasai
+    form: "[thing] を + ([number]) + ください"
+    point: asking-for-things
+    examples: [ja-a1-u03-s02, ja-a1-u03-s10, ja-a1-u03-s12, ja-a1-u03-s14]
+  - id: ja.p.wa-arimasu-ka
+    form: "[thing] は + ありますか"
+    point: yes-no-question
+    examples: [ja-a1-u03-s08, ja-a1-u03-s13]
+  - id: ja.p.nani-ni-shimasu-ka
+    form: "[thing] は + 何にしますか"
+    point: what-question
+    examples: [ja-a1-u03-s01, ja-a1-u03-s09]
+  - id: ja.p.desu-ka-desu-ka
+    form: "[A] ですか、[B] ですか"
+    point: choice-question
+    examples: [ja-a1-u03-s03, ja-a1-u03-s11]
+sentences:
+  - id: ja-a1-u03-s01
+    who: tanaka
+    text: いらっしゃいませ。飲み物は何にしますか。
+    says: hello-what-to-drink
+    words: [いらっしゃいませ, 飲み物, は, 何, に, します, か]
+    readings:
+      kana: [いらっしゃいませ, のみもの, は, なに, に, します, か]
+      romaji: [irasshaimase, nomimono, wa, nani, ni, shimasu, ka]
+  - id: ja-a1-u03-s02
+    who: ken
+    text: アイスカフェオレをください。
+    says: iced-milk-coffee-please
+    words: [アイス, カフェオレ, を, ください]
+    readings:
+      kana: [アイス, カフェオレ, を, ください]
+      romaji: [aisu, kafeore, o, kudasai]
+  - id: ja-a1-u03-s03
+    who: tanaka
+    text: 店内ですか、お持ち帰りですか。
+    says: here-or-take-away
+    words: [店内, です, か, お持ち帰り, です, か]
+    readings:
+      kana: [てんない, です, か, おもちかえり, です, か]
+      romaji: [tennai, desu, ka, omochikaeri, desu, ka]
+  - id: ja-a1-u03-s04
+    who: ken
+    text: 店内です。いくらですか。
+    says: here-how-much
+    words: [店内, です, いくら, です, か]
+    readings:
+      kana: [てんない, です, いくら, です, か]
+      romaji: [tennai, desu, ikura, desu, ka]
+  - id: ja-a1-u03-s05
+    who: tanaka
+    text: 五百円です。
+    says: price-500-yen
+    words: [五, 百, 円, です]
+    readings:
+      kana: [ご, ひゃく, えん, です]
+      romaji: [go, hyaku, en, desu]
+  - id: ja-a1-u03-s06
+    who: ken
+    text: はい、お願いします。
+    says: here-you-are
+    words: [はい, お願いします]
+    readings:
+      kana: [はい, おねがいします]
+      romaji: [hai, onegaishimasu]
+  - id: ja-a1-u03-s07
+    who: tanaka
+    text: ありがとうございます。
+    says: thank-you-very-much
+    words: [ありがとうございます]
+    readings:
+      kana: [ありがとうございます]
+      romaji: [arigatō gozaimasu]
+  - id: ja-a1-u03-s08
+    who: ken
+    text: すみません、メニューはありますか。
+    says: menu-question
+    words: [すみません, メニュー, は, あります, か]
+    readings:
+      kana: [すみません, メニュー, は, あります, か]
+      romaji: [sumimasen, menyū, wa, arimasu, ka]
+  - id: ja-a1-u03-s09
+    who: mai
+    text: 食べ物は何にしますか。
+    says: what-to-eat
+    words: [食べ物, は, 何, に, します, か]
+    readings:
+      kana: [たべもの, は, なに, に, します, か]
+      romaji: [tabemono, wa, nani, ni, shimasu, ka]
+  - id: ja-a1-u03-s10
+    who: ken
+    text: サンドイッチを一つください。
+    says: sandwich-please
+    words: [サンドイッチ, を, 一つ, ください]
+    readings:
+      kana: [サンドイッチ, を, ひとつ, ください]
+      romaji: [sandoitchi, o, hitotsu, kudasai]
+  - id: ja-a1-u03-s11
+    who: mai
+    text: ホットですか、アイスですか。
+    says: hot-or-iced
+    words: [ホット, です, か, アイス, です, か]
+    readings:
+      kana: [ホット, です, か, アイス, です, か]
+      romaji: [hotto, desu, ka, aisu, desu, ka]
+  - id: ja-a1-u03-s12
+    who: ken
+    text: 紅茶と水をください。
+    says: black-tea-and-water-please
+    words: [紅茶, と, 水, を, ください]
+    readings:
+      kana: [こうちゃ, と, みず, を, ください]
+      romaji: [kōcha, to, mizu, o, kudasai]
+  - id: ja-a1-u03-s13
+    who: ken
+    text: 砂糖はありますか。
+    says: sugar-question
+    words: [砂糖, は, あります, か]
+    readings:
+      kana: [さとう, は, あります, か]
+      romaji: [satō, wa, arimasu, ka]
+  - id: ja-a1-u03-s14
+    who: ken
+    text: ホットコーヒーを二つとサンドイッチを一つください。
+    says: two-hot-coffees-and-sandwich
+    words: [ホット, コーヒー, を, 二つ, と, サンドイッチ, を, 一つ, ください]
+    readings:
+      kana: [ホット, コーヒー, を, ふたつ, と, サンドイッチ, を, ひとつ, ください]
+      romaji: [hotto, kōhī, o, futatsu, to, sandoitchi, o, hitotsu, kudasai]
+  - id: ja-a1-u03-x01
+    who: mai
+    text: すみません、サンドイッチはありますか。
+    says: sandwich-question
+    words: [すみません, サンドイッチ, は, あります, か]
+    readings:
+      kana: [すみません, サンドイッチ, は, あります, か]
+      romaji: [sumimasen, sandoitchi, wa, arimasu, ka]
+  - id: ja-a1-u03-x02
+    who: tanaka
+    text: すみません、ありません。カレーパンはあります。
+    says: curry-bread-only
+    words: [すみません, ありません, カレーパン, は, あります]
+    readings:
+      kana: [すみません, ありません, カレーパン, は, あります]
+      romaji: [sumimasen, arimasen, karēpan, wa, arimasu]
+  - id: ja-a1-u03-x03
+    who: mai
+    text: カレーパンを一つください。
+    says: curry-bread-please
+    words: [カレーパン, を, 一つ, ください]
+    readings:
+      kana: [カレーパン, を, ひとつ, ください]
+      romaji: [karēpan, o, hitotsu, kudasai]
+  - id: ja-a1-u03-x04
+    who: tanaka
+    text: 飲み物は？
+    says: and-to-drink
+    words: [飲み物, は]
+    readings:
+      kana: [のみもの, は]
+      romaji: [nomimono, wa]
+  - id: ja-a1-u03-x05
+    who: mai
+    text: 水をください。
+    says: water-please
+    words: [水, を, ください]
+    readings:
+      kana: [みず, を, ください]
+      romaji: [mizu, o, kudasai]
+  - id: ja-a1-u03-x06
+    who: mai
+    text: おいしいです。いくらですか。
+    says: tasty-how-much
+    words: [おいしい, です, いくら, です, か]
+    readings:
+      kana: [おいしい, です, いくら, です, か]
+      romaji: [oishii, desu, ikura, desu, ka]
+  - id: ja-a1-u03-x07
+    who: tanaka
+    text: お金はいりません。ケンさんからです。
+    says: no-money-from-ken
+    words: [お金, は, いりません, ケン, さん, から, です]
+    readings:
+      kana: [おかね, は, いりません, ケン, さん, から, です]
+      romaji: [okane, wa, irimasen, Ken, san, kara, desu]
+  - id: ja-a1-u03-x08
+    who: mai
+    text: え、ありがとうございます！
+    says: oh-thank-you
+    words: [え, ありがとうございます]
+    readings:
+      kana: [え, ありがとうございます]
+      romaji: [e, arigatō gozaimasu]
+questions:
+  - id: ja-a1-u03-q01
+    asks: order-iced-milk-coffee
+    of: ja-a1-u03-s02
+    answers:
+      - "[すみません] (アイス | アイスの | 冷たい | つめたい) (カフェオレ | カフェラテ | ミルクコーヒー) [を] [一つ | ひとつ | 1つ | 一杯 | 1杯] (ください | 下さい | お願いします | おねがいします)"
+      - "[すみません] (カフェオレ | カフェラテ) (をアイスで | アイスで) [一つ | ひとつ | 1つ] [ください | 下さい | お願いします | おねがいします]"
+      - "アイス (カフェオレ | カフェラテ) (で [お願いします | おねがいします] | にします | をいただけますか | を一つもらえますか)"
+      - "~ [私は | わたしは] アイス (カフェオレ | カフェラテ) が (ほしい | 欲しい) [です] :: other-way-more-common"
+      - "! ください [を] アイス (カフェオレ | カフェラテ) [を] :: please-give-me-at-end"
+    right: [アイスカフェオレをください, アイスカフェラテをお願いします, "すみません、アイスカフェオレを一つください", カフェオレをアイスでお願いします]
+    wrong: [ホットカフェオレをください, くださいアイスカフェオレ, カフェオレ, アイスカフェオレはありますか]
+  - id: ja-a1-u03-q02
+    asks: order-two-hot-coffees-and-sandwich
+    of: ja-a1-u03-s14
+    answers:
+      - "[すみません] (ホットコーヒー | ホット | 温かいコーヒー) [を] (二つ | ふたつ | 2つ | 二杯) [と] サンドイッチ [を] (一つ | ひとつ | 1つ) (ください | 下さい | お願いします | おねがいします)"
+      - "[すみません] サンドイッチ [を] (一つ | ひとつ | 1つ) と (ホットコーヒー | ホット | 温かいコーヒー) [を] (二つ | ふたつ | 2つ | 二杯) (ください | 下さい | お願いします | おねがいします)"
+      - "~ (二つ | ふたつ | 2つ) のホットコーヒーと (一つ | ひとつ | 1つ) のサンドイッチを (ください | 下さい | お願いします | おねがいします) :: other-way-more-common"
+      - "! (二つ | ふたつ | 2つ) ホットコーヒーと (一つ | ひとつ | 1つ) サンドイッチを (ください | 下さい | お願いします | おねがいします) :: number-after-thing"
+    right: [ホットコーヒーを二つとサンドイッチを一つください, "すみません、ホットを二つとサンドイッチを一つください", "ホットコーヒー二つ、サンドイッチ一つお願いします", サンドイッチを一つとホットコーヒーを2つください]
+    wrong: [ホットコーヒーを一つとサンドイッチを二つください, 二つホットコーヒーと一つサンドイッチをください, アイスコーヒーを二つとサンドイッチを一つください]
+  - id: ja-a1-u03-q03
+    asks: ask-the-price
+    answers:
+      - "[すみません] [これは | これ | 全部で | ぜんぶで] (いくら | おいくら | 幾ら) (ですか | でしょうか | になりますか)"
+      - "~ [これ | 全部で | ぜんぶで] いくら :: for-friends"
+      - "~ [全部で | ぜんぶで] (何円 | なんえん) (ですか | になりますか) :: other-way-more-common"
+    right: [いくらですか, "すみません、いくらですか", 全部でいくらですか, おいくらですか]
+    wrong: [何ですか, いくつですか, いくら円ですか]
+scene:
+  place: a small bakery in Osaka with three tables and a counter
+  lines: [ja-a1-u03-s01, ja-a1-u03-s02, ja-a1-u03-s03, ja-a1-u03-s04, ja-a1-u03-s05, ja-a1-u03-s06, ja-a1-u03-s07]
+story:
+  title: カレーパンを一つ
+  lines: [ja-a1-u03-x01, ja-a1-u03-x02, ja-a1-u03-x03, ja-a1-u03-x04, ja-a1-u03-x05, ja-a1-u03-x06, ja-a1-u03-x07, ja-a1-u03-x08]
+sound: ja.s.double-consonant
+task:
+  model:
+    - [ja-a1-u03-s01, ja-a1-u03-s14, ja-a1-u03-s03, ja-a1-u03-s04, ja-a1-u03-s05, ja-a1-u03-s06, ja-a1-u03-s07]
