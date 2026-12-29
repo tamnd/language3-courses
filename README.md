@@ -6,7 +6,7 @@ Language 3.0 is a free and open way to learn a language. It has a path of small 
 
 ## State
 
-The first milestone puts six languages and one sample unit for each of them into this repository. No course is open to learners yet: a unit opens when a named native reader has read it. For Esperanto and Latin the reader is an expert, because these languages have few or no native speakers.
+The first milestone puts six languages and one sample unit for each of them into this repository. The sample units pass the checks of the program, but no native reader and no teacher has read them yet. No course is open to learners yet: a unit opens when a named native reader has read it. For Esperanto and Latin the reader is an expert, because these languages have few or no native speakers.
 
 ## How a course is made
 
