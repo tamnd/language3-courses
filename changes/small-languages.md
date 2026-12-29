@@ -1,0 +1,1 @@
+- Added: A language can say that experts read its units, and that each word needs evidence. This is for languages with few or no native speakers, as Latin and Esperanto.

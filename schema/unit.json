@@ -142,6 +142,18 @@
               "minLength": 1
             }
           },
+          "evidence": {
+            "description": "Where a person can see that the word exists: a dictionary or an old text, as `Lewis and Short, vinum`. It is a fact and not a copied text, so it needs no licence.",
+            "type": "string",
+            "minLength": 1
+          },
+          "made": {
+            "description": "How the word came to the language, when this is not plain: `built` from known parts by the rules of the language, or `new` when people made it in our time, as `cafea` in Latin. The app shows it to the learner.",
+            "enum": [
+              "built",
+              "new"
+            ]
+          },
           "source": {
             "description": "Where the text comes from: `own`, or the name and the number in an open source, as `tatoeba:1234567`.",
             "type": "string",
