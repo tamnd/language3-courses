@@ -76,6 +76,16 @@
         }
       },
       "additionalProperties": false
+    },
+    "terms": {
+      "description": "The words for the names between `[` and `]`, as `thing`.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
     }
   }
 }

@@ -65,7 +65,7 @@
             ]
           },
           "items": {
-            "description": "The sounds, as they are written.",
+            "description": "The sounds, as they are written. A name between `[` and `]`, as `[short]`, is an id of `terms` in `core/points.yaml`.",
             "type": "array",
             "items": {
               "type": "string",

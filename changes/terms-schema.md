@@ -1,0 +1,1 @@
+- Added: The group `terms` in the schemas of `core/points.yaml` and `texts/points.yaml`. It has the names between `[` and `]` in a pattern or a contrast of sounds, so each learner reads them in their own language.

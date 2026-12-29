@@ -7,3 +7,4 @@ grammar:
       thing-please: Say the thing first.
 sounds: {flat-u: A sound like `u` with flat lips.}
 notes: {you-give: The sentence says that the learner gives the thing.}
+terms: {thing: The thing that a person wants or talks about.}

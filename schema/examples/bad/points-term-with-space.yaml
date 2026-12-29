@@ -1,0 +1,6 @@
+# expect: 'a thing' does not match any of the regexes
+schema: 1
+grammar: {}
+sounds: {}
+notes: {}
+terms: {a thing: The thing that a person wants.}

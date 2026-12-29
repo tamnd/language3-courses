@@ -70,6 +70,17 @@
         }
       },
       "additionalProperties": false
+    },
+    "terms": {
+      "description": "Names that stand between `[` and `]` in the form of a pattern or in a contrast of sounds, as `[thing]`. Each group of learners has its own words for them.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
     }
   }
 }
