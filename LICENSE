@@ -1,0 +1,7 @@
+The licence of language3-courses
+
+1. The folders schema/ and scripts/ and the files in .github/ are under the MIT licence. See LICENSE-CODE.
+
+2. The course data is everything in the folders languages/, pairs/, shared/ and bridge/. The licence of the course data is not chosen yet. Until it is chosen, all rights in the course data are reserved. You can read the data and report errors.
+
+The plan is the Creative Commons Attribution 4.0 International licence (CC BY 4.0). This choice cannot be taken back, so the owner makes it in an issue of this repository before the first release of a course.
