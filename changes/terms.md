@@ -1,3 +1,0 @@
-- Added: The names between `[` and `]` in patterns and contrasts of sounds are ids of `terms`, with words in English, Vietnamese and Chinese. A reader sees `[đồ vật]` or `[东西]` and not `[thing]`.
-- Changed: The stress of Latin has two names, for a long and a short syllable before the last one, so each example has its name.
-- Changed: The checks use `lhb` 0.0.5.
