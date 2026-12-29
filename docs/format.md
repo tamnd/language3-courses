@@ -21,14 +21,14 @@ So the work grows with the number of languages, and not with the number of pairs
 
 | File | Schema | Content |
 | --- | --- | --- |
-| `core/points.yaml` | [points](../schema/points.json) | Points of grammar with their possible values, kinds of sounds, and notes about answers |
+| `core/points.yaml` | [points](../schema/points.json) | Points of grammar with their possible values, kinds of sounds, notes about answers, and names for the places in a pattern |
 | `core/topics/<topic>.yaml` | [topic](../schema/topic.json) | The ideas, the messages, the situations and the task of one topic |
 | `languages/<code>/language.yaml` | [language](../schema/language.json) | The rules of the language: letters, spaces, marks, readings, and its value for each point of grammar |
 | `languages/<code>/sounds.yaml` | [sounds](../schema/sounds.json) | The sounds that need practice |
 | `languages/<code>/plan.yaml` | [plan](../schema/plan.json) | The units of each level, and the people of the story |
 | `languages/<code>/units/<unit>.yaml` | [unit](../schema/unit.json) | One unit: words, patterns, sentences, questions with answers, scene, story, task |
 | `languages/<code>/texts/course.yaml` | [texts-course](../schema/texts-course.json) | For learners who speak this language: the title of a course and the names of the languages |
-| `languages/<code>/texts/points.yaml` | [texts-points](../schema/texts-points.json) | For these learners: the explanations of grammar, sounds and notes |
+| `languages/<code>/texts/points.yaml` | [texts-points](../schema/texts-points.json) | For these learners: the explanations of grammar, sounds and notes, and the words for the names |
 | `languages/<code>/texts/topics/<topic>.yaml` | [texts-topic](../schema/texts-topic.json) | For these learners: one text for each idea, message and situation |
 | `pairs/<pair>/course.yaml` | [course](../schema/course.json) | Optional: better texts for one pair |
 | `pairs/<pair>/units/<unit>.yaml` | [pair-unit](../schema/pair-unit.json) | Optional: better texts, common mistakes and a note about culture for one pair |
@@ -82,6 +82,10 @@ Vietnamese has tone marks, Chinese has no spaces, and Japanese has three scripts
 
 If your language needs a rule that no field can express, open an issue and give three sentences that go wrong. The new field gets a name that says what it does, and not the name of the language.
 
+## Names in brackets
+
+A pattern has places, as `cho + [person] + [thing]`. A contrast of sounds can need a name too, as `[short]` and `[long]`. The name between `[` and `]` is an id from the group `terms` of `core/points.yaml`. Each group of learners has its own words for these ids, so a Vietnamese reader does not see an English word there. Use an id again when you can. A new id needs one short text in each folder of texts.
+
 ## Ids
 
 | Kind | Example |
@@ -92,7 +96,7 @@ If your language needs a rule that no field can express, open an issue and give 
 | Unit | `a1-u03` |
 | Sentence | `vi-a1-u03-s02`, or `vi-a1-u03-x01` for a sentence that is only in the story |
 | Question | `vi-a1-u03-q01` |
-| Idea, message, situation, point, note | `tea-please`, with small letters, numbers and `-` |
+| Idea, message, situation, point, note, name in brackets | `tea-please`, with small letters, numbers and `-` |
 
 An id never changes and is never used again, because the progress of a learner points to it. When a record goes away, its id goes to `retired.csv` with the reason.
 
