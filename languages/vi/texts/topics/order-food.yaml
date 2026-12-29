@@ -94,6 +94,9 @@ ideas:
   not-needed: không cần
   object-word: từ chỉ đối tượng (sau món đồ)
   choice-word: từ chỉ lựa chọn (sau món được chọn)
+  honey: mật ong
+  as-coin: đồng xu (đồng `as` của La Mã)
+  hey: này (để gọi ai đó)
 messages:
   hello-what-to-drink: "Xin chào. Bạn uống gì?"
   what-to-eat: "Bạn ăn gì?"
@@ -152,6 +155,21 @@ messages:
   water-please: Cho tôi nước.
   tasty-how-much: "Ngon quá. Bao nhiêu tiền?"
   no-money-from-ken: Không cần trả tiền. Đây là quà của Ken.
+  wine-please: Cho tôi rượu vang.
+  wine-with-or-without-water: "Bạn uống rượu vang pha nước hay không pha nước?"
+  without-water-how-much: "Không pha nước. Bao nhiêu tiền?"
+  price-4-coins: Bốn đồng xu.
+  bread-with-cheese-please: Cho tôi bánh mì với phô mai.
+  hot-or-cold-water: "Bạn uống nước nóng hay nước lạnh?"
+  cold-water-please: Cho tôi nước lạnh.
+  how-much-is-the-bread: "Bánh mì giá bao nhiêu?"
+  bread-costs-2-coins: Bánh mì giá hai đồng xu.
+  hot-wine-cold-water-and-bread-please: "Cho tôi rượu vang nóng, nước lạnh và bánh mì."
+  here-are-wine-and-bread: Rượu vang và bánh mì với phô mai đây.
+  hey-syra-it-is-water: "Này, Syra! Đây không phải rượu vang. Đây là nước!"
+  livia-is-drinking-the-wine: "Nước à? Livia đang uống rượu vang đó!"
+  hot-wine-with-honey-question: "Bạn uống rượu vang nóng với mật ong không?"
+  yes-please-how-much: "Có. Bao nhiêu tiền?"
 situations:
   coffee-from-older-seller: Bạn 29 tuổi. Người bán là một người đàn ông 40 tuổi. Bạn gọi một cà phê sữa đá.
   roll-from-younger-seller: Bạn là một phụ nữ 29 tuổi. Người bán là một cô gái 16 tuổi. Bạn gọi một ổ bánh mì.
@@ -161,6 +179,8 @@ situations:
   order-coffee-with-milk: Bạn đang ở trong quán. Bạn gọi một cà phê sữa.
   ask-for-cake: Bạn đang ở trong quán. Bạn hỏi quán có bánh ngọt không.
   order-two-hot-coffees-and-sandwich: Bạn đi cùng một người bạn. Bạn gọi hai cà phê nóng và một bánh mì kẹp.
+  order-cold-water: Bạn gọi nước lạnh.
+  order-bread-with-cheese: Bạn gọi bánh mì với phô mai.
 task:
   card: "Bạn đi cùng một người bạn. Bạn gọi cho mỗi người một đồ uống và gọi một món ăn. Bạn hỏi giá, trả tiền và cảm ơn."
   goals:

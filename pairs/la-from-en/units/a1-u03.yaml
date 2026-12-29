@@ -1,0 +1,38 @@
+schema: 1
+unit: a1-u03
+state: checked
+words:
+  la.w.ego: "I, me, to me"
+  la.w.agere: to do, to give (thanks)
+patterns:
+  la.p.da-mihi:
+    title: Ask for a thing
+    text: "Say `dā mihi`, then the thing with `-m` at the end: `Dā mihi aquam.` It means `give me`, and it is not rude. Add `quaesō` for `please`. A describing word gets the ending too: `aquam frīgidam`."
+    watch_out: "`Aqua` becomes `aquam`, and `pānis` becomes `pānem`. `Vīnum` has the `-m` from the start, so it does not change here."
+  la.p.an-or:
+    title: Ask `this or that`
+    text: "Start with `vīsne`, which means `do you want`. Put `an` between the two things. The ending `-ne` on `vīs` makes the question."
+    watch_out: "To say yes, say the verb again: `Volō` means `I want it`. To say no, say `Nōlō`. Use `an` only in a question."
+  la.p.cum-sine:
+    title: Say `with` or `without`
+    text: "Put `cum` (with) or `sine` (without) before the thing. The ending of the thing changes: `aqua` becomes `aquā`, `cāseus` becomes `cāseō`, and `mel` becomes `melle`. There is no `-m` here."
+    watch_out: "The `ā` in `cum aquā` is long. Most Latin texts do not write the mark, so there you see `aqua` for both forms."
+  la.p.quanti:
+    title: Ask the price
+    text: "Put `quantī` at the start. It means `for how much`: `Quantī cōnstat pānis?` The coins in the answer have the ending `-bus`: `duōbus assibus`, for two coins. `Quattuor` does not change."
+    watch_out: "`Quantum` also means `how much`, but it asks for an amount and not for a price."
+mistakes:
+  la-a1-u03-q01:
+    - {answer: "[quaesō] dā mē (aquam | aqua) (frīgidam | frīgida) [quaesō]", text: "English uses `me` here. In Latin `mē` is another form, and `to me` is `mihi`."}
+  la-a1-u03-q02:
+    - {answer: "[quaesō] dā mē pānem cum cāseō [quaesō]", text: "English uses `me` here. In Latin `mē` is another form, and `to me` is `mihi`."}
+contrast:
+  - id: object-ending
+    learner_says: Dā mihi aqua.
+    because: An English word does not change when it is the object.
+    say: Dā mihi aquam.
+  - id: ending-after-with
+    learner_says: Dā mihi pānem cum cāseum.
+    because: English has no endings after `with`. In Latin `cum` needs an ending that is not `-m`.
+    say: Dā mihi pānem cum cāseō.
+culture: "Romans often mixed wine with water, and some people looked down on wine without water. They also drank hot water, and hot wine with water. There was no coffee, tea or sugar, and people used honey to make things sweet. An `as` was a coin of low value. The tavern in this unit is not a real place, and the prices are only examples."
