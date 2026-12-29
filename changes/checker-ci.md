@@ -1,1 +1,0 @@
-- Added: The CI runs `lhb check` on all course files, so a mistake in the data stops a merge.

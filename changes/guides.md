@@ -1,3 +1,0 @@
-- Added: A guide to add a language, with a real value for each field of `language.yaml`.
-- Added: A guide to open all courses for people who speak one more language.
-- Changed: A point of grammar in `language.yaml` can have the value `?` while nobody has chosen a value.
