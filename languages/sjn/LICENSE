@@ -1,0 +1,18 @@
+The licence of the Sindarin course of Language 3.0
+
+1. Our own text in this folder and in the folders pairs/sjn-from-en/, pairs/sjn-from-vi/ and pairs/sjn-from-zh/ is under the Creative Commons Attribution-ShareAlike 4.0 International licence.
+
+SPDX name: CC-BY-SA-4.0
+Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Our own text is the sentences, the scene, the story, the questions, the answers, the plan, the people and the explanations. When you use it, name "Language 3.0" and this licence, say what you changed, and share your version under the same licence.
+
+2. The licence covers our own work only. Many Sindarin words come from the works of J.R.R. Tolkien. We do not own these words, the language or the names of his works, and this licence gives you no rights in them. We copied no sentence, poem, name, map or event from his books.
+
+3. This course is not official. The Tolkien Estate has not approved it and has no part in it.
+
+4. The word data that we used:
+
+- Eldamo, an Elvish lexicon, version 0.8.14, by Paul Strack. Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. Source: https://pfstrack.github.io/eldamo/. We took the forms of the words, their status and the page references. We wrote the meanings and the explanations again in our own words.
+
+- The grammar pages at https://sindarin.elvish.nz/ helped us to check the grammar. We copied no text from them.

@@ -1,0 +1,37 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  sjn.p.anno-annin:
+    title: Gọi một món
+    text: "Bạn nói `anno`, rồi món đồ, rồi `annin`: `Anno nen annin.` Câu này có nghĩa là “cho tôi nước”. Khi gọi cho cả nhóm, bạn nói `ammen`, tức là “cho chúng tôi”. Bạn thêm `listo` để nói “làm ơn”. Từ miêu tả đứng sau món đồ như trong tiếng Việt: `nen ring` là “nước lạnh”."
+    watch_out: "`Annin` là một từ và đã có nghĩa là “cho tôi”. Chúng tôi không tìm thấy từ “làm ơn” trong các văn bản của Tolkien. `Listo` là từ do người hâm mộ tạo ra trong thời nay."
+  sjn.p.first-sound:
+    title: Đổi âm đầu của từ
+    text: "Từ chỉ món đồ nhận hành động thì đổi âm đầu. Vì vậy sau `anno`, `bast` thành `vast` và `cûr` thành `gûr`. Sau `penin`, tức là “tôi không có”, `celeb` thành `geleb`. Từ `a` (và) làm đổi theo cách khác: `cûr` thành `chûr`."
+    watch_out: "`Nen` không bao giờ đổi. `Bast` và `glî` không đổi khi đứng sau `a`. Khi không có động từ ở trước, từ giữ nguyên âm đầu: `Sí celeb.`"
+  sjn.p.egor:
+    title: Hỏi “cái này hay cái kia”
+    text: "Bạn đặt `egor` giữa hai thứ, giống như “hay”: `Herw egor nen?` Bạn lên giọng ở cuối câu để làm thành câu hỏi. Bạn có thể thêm `a nen` (và nước) hoặc `ben nen` (không có nước)."
+    watch_out: "`Egor` dùng được cả trong câu hỏi và trong câu thường, như “hay” và “hoặc”."
+  sjn.p.man-annon:
+    title: Hỏi phải đưa gì
+    text: "`Man` có nghĩa là “gì” và đứng ở đầu câu. `Annon` có nghĩa là “tôi đưa”. Chủ nhà hỏi `Man annon allen?`, tức là “tôi đưa gì cho bạn?”. Khách hỏi giá bằng câu `Man annon?`, tức là “tôi phải đưa gì?”."
+    watch_out: "Chúng tôi không tìm thấy từ có nghĩa là “giá” trong các văn bản về sau của Tolkien, nên khóa học hỏi giá theo cách này. Đây là lựa chọn của chúng tôi, không phải một câu có sẵn."
+mistakes:
+  sjn-a1-u03-q01:
+    - {answer: "[listo] anno nin nen ring [listo]", text: "Từ “tôi” trong tiếng Việt không bao giờ đổi. Ở đây “cho tôi” là một từ riêng: `annin`."}
+  sjn-a1-u03-q02:
+    - {answer: "[listo] anno nin vast a chûr [listo]", text: "Từ “tôi” trong tiếng Việt không bao giờ đổi. Ở đây “cho tôi” là một từ riêng: `annin`."}
+  sjn-a1-u03-q03:
+    - {answer: "annon man", text: "Tiếng Việt đặt “gì” ở cuối câu. Ở đây `man` đứng ở đầu câu."}
+contrast:
+  - id: first-sound-after-verb
+    learner_says: Anno bast annin.
+    because: Từ trong tiếng Việt không bao giờ đổi âm đầu.
+    say: Anno vast annin.
+  - id: what-at-the-start
+    learner_says: "Annon man?"
+    because: Tiếng Việt đặt “gì” sau động từ.
+    say: "Man annon?"
+culture: "Ngôi nhà và những người trong bài này do chúng tôi nghĩ ra, không có trong sách của Tolkien. Các văn bản của ông có từ cho nước, bánh mì, rượu vang và bạc. Những từ cho phô mai, mật ong và ấm lấy từ các giai đoạn cũ hơn của ngôn ngữ này. Chúng tôi không tìm thấy từ cho cà phê trong các văn bản đó. Những từ Sindarin cho đồng xu ở đó là tên tiền của một nước trong sách, nên khách ở đây trả bằng bạc hoặc bằng một bài hát. `Annon allen` (cảm ơn) và `listo` (làm ơn) là những từ do người hâm mộ tạo ra. Trong văn bản của Tolkien, `suilad` là danh từ có nghĩa là “lời chào”, và người thời nay dùng nó để nói “xin chào”."

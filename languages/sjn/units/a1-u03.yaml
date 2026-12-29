@@ -1,0 +1,120 @@
+# The word data is from Eldamo 0.8.14 by Paul Strack (CC BY 4.0, https://pfstrack.github.io/eldamo/). `evidence` gives the entry there and the page in the works of Tolkien, as Eldamo writes it: `PE17/52` is Parma Eldalamberon 17, page 52. All sentences are our own.
+# A word with no `made` is in a text of Tolkien in this form. `built` is a word that people of today adapt from an older stage or make from known parts. `new` is a word that people of today made.
+schema: 1
+unit: a1-u03
+topic: order-food
+state: checked
+words:
+  - {id: sjn.w.suilad, text: suilad, kind: interjection, means: [hello], unit: a1-u01, evidence: "Eldamo, suilad, a noun for a greeting (SD/129). People of today say it for hello"}
+  - {id: sjn.w.mellon, text: mellon, kind: noun, means: [friend], unit: a1-u01, evidence: "Eldamo, mellon (LotR, PE17/41)"}
+  - {id: sjn.w.man, text: man, kind: question, means: [what], evidence: "Eldamo, man (VT50/21)"}
+  - {id: sjn.w.anna, text: anna, kind: verb, means: [give], forms: [anno, annon], evidence: "Eldamo, anna- (VT44/21 has anno)"}
+  - {id: sjn.w.annin, text: annin, kind: pronoun, means: [to-me], evidence: "Eldamo, annin (PE17/147)"}
+  - {id: sjn.w.ammen, text: ammen, kind: pronoun, means: [to-us], evidence: "Eldamo, ammen (LotR, VT44/21)"}
+  - {id: sjn.w.allen, text: allen, kind: pronoun, means: [to-you], made: built, origin: "an and le", evidence: "Eldamo, Neo-Sindarin table of pronouns, *allen. Its parts are in texts of Tolkien: an (LotR) and le (PE17/26)"}
+  - {id: sjn.w.annon-allen, text: annon allen, kind: phrase, means: [thank], made: new, origin: "annon and allen", evidence: "Eldamo, Neo-Sindarin anna- (to thank), made by Elaran in 2018"}
+  - {id: sjn.w.listo, text: listo, kind: interjection, means: [please], made: new, evidence: "Eldamo, Neo-Sindarin listo, made by Elaran"}
+  - {id: sjn.w.nen, text: nen, kind: noun, means: [water], evidence: "Eldamo, nen (PE17/52)"}
+  - {id: sjn.w.herw, text: herw, kind: noun, means: [wine], evidence: "Eldamo, herw (PE23/139)"}
+  - {id: sjn.w.bast, text: bast, kind: noun, means: [bread], forms: [vast], evidence: "Eldamo, bast (PE17/144 has vast)"}
+  - {id: sjn.w.cur, text: cûr, kind: noun, means: [cheese], forms: [chûr, gûr], made: built, origin: "cûr in Gnomish and corn in Early Noldorin, two older stages", evidence: "Eldamo, Neo-Sindarin cûr, from Gnomish cûr (GL/28)"}
+  - {id: sjn.w.gli, text: glî, kind: noun, means: [honey], made: built, origin: "glî in Noldorin, an older stage", evidence: "Eldamo, Noldorin glî (Ety/LIS)"}
+  - {id: sjn.w.ring, text: ring, kind: adjective, means: [cold], evidence: "Eldamo, ring (VT42/14)"}
+  - {id: sjn.w.laug, text: laug, kind: adjective, means: [warm], made: built, origin: "lhaug in Noldorin, an older stage", evidence: "Eldamo, Neo-Sindarin laug, from Noldorin lhaug (Ety/LAW)"}
+  - {id: sjn.w.a, text: a, kind: conjunction, means: [and], evidence: "Eldamo, a (PE17/41)"}
+  - {id: sjn.w.egor, text: egor, kind: conjunction, means: [or], evidence: "Eldamo, egor (SD/129)"}
+  - {id: sjn.w.ben, text: ben, kind: preposition, means: [without], evidence: "Eldamo, pen, with the form ben (PE17/34)"}
+  - {id: sjn.w.si, text: sí, kind: adverb, means: [here], evidence: "Eldamo, sí (PE17/27)"}
+  - {id: sjn.w.celeb, text: celeb, kind: noun, means: [silver], forms: [geleb], evidence: "Eldamo, celeb (PE17/36)"}
+  - {id: sjn.w.pen, text: pen, kind: verb, means: [have-not], forms: [penin], evidence: "Eldamo, pen- (PE17/144 has penim)"}
+  - {id: sjn.w.baw, text: baw, kind: interjection, means: ["no"], evidence: "Eldamo, baw (PE17/143, WJ/371)"}
+  - {id: sjn.w.ma, text: ma, kind: interjection, means: [good], evidence: "Eldamo, ma (PE17/162)"}
+  - {id: sjn.w.linna, text: linna, kind: verb, means: [sing], forms: [linno, linnon], evidence: "Eldamo, linna- (LB/354 has linnon)"}
+patterns:
+  - id: sjn.p.anno-annin
+    form: "Anno [thing] annin"
+    point: asking-for-things
+    examples: [sjn-a1-u03-s02, sjn-a1-u03-s04, sjn-a1-u03-s14, sjn-a1-u03-s15]
+  - id: sjn.p.first-sound
+    form: "bast, vast"
+    point: who-does-what
+    examples: [sjn-a1-u03-s04, sjn-a1-u03-s14]
+  - id: sjn.p.egor
+    form: "[A] egor [B]?"
+    point: choice-question
+    examples: [sjn-a1-u03-s03, sjn-a1-u03-s10, sjn-a1-u03-s12, sjn-a1-u03-s16]
+  - id: sjn.p.man-annon
+    form: "Man annon?"
+    point: what-question
+    examples: [sjn-a1-u03-s01, sjn-a1-u03-s06]
+sentences:
+  - {id: sjn-a1-u03-s01, who: savel, text: "Suilad. Man annon allen?", says: hello-what-can-i-give-you, words: [suilad, man, annon, allen]}
+  - {id: sjn-a1-u03-s02, who: toren, text: "Anno nen ring annin, listo.", says: cold-water-please, words: [anno, nen, ring, annin, listo]}
+  - {id: sjn-a1-u03-s03, who: savel, text: "Bast a chûr egor bast a glî?", says: bread-with-cheese-or-honey, words: [bast, a, chûr, egor, bast, a, glî]}
+  - {id: sjn-a1-u03-s04, who: toren, text: "Anno vast a glî annin, listo.", says: bread-with-honey-please, words: [anno, vast, a, glî, annin, listo]}
+  - {id: sjn-a1-u03-s05, who: savel, text: "Sí nen, a bast a glî.", says: here-are-water-bread-and-honey, words: [sí, nen, a, bast, a, glî]}
+  - {id: sjn-a1-u03-s06, who: toren, text: "Man annon?", says: how-much-is-it, words: [man, annon]}
+  - {id: sjn-a1-u03-s07, who: savel, text: "Celeb, listo.", says: silver-please, words: [celeb, listo]}
+  - {id: sjn-a1-u03-s08, who: toren, text: Sí celeb., says: here-you-are, words: [sí, celeb]}
+  - {id: sjn-a1-u03-s09, who: savel, text: Annon allen., says: thank-you, words: [annon allen]}
+  - {id: sjn-a1-u03-s10, who: neda, text: "Herw egor nen?", says: wine-or-water, words: [herw, egor, nen]}
+  - {id: sjn-a1-u03-s11, who: toren, text: "Herw a nen, listo.", says: wine-and-water-please, words: [herw, a, nen, listo]}
+  - {id: sjn-a1-u03-s12, who: neda, text: "Herw a nen, egor herw ben nen?", says: wine-with-or-without-water, words: [herw, a, nen, egor, herw, ben, nen]}
+  - {id: sjn-a1-u03-s13, who: toren, text: "Herw ben nen, listo.", says: wine-without-water-please, words: [herw, ben, nen, listo]}
+  - {id: sjn-a1-u03-s14, who: toren, text: "Anno vast a chûr annin, listo.", says: bread-with-cheese-please, words: [anno, vast, a, chûr, annin, listo]}
+  - {id: sjn-a1-u03-s15, who: toren, text: "Anno nen ammen, listo.", says: water-for-us-please, words: [anno, nen, ammen, listo]}
+  - {id: sjn-a1-u03-s16, who: neda, text: "Nen ring egor nen laug?", says: cold-or-warm-water, words: [nen, ring, egor, nen, laug]}
+  - {id: sjn-a1-u03-x01, who: toren, text: "Suilad. Penin geleb.", says: hello-i-have-no-silver, words: [suilad, penin, geleb]}
+  - {id: sjn-a1-u03-x02, who: savel, text: "Suilad, mellon. Man annon allen?", says: hello-friend-what-can-i-give-you, words: [suilad, mellon, man, annon, allen]}
+  - {id: sjn-a1-u03-x03, who: toren, text: "Nen, listo.", says: water-please, words: [nen, listo]}
+  - {id: sjn-a1-u03-x04, who: savel, text: Sí nen ring a bast., says: here-are-cold-water-and-bread, words: [sí, nen, ring, a, bast]}
+  - {id: sjn-a1-u03-x05, who: toren, text: "Annon allen! Man annon?", says: thanks-how-much, words: [annon allen, man, annon]}
+  - {id: sjn-a1-u03-x06, who: savel, text: "Baw! Linno ammen.", says: no-sing-for-us, words: [baw, linno, ammen]}
+  - {id: sjn-a1-u03-x07, who: toren, text: "Ma! Linnon allen.", says: good-i-sing-for-you, words: [ma, linnon, allen]}
+  - {id: sjn-a1-u03-x08, who: savel, text: "Ma! Sí herw allen.", says: good-here-is-wine-for-you, words: [ma, sí, herw, allen]}
+questions:
+  - id: sjn-a1-u03-q01
+    asks: order-cold-water
+    of: sjn-a1-u03-s02
+    answers:
+      - "[listo] anno nen ring [annin | enni] [listo | mellon]"
+      - "[listo] anno (annin | enni) nen ring [listo | mellon]"
+      - "[listo] nen ring [annin | enni] [listo | mellon]"
+      - "~ [listo] aníron nen ring [listo | mellon] :: other-way-more-common"
+      - "! [listo] [anno] ring nen [annin | enni] [listo | mellon] :: describing-word-order"
+      - "! [listo] anno annin ring nen [listo | mellon] :: describing-word-order"
+      - "! annon nen ring [annin | allen] [listo | mellon] :: you-give"
+    right: ["Anno nen ring annin, listo", "Anno annin nen ring", "Nen ring, listo", "Listo, anno nen ring annin"]
+    wrong: ["Anno ring nen annin", "Anno nen laug annin, listo", "Annon nen ring allen", "Nen"]
+  - id: sjn-a1-u03-q02
+    asks: order-bread-with-cheese
+    of: sjn-a1-u03-s14
+    answers:
+      - "[listo] anno (vast a chûr | gûr a bast) [annin | enni] [listo | mellon]"
+      - "[listo] anno (annin | enni) (vast a chûr | gûr a bast) [listo | mellon]"
+      - "[listo] (bast a chûr | cûr a bast) [annin | enni] [listo | mellon]"
+      - "~ [listo] aníron (vast a chûr | gûr a bast) [listo | mellon] :: other-way-more-common"
+      - "! [listo] anno [annin] (bast a (chûr | cûr) | vast a cûr | cûr a bast) [annin] [listo | mellon] :: first-sound-missing"
+      - "! [listo] bast a cûr [annin] [listo | mellon] :: first-sound-missing"
+      - "! annon vast a chûr [annin | allen] [listo | mellon] :: you-give"
+    right: ["Anno vast a chûr annin, listo", "Bast a chûr, listo", "Anno annin vast a chûr", "Anno gûr a bast annin"]
+    wrong: ["Anno bast a chûr annin", "Anno vast a cûr annin, listo", "Anno vast a glî annin", "Bast"]
+  - id: sjn-a1-u03-q03
+    asks: ask-the-price
+    of: sjn-a1-u03-s06
+    answers:
+      - "man annon [allen] [sí] [mellon]"
+    right: ["Man annon", "Man annon allen", "Man annon allen, mellon"]
+    wrong: ["Annon man", "Man anno", "Man", "Annon allen"]
+scene:
+  place: "a small house near a road, where people who travel can eat"
+  lines: [sjn-a1-u03-s01, sjn-a1-u03-s02, sjn-a1-u03-s03, sjn-a1-u03-s04, sjn-a1-u03-s05, sjn-a1-u03-s06, sjn-a1-u03-s07, sjn-a1-u03-s08, sjn-a1-u03-s09]
+story:
+  title: Penin geleb
+  lines: [sjn-a1-u03-x01, sjn-a1-u03-x02, sjn-a1-u03-x03, sjn-a1-u03-x04, sjn-a1-u03-x05, sjn-a1-u03-x06, sjn-a1-u03-x07, sjn-a1-u03-x08]
+sound: sjn.s.c-ch
+task:
+  model:
+    - [sjn-a1-u03-s01, sjn-a1-u03-s15, sjn-a1-u03-s03, sjn-a1-u03-s04, sjn-a1-u03-s05, sjn-a1-u03-s06, sjn-a1-u03-s07, sjn-a1-u03-s08, sjn-a1-u03-s09]
+    - [sjn-a1-u03-s10, sjn-a1-u03-s11, sjn-a1-u03-s03, sjn-a1-u03-s14, sjn-a1-u03-s06, sjn-a1-u03-s07, sjn-a1-u03-s08, sjn-a1-u03-s09]
+    - [sjn-a1-u03-s12, sjn-a1-u03-s13, sjn-a1-u03-s02, sjn-a1-u03-s03, sjn-a1-u03-s14, sjn-a1-u03-s06, sjn-a1-u03-s07, sjn-a1-u03-s08, sjn-a1-u03-s09]

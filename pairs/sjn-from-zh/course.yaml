@@ -1,0 +1,12 @@
+schema: 1
+pair: sjn-from-zh
+title: "新辛达林语：给说中文的人"
+about: "这门课教新辛达林语（Neo-Sindarin），学它是为了好玩。J.R.R. 托尔金为自己的书创造了辛达林语，但是没有完成，所以现在的人补上缺少的部分。专家对有些形式的看法不一样，也没有人把它当作母语。这是我们自己定的第一个级别，因为这种语言没有正式的级别。这门课不是官方的，托尔金遗产管理方（Tolkien Estate）没有认可它。"
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  sjn.s.c-ch: "`ch` 不是拼音的 `ch`。它像拼音的 `h`，但是更重。"
+  sjn.s.long-i: "长元音的时间是短元音的两倍，可以改变词的意思。"
+  sjn.s.dh-th: "说这两个音时，舌尖放在上下牙齿中间。中文没有这两个音。"
+  sjn.s.y-i: "`y` 是元音，读得像拼音的 `ü`。"
+  sjn.s.b-v: "词在某些词后面要换开头的音，这是语法的一部分。"

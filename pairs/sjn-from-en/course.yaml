@@ -1,0 +1,12 @@
+schema: 1
+pair: sjn-from-en
+title: "Neo-Sindarin for English speakers"
+about: "This course teaches Neo-Sindarin, a language for fun. J.R.R. Tolkien made Sindarin for his books and never finished it, so people of today fill the gaps. Experts do not agree on all forms, and nobody speaks it from birth. This is a first level of our own, because no official level exists. The course is not official, and the Tolkien Estate has not approved it."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  sjn.s.c-ch: "`ch` is not the `ch` of `cheese`. It is the rough sound at the end of `loch` in Scotland."
+  sjn.s.long-i: "A long vowel takes about two times as long. English speakers often change the vowel and not the time."
+  sjn.s.dh-th: "`dh` is the first sound of `this`. English writes both sounds with `th`."
+  sjn.s.y-i: "`y` is a vowel with round lips. English does not have it."
+  sjn.s.b-v: "The first sound of a word changes after some words, and this is a part of the grammar."

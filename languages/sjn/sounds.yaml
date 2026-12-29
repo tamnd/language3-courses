@@ -1,0 +1,51 @@
+# The differences that a learner must hear. The items are written in the usual spelling. All example words are in Eldamo as Sindarin words, or they are a form of a word of the unit.
+schema: 1
+state: draft
+contrasts:
+  - id: sjn.s.long-i
+    kind: length
+    point: long-vowels
+    items: ["i", "í"]
+    examples: [[nin, nín], [min, mín]]
+  - id: sjn.s.b-v
+    kind: consonant
+    items: ["b", "v"]
+    examples: [[bast, vast]]
+    note: "`vast` is the form of `bast` after a verb."
+  - id: sjn.s.c-g
+    kind: consonant
+    items: ["c", "g"]
+    examples: [[calad, galad], [cail, gail]]
+    note: "`c` has always the sound of `k`."
+  - id: sjn.s.c-ch
+    kind: consonant
+    point: rough-h
+    items: ["c", "ch"]
+    examples: [[cûr, chûr]]
+    note: "`chûr` is the form of `cûr` after `a`. The sound is the `ch` of `Bach` in German."
+  - id: sjn.s.dh-th
+    kind: consonant
+    point: th
+    items: ["dh", "th"]
+    examples: [[enedh, eneth], [nordh, north]]
+    note: "`dh` is the first sound of `this`, and `th` is the first sound of `three`."
+  - id: sjn.s.l-r
+    kind: consonant
+    point: l-and-r
+    items: ["l", "r"]
+    examples: [[calan, caran], [cail, cair]]
+  - id: sjn.s.y-i
+    kind: vowel
+    point: round-i
+    items: ["ŷ", "î"]
+    examples: [[cŷr, cîr], [dŷr, dîr]]
+    note: "`y` is always a vowel, as `u` in French or `ü` in German."
+  - id: sjn.s.d-t
+    kind: consonant
+    items: ["d", "t"]
+    examples: [[dorn, torn], [daer, taer]]
+  - id: sjn.s.stress
+    kind: stress
+    point: stress-of-word
+    items: ["[long-syllable-before-last]", "[short-syllable-before-last]"]
+    examples: [[aníra, aglareb]]

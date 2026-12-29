@@ -2,11 +2,11 @@
 
 The courses of Language 3.0 as data: words, sentences, patterns, dialogues, stories, tasks and answer grammars in YAML, with a JSON Schema for each record.
 
-Language 3.0 is a free and open way to learn a language. It has a path of small units, a handbook that explains the grammar, stories with the same people in each unit, and data that other projects can use. The first languages are Vietnamese, English, Chinese, Japanese, Esperanto and Latin, for people who speak English, Vietnamese or Chinese.
+Language 3.0 is a free and open way to learn a language. It has a path of small units, a handbook that explains the grammar, stories with the same people in each unit, and data that other projects can use. The first languages are Vietnamese, English, Chinese, Japanese, Esperanto, Latin and Sindarin, for people who speak English, Vietnamese or Chinese.
 
 ## State
 
-The first milestone puts six languages and one sample unit for each of them into this repository. The sample units pass the checks of the program, but no native reader and no teacher has read them yet. No course is open to learners yet: a unit opens when a named native reader has read it. For Esperanto and Latin the reader is an expert, because these languages have few or no native speakers.
+The first milestone puts seven languages and one sample unit for each of them into this repository. The sample units pass the checks of the program, but no native reader and no teacher has read them yet. No course is open to learners yet: a unit opens when a named native reader has read it. For Esperanto, Latin and Sindarin the reader is an expert, because these languages have few or no native speakers. The Sindarin course teaches Neo-Sindarin, a language that people of today build from the texts of J.R.R. Tolkien. It is not official, and the Tolkien Estate has not approved it.
 
 ## How a course is made
 
@@ -43,4 +43,4 @@ You can help without code. A person who grew up with a language can read one uni
 
 ## Licence
 
-The schema and the scripts are under the MIT licence ([LICENSE-CODE](LICENSE-CODE)). The licence of the course data is not chosen yet, so all rights in the data are reserved for now. [LICENSE](LICENSE) gives the details.
+The schema and the scripts are under the MIT licence ([LICENSE-CODE](LICENSE-CODE)). The licence of the course data is not chosen yet, so all rights in the data are reserved for now. One language is an exception: our own Sindarin text in `languages/sjn/` and `pairs/sjn-from-*/` is under CC BY-SA 4.0 ([languages/sjn/LICENSE](languages/sjn/LICENSE)). [LICENSE](LICENSE) gives the details.

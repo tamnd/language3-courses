@@ -1,0 +1,12 @@
+schema: 1
+pair: sjn-from-vi
+title: "Tiếng Neo-Sindarin cho người Việt"
+about: "Khóa học này dạy tiếng Neo-Sindarin, một ngôn ngữ để học cho vui. J.R.R. Tolkien tạo ra tiếng Sindarin cho các cuốn sách của ông và không hoàn thành nó, nên người thời nay bổ sung những chỗ còn thiếu. Các chuyên gia không thống nhất về mọi dạng từ, và không ai có tiếng này là tiếng mẹ đẻ. Đây là trình độ đầu tiên do chúng tôi tự đặt ra, vì không có trình độ chính thức nào. Khóa học này không chính thức, và Tolkien Estate chưa phê duyệt nó."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  sjn.s.c-ch: "Chữ `ch` không đọc như `ch` trong `chợ`. Nó gần với `kh` trong `không`."
+  sjn.s.long-i: "Nguyên âm dài kéo gấp đôi thời gian và có thể đổi nghĩa của từ."
+  sjn.s.dh-th: "Hai âm này đọc với đầu lưỡi giữa hai hàm răng. Chữ `th` ở đây không giống `th` trong `thơ`."
+  sjn.s.y-i: "Chữ `y` đọc như `i` với môi tròn, gần với `uy` đọc thành một âm."
+  sjn.s.b-v: "Âm đầu của từ đổi khi đứng sau một số từ, và đây là một phần của ngữ pháp."

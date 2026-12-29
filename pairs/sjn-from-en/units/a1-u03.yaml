@@ -1,0 +1,35 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  sjn.p.anno-annin:
+    title: Ask for a thing
+    text: "Say `anno`, then the thing, then `annin`: `Anno nen annin.` It means `give water to me`. For two or more people say `ammen`, to us. Add `listo` for `please`. The describing word stands after the thing: `nen ring` is cold water."
+    watch_out: "`Annin` is one word and means `to me`. We found no word for `please` in the texts of Tolkien. A fan made `listo` in our time."
+  sjn.p.first-sound:
+    title: Change the first sound
+    text: "A thing that gets the action has a new first sound. So `bast` becomes `vast` after `anno`, and `cûr` becomes `gûr`. After `penin`, I do not have, `celeb` becomes `geleb`. The word `a` (and) makes another change: `cûr` becomes `chûr`."
+    watch_out: "`Nen` never changes, and `bast` and `glî` do not change after `a`. With no verb before it, the thing keeps its first sound: `Sí celeb.`"
+  sjn.p.egor:
+    title: Ask `this or that`
+    text: "Put `egor` between the two things: `Herw egor nen?` Your voice goes up at the end, and this makes the question. You can add `a nen` for `and water`, or `ben nen` for `without water`."
+    watch_out: "There is no word for `do` or `would` here. Say only the two things."
+  sjn.p.man-annon:
+    title: Ask what to give
+    text: "`Man` means `what` and stands first. `Annon` means `I give`. So the host asks `Man annon allen?`, and the guest asks `Man annon?` to hear the price: `What do I give?`"
+    watch_out: "We found no word for `price` in the late texts of Tolkien. So this course asks the price in this way. It is our choice, and not an old phrase."
+mistakes:
+  sjn-a1-u03-q01:
+    - {answer: "[listo] anno nin nen ring [listo]", text: "English says `give me`. In Sindarin `nin` is only `me`, and `to me` is `annin`."}
+  sjn-a1-u03-q02:
+    - {answer: "[listo] anno nin vast a chûr [listo]", text: "English says `give me`. In Sindarin `nin` is only `me`, and `to me` is `annin`."}
+contrast:
+  - id: first-sound-after-verb
+    learner_says: Anno bast annin.
+    because: An English word keeps its first sound in each sentence.
+    say: Anno vast annin.
+  - id: describing-word-after
+    learner_says: Anno ring nen annin.
+    because: English puts the describing word before the thing.
+    say: Anno nen ring annin.
+culture: "The house in this unit and its people are our own, and they are not in the books of Tolkien. His texts have words for water, bread, wine and silver. The words for cheese, honey and warm come from older stages of his language. We found no word for coffee in his texts. The Sindarin words for coins there are names of the money of one country in the books, so guests here pay with silver or with a song. `Annon allen` for `thank you` and `listo` for `please` are words that fans made. In the texts of Tolkien `suilad` is the word for a greeting, and people of today use it to say hello."

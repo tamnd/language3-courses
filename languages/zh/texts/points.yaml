@@ -28,9 +28,11 @@ grammar:
   politeness.please-words: 用“请”这样的词表示礼貌。动词也可以用比较客气的说法。
   counting-things.counting-word: 数字后面要有量词。不同的东西用不同的量词。
   counting-things.plural-ending: 数字直接放在东西前面。不止一个的时候，名词要变。
+  counting-things.number-after: 数字放在东西后面。不止一个的时候，名词要变。
   who-does-what.order: 看词的顺序。人在动词前面，东西在动词后面。
   who-does-what.ending: 看词尾。所以词的顺序可以变。
   who-does-what.particle: 每个部分后面有一个小词表示它的作用。动词放在最后。
+  who-does-what.first-sound: 看词的顺序。动作的对象常常会换开头的音。
   with-and-without.word-before: 表示“加”或者“不加”的词放在东西前面。
   with-and-without.word-after: 表示“加”或者“不加”的词放在东西后面。
   describing-words.after: 形容的词放在东西后面。
@@ -40,6 +42,7 @@ grammar:
   yes-no-question.word-at-start: 句子开头加一个小词就是问句，别的都不变。
   yes-no-question.ending: 第一个词加上词尾就是问句。
   yes-no-question.verb-first: 助动词放到问句的开头。
+  yes-no-question.voice-only: 只靠语气表示问句。词不变，词的顺序也不变。
   articles.a-and-the: 第一次说到的东西用一个词，两个人都知道的东西用另外一个词。
   articles.the-only: 两个人都知道的东西前面有一个词。第一次说到的东西不用加词。
   articles.none: 没有这样的词。看情况就知道说的是哪一个。
@@ -120,6 +123,7 @@ notes:
   how-much-needs-price-ending: 问价钱的时候，表示“多少”的词要用另外一个词尾。
   counting-word-missing: 数字和东西中间要有量词。
   other-word-for-two: 在量词前面，表示二的词不一样。
+  first-sound-missing: 这个词在这里要换开头的音。
 terms:
   thing: 东西
   person: 人

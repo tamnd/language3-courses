@@ -1,0 +1,37 @@
+schema: 1
+unit: a1-u03
+state: checked
+patterns:
+  sjn.p.anno-annin:
+    title: 点东西
+    text: "先说 `anno`，再说东西，最后说 `annin`：`Anno nen annin.` 意思是“给我水”。给几个人点的时候说 `ammen`，意思是“给我们”。加上 `listo` 就是“请”。形容的词放在东西后面：`nen ring` 是“冷水”。"
+    watch_out: "`annin` 是一个词，意思就是“给我”。在托尔金的文字里，我们没有找到表示“请”的词。`listo` 是爱好者在现代造的词。"
+  sjn.p.first-sound:
+    title: 换开头的音
+    text: "动作的对象要换开头的音。所以在 `anno` 后面，`bast` 变成 `vast`，`cûr` 变成 `gûr`。`penin` 的意思是“我没有”，在它后面 `celeb` 变成 `geleb`。`a`（和）后面的变化不一样：`cûr` 变成 `chûr`。"
+    watch_out: "`nen` 总是不变。`bast` 和 `glî` 在 `a` 后面也不变。前面没有动词的时候，开头的音不变：`Sí celeb.`"
+  sjn.p.egor:
+    title: 问“还是”
+    text: "把 `egor` 放在两个东西中间，跟中文的“还是”一样：`Herw egor nen?` 句子末尾的声音往上走，就成了问句。还可以加上 `a nen`（和水）或者 `ben nen`（没有水）。"
+    watch_out: "`egor` 在问句和一般的句子里都可以用。中文要分“还是”和“或者”，这里不用分。"
+  sjn.p.man-annon:
+    title: 问要给什么
+    text: "`man` 的意思是“什么”，放在开头。`annon` 的意思是“我给”。主人问 `Man annon allen?`，意思是“我给你什么？”。客人问价钱时说 `Man annon?`，意思是“我要给什么？”。"
+    watch_out: "在托尔金后期的文字里，我们没有找到表示“价钱”的词，所以这门课用这个办法问价钱。这是我们的选择，不是原来就有的说法。"
+mistakes:
+  sjn-a1-u03-q01:
+    - {answer: "[listo] anno nin nen ring [listo]", text: "中文的“我”不变。这里“给我”是一个专门的词：`annin`。"}
+  sjn-a1-u03-q02:
+    - {answer: "[listo] anno nin vast a chûr [listo]", text: "中文的“我”不变。这里“给我”是一个专门的词：`annin`。"}
+  sjn-a1-u03-q03:
+    - {answer: "annon man", text: "中文把“什么”放在动词后面。这里 `man` 放在开头。"}
+contrast:
+  - id: first-sound-after-verb
+    learner_says: Anno bast annin.
+    because: 中文的词不换开头的音。
+    say: Anno vast annin.
+  - id: describing-word-after
+    learner_says: Anno ring nen annin.
+    because: 中文把形容的词放在东西前面。
+    say: Anno nen ring annin.
+culture: "这个小屋和里面的人都是我们自己想出来的，托尔金的书里没有。他的文字里有表示水、面包、葡萄酒和银子的词。表示奶酪、蜂蜜和温的词来自这种语言比较早的阶段。我们没有在里面找到表示咖啡的词。里面表示硬币的辛达林语词都是书中一个国家的钱的名字，所以这里的客人用银子付钱，或者唱一首歌。`annon allen`（谢谢）和 `listo`（请）是爱好者造的词。在托尔金的文字里，`suilad` 是表示“问候”的名词，现在的人用它说“你好”。"
