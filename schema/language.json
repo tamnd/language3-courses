@@ -297,6 +297,11 @@
         "minLength": 1
       }
     },
+    "licence": {
+      "description": "The licence of our own text in this language, as an SPDX name, when it is not the licence of the other languages. The folder then has its own file `LICENSE`. For example: `CC-BY-SA-4.0`.",
+      "type": "string",
+      "pattern": "^CC(0-1\\.0|-BY(-SA)?-4\\.0)$"
+    },
     "read_by": {
       "description": "Who can read the units of this language. `native` is the default. Use `expert` for a language that has few or no native speakers, as Latin: then a person who teaches the language or uses it well is the reader.",
       "enum": [

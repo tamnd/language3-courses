@@ -44,6 +44,7 @@ The program chooses the first values from the script. A value `?` means that a p
 | `varieties` | The varieties in the course. The first one is the main one | Vietnamese: `{south: Ho Chi Minh City, north: Hanoi}` |
 | `common` | Optional. Short words that are frequent. The program uses them to find a text in the wrong language | Latin: `[et, est, in, non, ad, cum]` |
 | `read_by` | Optional. `expert` for a language with few or no native speakers | Latin: `expert` |
+| `licence` | Optional. The licence of our own text in this language, when it is not the licence of the other languages. The folder then needs its own file `LICENSE` | Sindarin: `CC-BY-SA-4.0` |
 | `evidence_needed` | Optional. `true` when each word must name a dictionary or a text that has it | Esperanto: `true` |
 | `grammar` | One value for each point in `core/points.yaml` | Vietnamese: `describing-words: after` |
 | `has_sounds` | The kinds of sounds from `core/points.yaml` that speakers of this language already know | Chinese: `[tones, l-and-r]` and more |
