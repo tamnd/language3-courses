@@ -108,6 +108,11 @@ notes:
   question-order: "Trong câu hỏi, động từ đứng trước người hoặc đồ vật."
   one-verb-too-many: Câu này thừa một động từ. Bạn chỉ giữ một từ.
   price-not-number: "Câu này hỏi số lượng đồ vật. Khi hỏi giá, bạn dùng từ để hỏi khác."
+  object-ending-missing: Từ chỉ món đồ mà bạn gọi hoặc có phải mang đuôi của tân ngữ.
+  no-object-ending-after-with: Từ đứng sau từ có nghĩa là “với” hoặc “không có” không mang đuôi của tân ngữ.
+  no-object-ending-after-be: Từ đứng sau từ có nghĩa là “là” không mang đuôi của tân ngữ.
+  question-word-missing: Câu hỏi có hoặc không cần có từ để hỏi.
+  price-not-what: "Câu này dùng từ có nghĩa là “gì”. Khi hỏi giá, bạn dùng từ có nghĩa là “bao nhiêu”."
   please-give-me-at-end: Từ có nghĩa là “cho tôi xin” đứng ở cuối câu.
   number-after-thing: "Bạn nói món đồ trước, rồi nói số lượng sau."
   for-friends: "Câu này đúng khi nói với bạn bè. Trong quán, bạn dùng dạng lịch sự."

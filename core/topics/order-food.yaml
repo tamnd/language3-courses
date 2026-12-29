@@ -69,6 +69,15 @@ ideas:
   excuse-me: excuse me
   new: new
   cookie: cookie
+  cheese: cheese
+  ask-for: to ask for
+  cost: to cost
+  zloty: zloty (the money of Poland)
+  here-is: here is
+  thanks: thanks
+  much: much
+  forgive: to forgive
+  pay: to pay
   welcome: welcome (to a guest in a shop)
   a-drink: drink
   food: food
@@ -116,6 +125,19 @@ messages:
   your-iced-coffee-and-two-cookies: Here is your iced coffee and two cookies.
   two-cookies: "Two cookies?"
   one-cookie-each: "A cookie for you, and a cookie for me!"
+  coffee-with-milk-please: "A coffee with milk, please."
+  price-15-zloty: It costs fifteen zloty.
+  tea-no-sugar-please: "A tea without sugar, please."
+  water-and-cheese-sandwich: I would like water and a cheese sandwich.
+  tea-or-coffee: "Would you like tea or coffee?"
+  do-you-have-cake: "Do you have cake?"
+  yes-we-have-good-cake: "Yes, we have good cake."
+  coffee-tea-and-cake-please: "I would like a coffee, a tea and a cake, please."
+  thanks-oh-it-has-no-milk: "Thank you. Oh, it has no milk!"
+  oh-i-have-coffee-with-milk: "Oh, I have a coffee with milk!"
+  i-drink-coffee-without-milk: I drink coffee without milk.
+  and-i-drink-coffee-with-milk: And I drink coffee with milk.
+  i-pay-for-you: I will pay for you.
   price-500-yen: Five hundred yen.
   menu-question: "Excuse me, do you have a menu?"
   sugar-question: "Do you have sugar?"
@@ -136,6 +158,8 @@ situations:
   ask-the-price: Ask how much it is.
   order-iced-milk-coffee: Order an iced coffee with milk. Be polite.
   order-two-coffees: You are with a friend. Order two coffees. Be polite.
+  order-coffee-with-milk: You are in a café. Order a coffee with milk.
+  ask-for-cake: You are in a café. Ask if they have cake.
   order-two-hot-coffees-and-sandwich: You are with a friend. Order two hot coffees and one sandwich.
 task:
   card: "You are with a friend. Order one drink for each of you and one thing to eat. Ask the price, pay and say thank you."
