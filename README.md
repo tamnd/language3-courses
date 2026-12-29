@@ -2,11 +2,11 @@
 
 The courses of Language 3.0 as data: words, sentences, patterns, dialogues, stories, tasks and answer grammars in YAML, with a JSON Schema for each record.
 
-Language 3.0 is a free and open way to learn a language. It has a path of small units, a handbook that explains the grammar, stories with the same people in each unit, and data that other projects can use. The first languages are Vietnamese, English, Chinese and Japanese, for people who speak English or Vietnamese.
+Language 3.0 is a free and open way to learn a language. It has a path of small units, a handbook that explains the grammar, stories with the same people in each unit, and data that other projects can use. The first languages are Vietnamese, English, Chinese, Japanese, Esperanto and Latin, for people who speak English, Vietnamese or Chinese.
 
 ## State
 
-The first milestone puts four languages and one sample unit for each of them into this repository. No course is open to learners yet: a unit opens when a named native reader has read it.
+The first milestone puts six languages and one sample unit for each of them into this repository. No course is open to learners yet: a unit opens when a named native reader has read it. For Esperanto and Latin the reader is an expert, because these languages have few or no native speakers.
 
 ## Read more
 

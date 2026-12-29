@@ -1,0 +1,9 @@
+# expect: 'old' is not one of ['built', 'new']
+schema: 1
+unit: a1-u03
+state: draft
+words:
+  - {id: la.w.cafea, text: cafea, kind: noun, evidence: Vatican list of new words, made: old}
+patterns: []
+sentences: []
+scene: {lines: []}

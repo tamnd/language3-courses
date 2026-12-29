@@ -298,6 +298,17 @@
         "minLength": 1
       }
     },
+    "read_by": {
+      "description": "Who can read the units of this language. `native` is the default. Use `expert` for a language that has few or no native speakers, as Latin: then a person who teaches the language or uses it well is the reader.",
+      "enum": [
+        "native",
+        "expert"
+      ]
+    },
+    "evidence_needed": {
+      "description": "True when each word needs the field `evidence`. Use it for a language in which a learner cannot ask a native speaker if a word exists.",
+      "type": "boolean"
+    },
     "state": {
       "description": "The state of the text. A person moves it past `checked`.",
       "enum": [

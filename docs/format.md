@@ -58,11 +58,21 @@ A reading helps a person to read the text: pinyin for Chinese, kana for Japanese
 | --- | --- | --- |
 | `draft` | Somebody or some program wrote it | anybody |
 | `checked` | All checks pass | anybody, when `lhb check` finds no errors |
-| `read` | A named native reader has read it | the reader |
-| `heard` | A native listener has heard the audio | the listener |
+| `read` | A named native reader has read it. For a language with `read_by: expert`, a named expert has read it | the reader |
+| `heard` | A native listener, or an expert for such a language, has heard the audio | the listener |
 | `tried` | Five or more learners have used it, and their problems are solved | the editor |
 
 The state at the top of a file is the state of all its records. A record can have its own state. The app and the site show a unit to learners only from `read` on. When you change a text, its state goes back to `checked`.
+
+## Languages with few or no native speakers
+
+Latin has no native speakers, and Esperanto has few. A small language can still have a very good course. Three fields help:
+
+- `read_by: expert` in `language.yaml` says that a teacher or another expert reads the units, because no native reader can do it.
+- `evidence_needed: true` in `language.yaml` says that each word must show where it exists. The word then has the field `evidence`, as `Lewis and Short, vinum`.
+- `made: built` or `made: new` in a word tells the learner that people made this word later. A word with neither value is in the evidence as it stands.
+
+The meanings and explanations of a pair still need a native reader of the language that the learner speaks.
 
 ## The source of a text
 
