@@ -1,0 +1,13 @@
+schema: 1
+pair: ja-from-vi
+title: "Tiếng Nhật cho người Việt"
+about: "Bạn học để chào hỏi, gọi món, làm việc và nói chuyện bằng tiếng Nhật. Bạn đọc chữ kana từ bài đầu."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  ja.s.long-vowel: "Nguyên âm dài có hai nhịp và làm thành một từ khác. Người Việt hay đọc quá ngắn."
+  ja.s.double-consonant: "Chữ `っ` nhỏ là một nhịp im lặng. Bạn phải chờ một nhịp rồi mới đọc tiếp."
+  ja.s.tsu-su: "Tiếng Việt không có âm `つ`. Người Việt hay đọc thành `す` hoặc `ch`."
+  ja.s.za-ja: "Người Việt hay đọc `ざ`, `じゃ` và `や` lẫn với nhau."
+  ja.s.small-yo: "Chữ `ょ` nhỏ đọc chung một nhịp với âm trước. Chữ `よ` lớn có nhịp riêng."
+  ja.s.pitch-high-first: "Tiếng Nhật có âm cao và âm thấp, nhưng không có thanh điệu trên từng âm tiết như tiếng Việt."

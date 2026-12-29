@@ -1,0 +1,1 @@
+- Added: 15 pairs for people who speak English, Vietnamese or Chinese. Each pair has a title, a description and a list of the sounds that are hard for these learners.

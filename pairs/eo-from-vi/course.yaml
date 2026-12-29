@@ -1,0 +1,13 @@
+schema: 1
+pair: eo-from-vi
+title: "Quốc tế ngữ cho người Việt"
+about: "Bạn học một ngôn ngữ có quy tắc đều đặn, được làm ra để người các nước nói chuyện với nhau."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  eo.s.c-ch: "Chữ `c` đọc là `ts`, không đọc như `c` của tiếng Việt. Chữ `ĉ` đọc gần như `ch`."
+  eo.s.final-n: "Tiếng Việt không đổi đuôi từ. Trong Quốc tế ngữ, đuôi `-n` cho biết ai làm và làm gì."
+  eo.s.final-j: "Đuôi `-j` cho biết có nhiều hơn một. Bạn phải đọc rõ âm cuối này."
+  eo.s.j-zh: "Chữ `j` đọc như `i` rất ngắn. Chữ `ĵ` đọc với lưỡi cong nhẹ và có tiếng."
+  eo.s.s-z: "Chữ `s` không có tiếng, chữ `z` có tiếng."
+  eo.s.stress: "Trọng âm luôn ở âm tiết áp chót. Các âm tiết không có thanh điệu."

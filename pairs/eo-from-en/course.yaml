@@ -1,0 +1,11 @@
+schema: 1
+pair: eo-from-en
+title: "Esperanto for English speakers"
+about: "You learn a language with regular rules that people made for friends in all countries. You can use it in letters, clubs and travel."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  eo.s.c-ch: "`c` is always `ts`, also at the start of a word. `ĉ` is as `ch` in `church`."
+  eo.s.h-kh: "`ĥ` is rough, as `ch` in the Scottish word `loch`. It is in few words."
+  eo.s.final-n: "English does not change the noun. In Esperanto the ending `-n` shows who does what."
+  eo.s.stress: "The stress is always on the last syllable but one. English puts it in many places."

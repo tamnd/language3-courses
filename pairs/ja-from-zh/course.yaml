@@ -1,0 +1,13 @@
+schema: 1
+pair: ja-from-zh
+title: "日语：给说中文的人"
+about: "你会学习用日语打招呼、点菜、工作和跟朋友聊天。你认识很多汉字，所以我们会多练习听和说。"
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  ja.s.long-vowel: "长音有两拍，会变成另外一个词。说中文的人常常说得太短。"
+  ja.s.double-consonant: "小的 `っ` 是停一拍，不出声音。"
+  ja.s.za-ja: "中文没有 `ざ` 和 `じゃ` 这样声带振动的音。"
+  ja.s.ra-da: "日语的 `ら` 是舌尖轻轻弹一下。它不是拼音的 `r`。"
+  ja.s.n-before-vowel: "`ん` 自己有一拍，不要和后面的元音连在一起。"
+  ja.s.pitch-high-first: "日语的词有高低，但是每个音没有自己的声调。"

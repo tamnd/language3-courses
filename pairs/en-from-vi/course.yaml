@@ -1,0 +1,13 @@
+schema: 1
+pair: en-from-vi
+title: "Tiếng Anh cho người Việt"
+about: "Bạn học để chào hỏi, gọi món, đi làm và nói chuyện bằng tiếng Anh trong đời sống hằng ngày."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  en.s.final-s: "Tiếng Việt không có âm `s` ở cuối từ, nên người Việt hay bỏ âm này. Trong tiếng Anh, âm này đổi nghĩa."
+  en.s.final-ed: "Âm `-ed` cho biết việc đã xảy ra. Người Việt hay bỏ âm này vì tiếng Việt không đổi đuôi từ."
+  en.s.final-voice: "Trong tiếng Việt, `t` ở cuối từ không bật hơi và không có `d` ở cuối từ. Trong tiếng Anh, nguyên âm trước `d` dài hơn."
+  en.s.th-t: "Âm `th` của tiếng Anh không giống `th` của tiếng Việt. Bạn đặt đầu lưỡi giữa hai hàm răng."
+  en.s.ee-i: "Tiếng Việt chỉ có một âm `i`. Tiếng Anh có hai âm, và hai từ có nghĩa khác nhau."
+  en.s.s-sh: "Nhiều vùng của Việt Nam đọc `s` và `x` như nhau. Tiếng Anh phân biệt hai âm này."

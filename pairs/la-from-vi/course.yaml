@@ -1,0 +1,13 @@
+schema: 1
+pair: la-from-vi
+title: "Tiếng La-tinh cho người Việt"
+about: "Bạn học tiếng La-tinh như một ngôn ngữ để nghe và nói. Bạn gặp những người trong một quán ăn ở Ostia và đọc các đoạn văn ngắn."
+state: draft
+# The sounds that need the most practice for these learners, and the reason.
+sounds:
+  la.s.long-a: "Nguyên âm dài kéo gấp đôi thời gian và có thể đổi nghĩa của từ."
+  la.s.double-consonant: "Bạn giữ phụ âm đôi lâu hơn một chút. Tiếng Việt không có phụ âm đôi."
+  la.s.qu-c: "Chữ `c` luôn đọc như `c` trong `cá`, cả khi đứng trước `e` và `i`."
+  la.s.v-b: "Trong tiếng La-tinh của La Mã, chữ `v` đọc như `u` trong `quả`."
+  la.s.final-m: "Đuôi của từ cho biết vai trò của từ trong câu. Tiếng Việt dùng thứ tự của các từ."
+  la.s.stress: "Trọng âm phụ thuộc vào âm tiết dài hay ngắn. Các âm tiết không có thanh điệu."
