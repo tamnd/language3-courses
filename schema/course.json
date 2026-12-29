@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/tamnd/language3-courses/main/schema/course.json",
+  "title": "course",
+  "description": "One pair: a target language for the speakers of a source language.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "pair",
+    "title",
+    "about",
+    "state"
+  ],
+  "properties": {
+    "schema": {
+      "description": "The number of the format. It is 1 in all files.",
+      "const": 1
+    },
+    "pair": {
+      "description": "The target and the source, as `vi-from-en`. It is the name of the folder.",
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*-from-[a-z]{2,3}(-[a-z0-9]+)*$"
+    },
+    "title": {
+      "description": "The title in the source language.",
+      "type": "string",
+      "minLength": 1
+    },
+    "about": {
+      "description": "One or two sentences in the source language.",
+      "type": "string",
+      "minLength": 1
+    },
+    "state": {
+      "description": "The state of the text. A person moves it past `checked`.",
+      "enum": [
+        "draft",
+        "checked",
+        "read",
+        "heard",
+        "tried"
+      ]
+    },
+    "readers": {
+      "description": "The people who read the file. A state from `read` on needs one or more.",
+      "type": "array",
+      "items": {
+        "description": "Name or role of a person who read the file, with the date, as `Reader A 2027-02-01`.",
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "sounds": {
+      "description": "The sounds of the target language that need the most practice.",
+      "type": "object",
+      "patternProperties": {
+        "^[a-z]{2,3}(-[a-z0-9]+)*\\.s\\.[a-z0-9]+(-[a-z0-9]+)*$": {
+          "description": "Why the sound is hard for these learners, in the source language.",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "skip": {
+      "type": "array",
+      "items": {
+        "description": "A unit that these learners do not need.",
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-c][12]-u[0-9]{2}$"
+      }
+    }
+  }
+}

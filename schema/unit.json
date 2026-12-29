@@ -1,0 +1,396 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/tamnd/language3-courses/main/schema/unit.json",
+  "title": "unit",
+  "description": "One unit on the side of the target language. It knows nothing about the learner. All pairs of the language use it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "unit",
+    "state",
+    "words",
+    "patterns",
+    "sentences",
+    "scene"
+  ],
+  "properties": {
+    "schema": {
+      "description": "The number of the format. It is 1 in all files.",
+      "const": 1
+    },
+    "unit": {
+      "description": "The id of the unit. It is the name of the file.",
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-c][12]-u[0-9]{2}$"
+    },
+    "state": {
+      "description": "The state of the text. A person moves it past `checked`.",
+      "enum": [
+        "draft",
+        "checked",
+        "read",
+        "heard",
+        "tried"
+      ]
+    },
+    "readers": {
+      "description": "The people who read the file. A state from `read` on needs one or more.",
+      "type": "array",
+      "items": {
+        "description": "Name or role of a person who read the file, with the date, as `Reader A 2027-02-01`.",
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "words": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "text",
+          "kind"
+        ],
+        "properties": {
+          "id": {
+            "description": "The id, as `vi.w.ca-phe`. It never changes.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*\\.w\\.[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "description": "The kind of word.",
+            "enum": [
+              "noun",
+              "verb",
+              "adjective",
+              "adverb",
+              "pronoun",
+              "number",
+              "classifier",
+              "particle",
+              "preposition",
+              "conjunction",
+              "question",
+              "interjection",
+              "phrase",
+              "name",
+              "determiner",
+              "auxiliary"
+            ]
+          },
+          "forms": {
+            "description": "Other forms of the word, as `drinks`.",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "readings": {
+            "description": "The readings of the word, as `pinyin: chá`.",
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "traditional": {
+            "description": "The traditional characters, when they are different.",
+            "type": "string",
+            "minLength": 1
+          },
+          "varieties": {
+            "description": "The word in another variety.",
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "classifier": {
+            "type": "string",
+            "minLength": 1
+          },
+          "origin": {
+            "description": "The word that it comes from.",
+            "type": "string",
+            "minLength": 1
+          },
+          "han": {
+            "description": "The Chinese characters behind a Sino-Vietnamese word.",
+            "type": "string",
+            "minLength": 1
+          },
+          "unit": {
+            "description": "The unit that teaches the word, when it is another unit.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-c][12]-u[0-9]{2}$"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "source": {
+            "description": "Where the text comes from: `own`, or the name and the number in an open source, as `tatoeba:1234567`.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(own|[a-z][a-z0-9-]*:.+)$"
+          },
+          "licence": {
+            "description": "The licence of a text from another source, as `CC-BY-4.0`. Own text needs no field.",
+            "type": "string",
+            "minLength": 1
+          },
+          "credit": {
+            "description": "The author of a text from another source.",
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "description": "The state of the text. A person moves it past `checked`.",
+            "enum": [
+              "draft",
+              "checked",
+              "read",
+              "heard",
+              "tried"
+            ]
+          }
+        }
+      }
+    },
+    "patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "form",
+          "examples"
+        ],
+        "properties": {
+          "id": {
+            "description": "The id, as `vi.p.cho-request`.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*\\.p\\.[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "form": {
+            "description": "The pattern with its places, as `cho + [person] + [thing]`.",
+            "type": "string",
+            "minLength": 1
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "description": "The id of a sentence.",
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*-[a-c][12]-u[0-9]{2}-(s|x)[0-9]{2}$"
+            },
+            "minItems": 1
+          },
+          "handbook": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "description": "The state of the text. A person moves it past `checked`.",
+            "enum": [
+              "draft",
+              "checked",
+              "read",
+              "heard",
+              "tried"
+            ]
+          }
+        }
+      }
+    },
+    "sentences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "text",
+          "words"
+        ],
+        "properties": {
+          "id": {
+            "description": "The id, as `vi-a1-u03-s02`. The letter `x` instead of `s` marks a sentence that is only in the story.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*-[a-c][12]-u[0-9]{2}-(s|x)[0-9]{2}$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "words": {
+            "description": "The words in their order. This gives the borders of the words, because not all languages have spaces.",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "uses": {
+            "description": "The word record for a word of the sentence, when two records have the same text.",
+            "type": "object",
+            "additionalProperties": {
+              "description": "The id of a word.",
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*\\.w\\.[a-z0-9]+(-[a-z0-9]+)*$"
+            }
+          },
+          "readings": {
+            "description": "One reading for each word of the sentence, for each reading of the language, as `pinyin`.",
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "who": {
+            "description": "The person who says it.",
+            "type": "string",
+            "minLength": 1
+          },
+          "varieties": {
+            "description": "The sentence in another variety.",
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "source": {
+            "description": "Where the text comes from: `own`, or the name and the number in an open source, as `tatoeba:1234567`.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(own|[a-z][a-z0-9-]*:.+)$"
+          },
+          "licence": {
+            "description": "The licence of a text from another source, as `CC-BY-4.0`. Own text needs no field.",
+            "type": "string",
+            "minLength": 1
+          },
+          "credit": {
+            "description": "The author of a text from another source.",
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "description": "The state of the text. A person moves it past `checked`.",
+            "enum": [
+              "draft",
+              "checked",
+              "read",
+              "heard",
+              "tried"
+            ]
+          }
+        }
+      }
+    },
+    "scene": {
+      "description": "The dialogue that opens the unit.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lines"
+      ],
+      "properties": {
+        "place": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "description": "The id of a sentence.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*-[a-c][12]-u[0-9]{2}-(s|x)[0-9]{2}$"
+          },
+          "minItems": 2
+        }
+      }
+    },
+    "story": {
+      "description": "A short story with the words that the learner knows.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "lines"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "description": "The id of a sentence.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*-[a-c][12]-u[0-9]{2}-(s|x)[0-9]{2}$"
+          },
+          "minItems": 4
+        }
+      }
+    },
+    "sound": {
+      "description": "The id of the sound that the unit trains.",
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*\\.s\\.[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "task": {
+      "description": "The task at the end of the unit.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model"
+      ],
+      "properties": {
+        "model": {
+          "description": "One or more model talks.",
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "description": "The id of a sentence.",
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*-[a-c][12]-u[0-9]{2}-(s|x)[0-9]{2}$"
+            }
+          },
+          "minItems": 1
+        }
+      }
+    }
+  }
+}

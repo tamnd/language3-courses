@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/tamnd/language3-courses/main/schema/sounds.json",
+  "title": "sounds",
+  "description": "The sounds that need practice. Each entry is one difference that a learner must hear.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "state",
+    "contrasts"
+  ],
+  "properties": {
+    "schema": {
+      "description": "The number of the format. It is 1 in all files.",
+      "const": 1
+    },
+    "state": {
+      "description": "The state of the text. A person moves it past `checked`.",
+      "enum": [
+        "draft",
+        "checked",
+        "read",
+        "heard",
+        "tried"
+      ]
+    },
+    "readers": {
+      "description": "The people who read the file. A state from `read` on needs one or more.",
+      "type": "array",
+      "items": {
+        "description": "Name or role of a person who read the file, with the date, as `Reader A 2027-02-01`.",
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "contrasts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "items",
+          "examples"
+        ],
+        "properties": {
+          "id": {
+            "description": "The id, as `vi.s.tone-six`.",
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]+)*\\.s\\.[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "kind": {
+            "description": "The kind of difference.",
+            "enum": [
+              "tone",
+              "vowel",
+              "consonant",
+              "length",
+              "final",
+              "pitch",
+              "stress"
+            ]
+          },
+          "items": {
+            "description": "The sounds, as they are written.",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "examples": {
+            "description": "Groups of words that differ only in this sound.",
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 2
+            },
+            "minItems": 1
+          },
+          "note": {
+            "description": "A note for writers.",
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

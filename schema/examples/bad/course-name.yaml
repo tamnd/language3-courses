@@ -1,0 +1,6 @@
+# expect: 'vi-en' does not match
+schema: 1
+pair: vi-en
+title: Vietnamese for English speakers
+about: You learn to speak with people in Vietnam.
+state: draft

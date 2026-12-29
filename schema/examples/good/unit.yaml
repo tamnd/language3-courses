@@ -1,0 +1,22 @@
+schema: 1
+unit: a1-u03
+state: draft
+words:
+  - {id: vi.w.tra, text: trà, kind: noun}
+  - {id: vi.w.cho, text: cho, kind: verb}
+  - {id: vi.w.em, text: em, kind: pronoun, unit: a1-u01}
+patterns:
+  - id: vi.p.cho-request
+    form: cho + [person] + [thing]
+    examples: [vi-a1-u03-s01]
+sentences:
+  - id: vi-a1-u03-s01
+    who: anna
+    text: Cho em trà.
+    words: [cho, em, trà]
+  - id: vi-a1-u03-s02
+    text: Trà, em.
+    words: [trà, em]
+scene:
+  place: a tea shop
+  lines: [vi-a1-u03-s01, vi-a1-u03-s02]

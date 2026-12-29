@@ -1,0 +1,5 @@
+# expect: 'unit 3' does not match
+schema: 1
+state: draft
+units:
+  - {id: unit 3, can_do: order a drink}

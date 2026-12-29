@@ -1,0 +1,2 @@
+- Added: Schema 1 for all course files, with a good and a bad example of each kind.
+- Added: Two documents explain the format of a course and how to write answers.

@@ -1,0 +1,9 @@
+# expect: 'meaning' was unexpected
+schema: 1
+unit: a1-u03
+state: draft
+words:
+  - {id: vi.w.tra, text: trà, kind: noun, meaning: tea}
+patterns: []
+sentences: []
+scene: {lines: [vi-a1-u03-s01, vi-a1-u03-s02]}
