@@ -1,0 +1,26 @@
+schema: 1
+code: eo
+name: {own: Esperanto, en: Esperanto, vi: Quốc tế ngữ, zh: 世界语}
+iso639_3: epo
+glottocode: espe1235
+script: Latn
+direction: ltr
+spaces: words
+letters: {chars: abcĉdefgĝhĥijĵklmnoprsŝtuŭvz}
+marks:
+  mark: [U+0302, U+0306]
+marks_missing: {verdict: almost, until: a1-u20}
+# Many keyboards do not have these letters. People write `cx` or `ch` for `ĉ`, and both are right.
+same:
+  letters: {cx: ĉ, gx: ĝ, hx: ĥ, jx: ĵ, sx: ŝ, ux: ŭ, ch: ĉ, gh: ĝ, hh: ĥ, jh: ĵ, sh: ŝ}
+joined_by: "'"
+fold: NFC
+case: ignore
+typo_from: 5
+endings: [n, j, jn, as, is, os, us, u]
+# Few people have spoken Esperanto from birth, so a teacher or another expert reads the units.
+read_by: expert
+evidence_needed: true
+varieties: {main: International Esperanto}
+common: [la, kaj, estas, ne, mi, vi, en, al, de, ke, por, kun, tiu, sed, ĉu]
+state: draft

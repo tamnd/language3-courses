@@ -1,0 +1,78 @@
+# The draft of level A1. No teacher has read it yet.
+schema: 1
+state: draft
+people:
+  minh: {name: Minh, age: 40, voice: m, about: He sells coffee from a cart in District 3 of Ho Chi Minh City.}
+  anna: {name: Anna, age: 29, voice: f, about: She came to the city three months ago and works in English.}
+  lan: {name: Lan, age: 16, voice: f, about: She is the daughter of Minh and helps after school.}
+units:
+  - id: a1-u01
+    can_do: greet a person who is older or younger than me and say my name
+    patterns: ["chào + [person]", "tên là ...", "em, anh, chị"]
+    sound: vi.s.tone-level-falling
+  - id: a1-u02
+    can_do: say where I am from and what I do
+    patterns: ["là ...", "không phải là ...", "người ..."]
+    sound: vi.s.tone-hoi-nga
+  - id: a1-u03
+    can_do: order food and drink and pay
+    patterns: ["cho + [person] + [thing]", "... gì?", "... hay ...?", "dạ ... ạ"]
+    sound: vi.s.a-aa
+  - id: a1-u04
+    can_do: ask what a thing is
+    patterns: ["cái, con", "này, kia, đó"]
+    sound: vi.s.final-stop
+  - id: a1-u05
+    can_do: ask a price and say that it is too much
+    patterns: ["bao nhiêu", "mươi, mốt, lăm", "quá"]
+    sound: vi.s.o-oo
+  - id: a1-u06
+    can_do: buy three things at a market
+    review: true
+  - id: a1-u07
+    can_do: say who is in my family and choose the right word for a person
+    patterns: ["của", "có", "words for family"]
+    sound: vi.s.u-uw
+  - id: a1-u08
+    can_do: say the time and the day and make an appointment
+    patterns: ["mấy giờ", "hôm nay, ngày mai", "lúc"]
+    sound: vi.s.d-dd
+  - id: a1-u09
+    can_do: tell about my normal day
+    patterns: ["verbs in a row", "rồi", "thường"]
+    sound: vi.s.ng-start
+  - id: a1-u10
+    can_do: tell a driver where to go
+    patterns: ["đi, đến, ở", "rẽ, thẳng"]
+  - id: a1-u11
+    can_do: say what I want, like and need
+    patterns: ["muốn, thích, cần", "... không?"]
+  - id: a1-u12
+    can_do: plan a Sunday with a friend
+    review: true
+  - id: a1-u13
+    can_do: say what I can and cannot eat
+    patterns: ["được", "không ... được"]
+    sound: vi.s.tone-nang
+  - id: a1-u14
+    can_do: describe my home
+    patterns: ["trong, trên, dưới", "có for \"there is\""]
+  - id: a1-u15
+    can_do: describe people
+    patterns: ["adjective with no là", "rất, lắm, hơi"]
+  - id: a1-u16
+    can_do: talk about weather and clothes
+    patterns: ["trời ...", "mặc", "nếu"]
+    sound: vi.s.tone-rising-level
+  - id: a1-u17
+    can_do: say what hurts and buy medicine
+    patterns: ["đau, bị", "nên"]
+  - id: a1-u18
+    can_do: spend a day in another town
+    review: true
+  - id: a1-u19
+    can_do: read a chat, a sign and a menu and answer a message
+    patterns: ["ơi, nhé, ạ"]
+  - id: a1-u20
+    can_do: be a guest at a family dinner
+    review: true

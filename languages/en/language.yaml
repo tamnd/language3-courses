@@ -1,0 +1,22 @@
+schema: 1
+code: en
+name: {own: English, en: English, vi: tiếng Anh, zh: 英语}
+iso639_3: eng
+glottocode: stan1293
+script: Latn
+direction: ltr
+spaces: words
+letters: {chars: abcdefghijklmnopqrstuvwxyz}
+# A short form and its long form count as equal.
+same:
+  words: {i'm: i am, you're: you are, he's: he is, she's: she is, it's: it is, we're: we are, they're: they are, i'd: i would, isn't: is not, aren't: are not, don't: do not, doesn't: does not, can't: cannot, colour: color, favourite: favorite}
+joined_by: "'"
+fold: NFC
+case: ignore
+typo_from: 5
+# Many learners drop the end of a word. The app names this mistake.
+endings: [s, es, ed, d, ing]
+varieties: {us: American English, uk: British English}
+common: [the, a, is, and, of, to, you, in, it, that, for, this, with, are, not, say, word, people, when]
+course: {title: "{language} for English speakers", about: "You learn to hear, say and read {language} in the things that you do each day."}
+state: draft

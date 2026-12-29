@@ -1,0 +1,25 @@
+schema: 1
+code: la
+name: {own: Latina, en: Latin, vi: tiếng La-tinh, zh: 拉丁语}
+iso639_3: lat
+glottocode: lati1261
+script: Latn
+direction: ltr
+spaces: words
+# Our texts write `i` and not `j`. They write `v` for the consonant and `u` for the vowel.
+letters: {chars: aābcdeēfghiījklmnoōpqrstuūvxyȳz}
+marks:
+  mark: [U+0304]
+# The Romans did not write long vowels in most texts, so an answer with no marks is right. `iam` and `jam` are equal, and so are `vinum` and `uinum`.
+same:
+  letters: {ā: a, ē: e, ī: i, ō: o, ū: u, ȳ: y, j: i, v: u}
+fold: NFC
+case: ignore
+typo_from: 5
+endings: [m, s, um, am, em, us, is, ō, a, ae]
+# Nobody has Latin as a first language now, so a teacher or another expert reads the units.
+read_by: expert
+evidence_needed: true
+varieties: {classical: Latin of Rome about the year 100, church: Latin of the church}
+common: [et, est, in, non, ad, cum, sum, ex, qui, quod, sed, mihi, tibi]
+state: draft

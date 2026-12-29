@@ -1,0 +1,1 @@
+- Added: The rules, the sounds and the draft plan of level A1 for Vietnamese, English, Chinese, Japanese, Esperanto and Latin.

@@ -1,0 +1,28 @@
+schema: 1
+code: vi
+name: {own: Tiếng Việt, en: Vietnamese, vi: tiếng Việt, zh: 越南语}
+iso639_3: vie
+glottocode: viet1252
+script: Latn
+direction: ltr
+# A space stands between two syllables. A word can have more than one syllable, as `cà phê`.
+spaces: syllables
+letters: {chars: aăâbcdđeêghiklmnoôơpqrstuưvxy}
+marks:
+  tone: [U+0300, U+0301, U+0303, U+0309, U+0323]
+  mark: [U+0302, U+0306, U+031B]
+plain: {đ: d}
+# In the first two units a learner does not know how to type the marks yet.
+marks_missing: {verdict: almost, until: a1-u02}
+# Two styles put the tone mark on different letters. Both are right. Our texts use the style of the schools, as `hoà`.
+same:
+  letters: {òa: oà, óa: oá, ỏa: oả, õa: oã, ọa: oạ, òe: oè, óe: oé, ỏe: oẻ, õe: oẽ, ọe: oẹ, ùy: uỳ, úy: uý, ủy: uỷ, ũy: uỹ, ụy: uỵ}
+  words: {kỷ: kỉ, mỹ: mĩ, lý: lí, sỹ: sĩ, bác sỹ: bác sĩ}
+fold: NFC
+case: ignore
+# One wrong letter often makes another word, as in `ba` and `bà`, so there are no typing errors that count as right.
+typo_from: 0
+varieties: {south: Ho Chi Minh City, north: Hanoi}
+common: [là, và, của, không, có, một, cho, bạn, người, này, khi, được, trong, với, nói, từ, câu, như]
+course: {title: "{language} cho người Việt", about: "Bạn học để nghe, nói và đọc {language} trong những việc của mỗi ngày."}
+state: draft

@@ -1,0 +1,46 @@
+# The differences that a learner must hear. The items are written in the usual spelling or in the reading of the language.
+schema: 1
+state: draft
+contrasts:
+  - id: vi.s.tone-level-falling
+    kind: tone
+    items: ["ngang", "huyền"]
+    examples: [[ba, bà], [ma, mà], [đa, đà]]
+  - id: vi.s.tone-rising-level
+    kind: tone
+    items: ["sắc", "ngang"]
+    examples: [[ba, bá], [đa, đá], [ca, cá]]
+  - id: vi.s.tone-hoi-nga
+    kind: tone
+    items: ["hỏi", "ngã"]
+    examples: [[mả, mã], [bảo, bão], [nghỉ, nghĩ]]
+    note: "In the south the two tones sound the same. Test them only with the northern voice."
+  - id: vi.s.tone-nang
+    kind: tone
+    items: ["nặng", "huyền"]
+    examples: [[bà, bạ], [mà, mạ], [là, lạ]]
+  - id: vi.s.a-aa
+    kind: vowel
+    items: ["a", "ă", "â"]
+    examples: [[cam, câm], [tám, tắm, tấm], [lan, lăn, lân]]
+  - id: vi.s.o-oo
+    kind: vowel
+    items: ["o", "ô", "ơ"]
+    examples: [[co, cô, cơ], [to, tô, tơ]]
+  - id: vi.s.u-uw
+    kind: vowel
+    items: ["u", "ư"]
+    examples: [[tu, tư], [thu, thư], [cú, cứ]]
+  - id: vi.s.final-stop
+    kind: final
+    items: ["-p", "-t", "-c"]
+    examples: [[cáp, cát, các], [lạp, lạt, lạc]]
+    note: "The mouth closes and no air comes out."
+  - id: vi.s.ng-start
+    kind: consonant
+    items: ["ng", "n"]
+    examples: [[nga, na], [ngon, non], [ngày, này]]
+  - id: vi.s.d-dd
+    kind: consonant
+    items: ["d", "đ"]
+    examples: [[da, đa], [dá, đá], [dem, đem]]
