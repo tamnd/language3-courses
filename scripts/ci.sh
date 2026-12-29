@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 # The course files need this version of lhb. Take a new version from the releases of tamnd/language3-agent, with its hash.
-LHB="lhb @ https://github.com/tamnd/language3-agent/releases/download/v0.0.2/lhb-0.0.2-py3-none-any.whl#sha256=dd0976dcfbadbafe4eccc307ba9187f9e0f7f2209bc368fea2fb4682026081be"
+LHB="lhb @ https://github.com/tamnd/language3-agent/releases/download/v0.0.3/lhb-0.0.3-py3-none-any.whl#sha256=d6668cf8650c509d0d4147c968f7ed4cdd5d2618bfbab3e8ac52090a352eafef"
 
 # The checks do not depend on each other, so they run at the same time.
 logs=$(mktemp -d)

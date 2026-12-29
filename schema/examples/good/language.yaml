@@ -17,6 +17,6 @@ fold: NFC
 case: ignore
 typo_from: 0
 varieties: {south: Ho Chi Minh City, north: Hanoi}
-grammar: {asking-for-things: give-me, describing-words: after}
+grammar: {asking-for-things: give-me, describing-words: after, articles: "?"}
 has_sounds: [tones, flat-u]
 state: draft

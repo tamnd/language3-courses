@@ -18,6 +18,8 @@ lhb join vi-from-en
 
 ## Read more
 
+- [Add a language](docs/add-a-language.md)
+- [Add a group of learners](docs/add-learners.md)
 - [The format of a course](docs/format.md)
 - [How to write answers](docs/answers.md)
 
