@@ -328,12 +328,12 @@
       }
     },
     "grammar": {
-      "description": "How the language does each point of `core/points.yaml`, as `adjective-order: after`.",
+      "description": "How the language does each point of `core/points.yaml`, as `describing-words: after`. The value `?` means that nobody has chosen a value yet.",
       "type": "object",
       "patternProperties": {
         "^[a-z0-9]+(-[a-z0-9]+)*$": {
           "type": "string",
-          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          "pattern": "^([a-z0-9]+(-[a-z0-9]+)*|\\?)$"
         }
       },
       "additionalProperties": false
