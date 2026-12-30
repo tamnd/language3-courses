@@ -6,6 +6,8 @@ glottocode: mand1415
 script: Hans
 direction: ltr
 spaces: none
+# The licence of our own text in this language. See the file LICENSE in this folder.
+licence: CC-BY-SA-4.0
 # Each character that Unicode calls CJK is allowed. The traditional form of a word is in the field `traditional`.
 letters: {blocks: [CJK]}
 fold: NFKC

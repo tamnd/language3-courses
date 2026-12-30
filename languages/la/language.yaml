@@ -6,6 +6,8 @@ glottocode: lati1261
 script: Latn
 direction: ltr
 spaces: words
+# The licence of our own text in this language. See the file LICENSE in this folder.
+licence: CC-BY-SA-4.0
 # Our texts write `i` and not `j`. They write `v` for the consonant and `u` for the vowel.
 letters: {chars: aābcdeēfghiījklmnoōpqrstuūvxyȳz}
 marks:

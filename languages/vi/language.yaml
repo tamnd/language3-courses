@@ -7,6 +7,8 @@ script: Latn
 direction: ltr
 # A space stands between two syllables. A word can have more than one syllable, as `cà phê`.
 spaces: syllables
+# The licence of our own text in this language. See the file LICENSE in this folder.
+licence: CC-BY-SA-4.0
 letters: {chars: aăâbcdđeêghiklmnoôơpqrstuưvxy}
 marks:
   tone: [U+0300, U+0301, U+0303, U+0309, U+0323]

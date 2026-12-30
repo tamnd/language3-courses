@@ -14,7 +14,9 @@ Open an issue and choose a form. Give the place, the error and the correct text,
 4. Add a change note, a small file in [changes/](changes/README.md). Do not edit `CHANGELOG.md`.
 5. Open a pull request. Put the number of the issue in the first line. List the changes, and list the checks that you ran.
 
-By opening a pull request you confirm that the work is your own, and that it can go out under the CC BY 4.0 licence. This is the planned licence of the course data ([LICENSE](LICENSE)). Sindarin is an exception: work in `languages/sjn/` and `pairs/sjn-from-*/` goes out under CC BY-SA 4.0 ([languages/sjn/LICENSE](languages/sjn/LICENSE)).
+By opening a pull request you confirm that the work is your own, and you give it under the licence of the folder. For the course data in `core/`, `languages/` and `pairs/`, it is CC BY-SA 4.0 ([LICENSE](LICENSE)). For `schema/` and `scripts/`, it is the MIT licence ([LICENSE-CODE](LICENSE-CODE)). A free licence cannot be taken back.
+
+A text from another source needs the fields `source`, `licence` and `credit`. A text under a licence with NC (no commercial use) or ND (no changes) cannot come in, because CC BY-SA 4.0 permits both. For Sindarin, copy no sentence, poem, name, map or event from the works of J.R.R. Tolkien ([languages/sjn/LICENSE](languages/sjn/LICENSE)).
 
 ## Rules for text
 

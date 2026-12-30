@@ -6,6 +6,8 @@ glottocode: espe1235
 script: Latn
 direction: ltr
 spaces: words
+# The licence of our own text in this language. See the file LICENSE in this folder.
+licence: CC-BY-SA-4.0
 letters: {chars: abcĉdefgĝhĥijĵklmnoprsŝtuŭvz}
 marks:
   mark: [U+0302, U+0306]

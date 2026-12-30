@@ -43,4 +43,8 @@ You can help without code. A person who grew up with a language can read one uni
 
 ## Licence
 
-The schema and the scripts are under the MIT licence ([LICENSE-CODE](LICENSE-CODE)). The licence of the course data is not chosen yet, so all rights in the data are reserved for now. One language is an exception: our own Sindarin text in `languages/sjn/` and `pairs/sjn-from-*/` is under CC BY-SA 4.0 ([languages/sjn/LICENSE](languages/sjn/LICENSE)). [LICENSE](LICENSE) gives the details.
+The course data in `core/`, `languages/` and `pairs/` is under the Creative Commons Attribution-ShareAlike 4.0 International licence, CC BY-SA 4.0 ([LICENSE](LICENSE)). You can use, change and share it, also for money. Name "Language 3.0" and the licence, say what you changed, and share your version under the same licence.
+
+The licence of the Sindarin course has limits. It covers our own work, and not the words from the works of J.R.R. Tolkien. The word data is from Eldamo by Paul Strack, under CC BY 4.0 ([languages/sjn/LICENSE](languages/sjn/LICENSE)).
+
+The schema and the scripts in `schema/` and `scripts/` are under the MIT licence ([LICENSE-CODE](LICENSE-CODE)). The data in [language3-data](https://github.com/tamnd/language3-data) comes from other projects and keeps their licences.
