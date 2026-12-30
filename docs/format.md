@@ -134,7 +134,7 @@ The texts for learners still need a native reader of the language that the learn
 
 ## The source of a text
 
-`source: own` is the default. A text from an open source needs `source`, `licence` and `credit`. A text without a clear licence cannot come in.
+`source: own` is the default. A text from an open source needs `source`, `licence` and `credit`. A text without a clear licence, or under a licence with NC or ND, cannot come in. Our own text is under CC BY-SA 4.0 ([LICENSE](../LICENSE)).
 
 ## Limits
 

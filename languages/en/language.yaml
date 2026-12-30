@@ -6,6 +6,8 @@ glottocode: stan1293
 script: Latn
 direction: ltr
 spaces: words
+# The licence of our own text in this language. See the file LICENSE in this folder.
+licence: CC-BY-SA-4.0
 letters: {chars: abcdefghijklmnopqrstuvwxyz}
 # A short form and its long form count as equal.
 same:

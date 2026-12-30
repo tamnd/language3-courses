@@ -6,7 +6,7 @@ iso639_3: sjn
 script: Latn
 direction: ltr
 spaces: words
-# Our own text of this language has its own licence. See the file LICENSE in this folder.
+# The licence of our own text in this language. The file LICENSE in this folder also says what the licence does not cover.
 licence: CC-BY-SA-4.0
 # We write Latin letters only. `k` and `z` are not in this spelling, because `c` has always the sound of `k`.
 letters: {chars: aáâbcdeéêfghiíîlmnoóôprstuúûvwyýŷ}

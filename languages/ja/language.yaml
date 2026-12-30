@@ -6,6 +6,8 @@ glottocode: nucl1643
 script: Jpan
 direction: ltr
 spaces: none
+# The licence of our own text in this language. See the file LICENSE in this folder.
+licence: CC-BY-SA-4.0
 # IDEOGRAPHIC is for the sign `々`.
 letters: {blocks: [HIRAGANA, KATAKANA, CJK, IDEOGRAPHIC]}
 fold: NFKC

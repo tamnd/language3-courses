@@ -7,7 +7,7 @@ You write the language one time. The courses for all groups of learners come fro
 ## The steps
 
 1. Run `lhb new language ko --name 한국어 --english Korean --iso kor --script Kore`. The program makes the folder `languages/ko/` with three files.
-2. Correct the rules in `language.yaml`.
+2. Correct the rules in `language.yaml`. Add the line `licence: CC-BY-SA-4.0`, and copy the file `LICENSE` from `languages/vi/` into your folder. Change the names of the language and of the folders in it.
 3. List the sounds that need practice in `sounds.yaml`.
 4. Write in `plan.yaml` what a learner can do after each unit.
 5. Write one unit.
@@ -44,7 +44,7 @@ The program chooses the first values from the script. A value `?` means that a p
 | `varieties` | The varieties in the course. The first one is the main one | Vietnamese: `{south: Ho Chi Minh City, north: Hanoi}` |
 | `common` | Optional. Short words that are frequent. The program uses them to find a text in the wrong language | Latin: `[et, est, in, non, ad, cum]` |
 | `read_by` | Optional. `expert` for a language with few or no native speakers | Latin: `expert` |
-| `licence` | Optional. The licence of our own text in this language, when it is not the licence of the other languages. The folder then needs its own file `LICENSE` | Sindarin: `CC-BY-SA-4.0` |
+| `licence` | The licence of our own text in this language. Each language here has the same one. The folder needs its own file `LICENSE` | `CC-BY-SA-4.0` |
 | `evidence_needed` | Optional. `true` when each word must name a dictionary or a text that has it | Esperanto: `true` |
 | `grammar` | One value for each point in `core/points.yaml` | Vietnamese: `describing-words: after` |
 | `has_sounds` | The kinds of sounds from `core/points.yaml` that speakers of this language already know | Chinese: `[tones, l-and-r]` and more |
@@ -125,6 +125,7 @@ Run `lhb status ko` at the end. It shows how many messages the unit shares with 
 - `lhb check ko` finds no errors.
 - `lhb join ko-from-en` prints a course that you can read with sense.
 - The state of the unit is `checked` and not `read`. Only a named reader can move it to `read`.
-- You wrote the sentences, or each sentence from another source has its `source`, `licence` and `credit`.
+- You wrote the sentences, or each sentence from another source has its `source`, `licence` and `credit`. A text under a licence with NC or ND cannot come in.
+- You agree that your work goes out under CC BY-SA 4.0 ([LICENSE](../LICENSE)).
 
 [The format of a course](format.md) explains all files.
